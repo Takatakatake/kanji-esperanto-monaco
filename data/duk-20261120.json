@@ -1,0 +1,24 @@
+{
+  "revision": "duk-20261120",
+  "changes": {
+    "duk": {
+      "old": "公爵",
+      "current": "爵ᴰ"
+    }
+  },
+  "group_counts": {
+    "爵": [
+      1,
+      2
+    ]
+  },
+  "canonical_sidecar_sha256": "1ed89affba2c8d45f5cf4128579adc6eb27cd27bdd6119a04afd9ae743de4a52",
+  "baseline_monaco_sha256": "8ea71282e97c043f003590d781855df9c408662c1bf7fe0983ff5f92607b7805",
+  "current_monaco_sha256": "121f74fd5d75c3b7434dbd45296fb39be4c6c5398881cefaa709f7ad6269053c",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10639,
+  "group_count_documentation_changes": 1,
+  "safe_reverse_aliases": {
+    "公爵": "duk"
+  }
+}

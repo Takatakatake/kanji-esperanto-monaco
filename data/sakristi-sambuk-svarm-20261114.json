@@ -1,0 +1,211 @@
+{
+  "revision": "sakristi-sambuk-svarm-20261114",
+  "changes": {
+    "sakristi": [
+      "圣器",
+      "圣器室"
+    ],
+    "sambuk": [
+      "接骨",
+      "接骨木"
+    ],
+    "svarm": [
+      "拥",
+      "群ˢ"
+    ]
+  },
+  "documentation_only_changes": {
+    "ar": {
+      "group_count": [
+        3,
+        4
+      ]
+    },
+    "greg": {
+      "group_count": [
+        3,
+        4
+      ]
+    },
+    "hord": {
+      "group_count": [
+        3,
+        4
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "b4aa7fc7fa3b82b5c69dc017eda94468b99f950ee28c7177938b504a7dd9c0d7",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "ar": {
+      "prefix": "ar",
+      "body": "群",
+      "kanji": "群",
+      "detail": "ar → 群 (suf, F=501, 基本形)",
+      "documentation": "語根: ar\n入力: ar\n最終形: 群\n漢字: 群\n識別子: なし\n型: suf\nF(汎用性): 501\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:222",
+      "priority": 0,
+      "sourceRoot": "ar",
+      "type": "suf",
+      "frequency": 501,
+      "base": true,
+      "sourceLine": 222
+    },
+    "greg": {
+      "prefix": "greg",
+      "body": "群ᴳ",
+      "kanji": "群",
+      "detail": "greg → 群ᴳ (basic, F=5)",
+      "documentation": "語根: greg\n入力: greg\n最終形: 群ᴳ\n漢字: 群\n識別子: g\n型: basic\nF(汎用性): 5\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:223",
+      "priority": 0,
+      "sourceRoot": "greg",
+      "type": "basic",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 223
+    },
+    "hord": {
+      "prefix": "hord",
+      "body": "群ᴴ",
+      "kanji": "群",
+      "detail": "hord → 群ᴴ (pejvo, F=1)",
+      "documentation": "語根: hord\n入力: hord\n最終形: 群ᴴ\n漢字: 群\n識別子: h\n型: pejvo\nF(汎用性): 1\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:224",
+      "priority": 0,
+      "sourceRoot": "hord",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 224
+    },
+    "sakristi": {
+      "prefix": "sakristi",
+      "body": "圣器",
+      "kanji": "圣器",
+      "detail": "sakristi → 圣器 (pejvo, F=2, 基本形)",
+      "documentation": "語根: sakristi\n入力: sakristi\n最終形: 圣器\n漢字: 圣器\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8236",
+      "priority": 0,
+      "sourceRoot": "sakristi",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 8236
+    },
+    "sambuk": {
+      "prefix": "sambuk",
+      "body": "接骨",
+      "kanji": "接骨",
+      "detail": "sambuk → 接骨 (pejvo, F=3, 基本形)",
+      "documentation": "語根: sambuk\n入力: sambuk\n最終形: 接骨\n漢字: 接骨\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7480",
+      "priority": 0,
+      "sourceRoot": "sambuk",
+      "type": "pejvo",
+      "frequency": 3,
+      "base": true,
+      "sourceLine": 7480
+    },
+    "svarm": {
+      "prefix": "svarm",
+      "body": "拥",
+      "kanji": "拥",
+      "detail": "svarm → 拥 (pejvo, F=5, 基本形)",
+      "documentation": "語根: svarm\n入力: svarm\n最終形: 拥\n漢字: 拥\n識別子: なし\n型: pejvo\nF(汎用性): 5\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6758",
+      "priority": 0,
+      "sourceRoot": "svarm",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": true,
+      "sourceLine": 6758
+    }
+  },
+  "expected_target_items": {
+    "ar": {
+      "prefix": "ar",
+      "body": "群",
+      "kanji": "群",
+      "detail": "ar → 群 (suf, F=501, 基本形)",
+      "documentation": "語根: ar\n入力: ar\n最終形: 群\n漢字: 群\n識別子: なし\n型: suf\nF(汎用性): 501\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:222",
+      "priority": 0,
+      "sourceRoot": "ar",
+      "type": "suf",
+      "frequency": 501,
+      "base": true,
+      "sourceLine": 222
+    },
+    "greg": {
+      "prefix": "greg",
+      "body": "群ᴳ",
+      "kanji": "群",
+      "detail": "greg → 群ᴳ (basic, F=5)",
+      "documentation": "語根: greg\n入力: greg\n最終形: 群ᴳ\n漢字: 群\n識別子: g\n型: basic\nF(汎用性): 5\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:223",
+      "priority": 0,
+      "sourceRoot": "greg",
+      "type": "basic",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 223
+    },
+    "hord": {
+      "prefix": "hord",
+      "body": "群ᴴ",
+      "kanji": "群",
+      "detail": "hord → 群ᴴ (pejvo, F=1)",
+      "documentation": "語根: hord\n入力: hord\n最終形: 群ᴴ\n漢字: 群\n識別子: h\n型: pejvo\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:224",
+      "priority": 0,
+      "sourceRoot": "hord",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 224
+    },
+    "sakristi": {
+      "prefix": "sakristi",
+      "body": "圣器室",
+      "kanji": "圣器室",
+      "detail": "sakristi → 圣器室 (pejvo, F=2, 基本形)",
+      "documentation": "語根: sakristi\n入力: sakristi\n最終形: 圣器室\n漢字: 圣器室\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8236",
+      "priority": 0,
+      "sourceRoot": "sakristi",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 8236
+    },
+    "sambuk": {
+      "prefix": "sambuk",
+      "body": "接骨木",
+      "kanji": "接骨木",
+      "detail": "sambuk → 接骨木 (pejvo, F=3, 基本形)",
+      "documentation": "語根: sambuk\n入力: sambuk\n最終形: 接骨木\n漢字: 接骨木\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7480",
+      "priority": 0,
+      "sourceRoot": "sambuk",
+      "type": "pejvo",
+      "frequency": 3,
+      "base": true,
+      "sourceLine": 7480
+    },
+    "svarm": {
+      "prefix": "svarm",
+      "body": "群ˢ",
+      "kanji": "群",
+      "detail": "svarm → 群ˢ (pejvo, F=5)",
+      "documentation": "語根: svarm\n入力: svarm\n最終形: 群ˢ\n漢字: 群\n識別子: s\n型: pejvo\nF(汎用性): 5\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:6758",
+      "priority": 0,
+      "sourceRoot": "svarm",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 6758
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "c59dd5d66f50ea2ebf6a0291b9129beb1cec5ce25a72267f2e53d1e9a21360c4",
+  "safe_reverse_aliases": {
+    "圣器": "sakristi",
+    "接骨": "sambuk",
+    "拥": "svarm"
+  },
+  "ownership_transfer": {},
+  "existing_identifier_owners_unchanged": true,
+  "reason": "Explicit user adoption: sakristi denotes a room so add 室; sambuk is a plant so restore established 接骨木; svarm denotes swarming so share 群. Maintain triumf=凯 for its fitting triumph meaning and memorable shape. No annotation, segmentation or other identifier owner changes. Preserve old reverse keys 圣器/接骨/拥 and fixed legacy."
+}

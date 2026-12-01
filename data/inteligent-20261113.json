@@ -1,0 +1,149 @@
+{
+  "revision": "inteligent-20261113",
+  "changes": {
+    "inteligent": [
+      "聪",
+      "智ᴵᴳ"
+    ]
+  },
+  "documentation_only_changes": {
+    "intelekt": {
+      "group_count": [
+        3,
+        4
+      ]
+    },
+    "saĝ": {
+      "group_count": [
+        3,
+        4
+      ]
+    },
+    "sprit": {
+      "group_count": [
+        3,
+        4
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "845145ab91b5c9d735025239c04feb174ebca0e07b8480b6c55447457eb31719",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "intelekt": {
+      "prefix": "intelekt",
+      "body": "智ᴵ",
+      "kanji": "智",
+      "detail": "intelekt → 智ᴵ (basic, F=11)",
+      "documentation": "語根: intelekt\n入力: intelekt\n最終形: 智ᴵ\n漢字: 智\n識別子: i\n型: basic\nF(汎用性): 11\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1915",
+      "priority": 0,
+      "sourceRoot": "intelekt",
+      "type": "basic",
+      "frequency": 11,
+      "base": false,
+      "sourceLine": 1915
+    },
+    "inteligent": {
+      "prefix": "inteligent",
+      "body": "聪",
+      "kanji": "聪",
+      "detail": "inteligent → 聪 (basic, F=8, 基本形)",
+      "documentation": "語根: inteligent\n入力: inteligent\n最終形: 聪\n漢字: 聪\n識別子: なし\n型: basic\nF(汎用性): 8\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:4342",
+      "priority": 0,
+      "sourceRoot": "inteligent",
+      "type": "basic",
+      "frequency": 8,
+      "base": true,
+      "sourceLine": 4342
+    },
+    "saĝ": {
+      "prefix": "sagx",
+      "body": "智",
+      "kanji": "智",
+      "detail": "saĝ → 智 (basic, F=22, 基本形)",
+      "documentation": "語根: saĝ\n入力: sagx\n最終形: 智\n漢字: 智\n識別子: なし\n型: basic\nF(汎用性): 22\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:1913",
+      "priority": 0,
+      "sourceRoot": "saĝ",
+      "type": "basic",
+      "frequency": 22,
+      "base": true,
+      "sourceLine": 1913
+    },
+    "sprit": {
+      "prefix": "sprit",
+      "body": "智ˢᴾ",
+      "kanji": "智",
+      "detail": "sprit → 智ˢᴾ (basic, F=11)",
+      "documentation": "語根: sprit\n入力: sprit\n最終形: 智ˢᴾ\n漢字: 智\n識別子: sp\n型: basic\nF(汎用性): 11\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1914",
+      "priority": 0,
+      "sourceRoot": "sprit",
+      "type": "basic",
+      "frequency": 11,
+      "base": false,
+      "sourceLine": 1914
+    }
+  },
+  "expected_target_items": {
+    "intelekt": {
+      "prefix": "intelekt",
+      "body": "智ᴵ",
+      "kanji": "智",
+      "detail": "intelekt → 智ᴵ (basic, F=11)",
+      "documentation": "語根: intelekt\n入力: intelekt\n最終形: 智ᴵ\n漢字: 智\n識別子: i\n型: basic\nF(汎用性): 11\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1915",
+      "priority": 0,
+      "sourceRoot": "intelekt",
+      "type": "basic",
+      "frequency": 11,
+      "base": false,
+      "sourceLine": 1915
+    },
+    "inteligent": {
+      "prefix": "inteligent",
+      "body": "智ᴵᴳ",
+      "kanji": "智",
+      "detail": "inteligent → 智ᴵᴳ (basic, F=8)",
+      "documentation": "語根: inteligent\n入力: inteligent\n最終形: 智ᴵᴳ\n漢字: 智\n識別子: ig\n型: basic\nF(汎用性): 8\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:4342",
+      "priority": 0,
+      "sourceRoot": "inteligent",
+      "type": "basic",
+      "frequency": 8,
+      "base": false,
+      "sourceLine": 4342
+    },
+    "saĝ": {
+      "prefix": "sagx",
+      "body": "智",
+      "kanji": "智",
+      "detail": "saĝ → 智 (basic, F=22, 基本形)",
+      "documentation": "語根: saĝ\n入力: sagx\n最終形: 智\n漢字: 智\n識別子: なし\n型: basic\nF(汎用性): 22\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:1913",
+      "priority": 0,
+      "sourceRoot": "saĝ",
+      "type": "basic",
+      "frequency": 22,
+      "base": true,
+      "sourceLine": 1913
+    },
+    "sprit": {
+      "prefix": "sprit",
+      "body": "智ˢᴾ",
+      "kanji": "智",
+      "detail": "sprit → 智ˢᴾ (basic, F=11)",
+      "documentation": "語根: sprit\n入力: sprit\n最終形: 智ˢᴾ\n漢字: 智\n識別子: sp\n型: basic\nF(汎用性): 11\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1914",
+      "priority": 0,
+      "sourceRoot": "sprit",
+      "type": "basic",
+      "frequency": 11,
+      "base": false,
+      "sourceLine": 1914
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "2be9d055d5d1876ac266f02423455a26816c87806e1d2881da3a6e7129f4186c",
+  "safe_reverse_aliases": {
+    "聪": "inteligent"
+  },
+  "ownership_transfer": {},
+  "existing_identifier_owners_unchanged": true,
+  "reason": "User adoption 2026-11-13: inteligent shares 智 with mental ability; replaces its sole-use 聪. Preserve existing identifiers and safe 聪-to-inteligent inverse alias. Fixed legacy, annotations, segmentation, inund and diluv stay unchanged."
+}

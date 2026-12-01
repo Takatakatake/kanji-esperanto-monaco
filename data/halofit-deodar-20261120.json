@@ -1,0 +1,37 @@
+{
+  "revision": "halofit-deodar-20261120",
+  "changes": {
+    "halofit": {
+      "old": "草ᴴᶠ",
+      "current": "盐ᴴ植ᶠ"
+    },
+    "deodar": {
+      "old": "木ᴰᴰ",
+      "current": "雪松ᴰ"
+    }
+  },
+  "group_counts": {
+    "草": [
+      382,
+      381
+    ],
+    "木": [
+      270,
+      269
+    ],
+    "雪松": [
+      1,
+      2
+    ]
+  },
+  "canonical_sidecar_sha256": "a29308387acc733048f4f55eb180ba931863353a2e23a55bd14864620a2278e3",
+  "baseline_monaco_sha256": "faa460064b3a016883b5829562a9ae1e34b07bf694597b664659f23e70b3a877",
+  "current_monaco_sha256": "8ea71282e97c043f003590d781855df9c408662c1bf7fe0983ff5f92607b7805",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10638,
+  "group_count_documentation_changes": 651,
+  "safe_reverse_aliases": {
+    "草ᴴᶠ": "halofit",
+    "木ᴰᴰ": "deodar"
+  }
+}

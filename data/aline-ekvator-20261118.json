@@ -1,0 +1,211 @@
+{
+  "revision": "aline-ekvator-20261118",
+  "changes": {
+    "aline": [
+      "换行",
+      "段ᴬ"
+    ],
+    "ekvator": [
+      "赤",
+      "赤道"
+    ]
+  },
+  "documentation_only_changes": {
+    "epizod": {
+      "group_count": [
+        4,
+        5
+      ]
+    },
+    "etap": {
+      "group_count": [
+        4,
+        5
+      ]
+    },
+    "metamer": {
+      "group_count": [
+        4,
+        5
+      ]
+    },
+    "segment": {
+      "group_count": [
+        4,
+        5
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "e9a449c2b42310ed0a64095c2ece6547fa703e897a8babb0e9303f64f5efd349",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "aline": {
+      "prefix": "aline",
+      "body": "换行",
+      "kanji": "换行",
+      "detail": "aline → 换行 (pejvo, F=4, 基本形)",
+      "documentation": "語根: aline\n入力: aline\n最終形: 换行\n漢字: 换行\n識別子: なし\n型: pejvo\nF(汎用性): 4\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6892",
+      "priority": 0,
+      "sourceRoot": "aline",
+      "type": "pejvo",
+      "frequency": 4,
+      "base": true,
+      "sourceLine": 6892
+    },
+    "ekvator": {
+      "prefix": "ekvator",
+      "body": "赤",
+      "kanji": "赤",
+      "detail": "ekvator → 赤 (basic, F=2, 基本形)",
+      "documentation": "語根: ekvator\n入力: ekvator\n最終形: 赤\n漢字: 赤\n識別子: なし\n型: basic\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5619",
+      "priority": 0,
+      "sourceRoot": "ekvator",
+      "type": "basic",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 5619
+    },
+    "epizod": {
+      "prefix": "epizod",
+      "body": "段ᴱᴾ",
+      "kanji": "段",
+      "detail": "epizod → 段ᴱᴾ (basic, F=3)",
+      "documentation": "語根: epizod\n入力: epizod\n最終形: 段ᴱᴾ\n漢字: 段\n識別子: ep\n型: basic\nF(汎用性): 3\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:4726",
+      "priority": 0,
+      "sourceRoot": "epizod",
+      "type": "basic",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 4726
+    },
+    "etap": {
+      "prefix": "etap",
+      "body": "段",
+      "kanji": "段",
+      "detail": "etap → 段 (basic, F=2, 基本形)",
+      "documentation": "語根: etap\n入力: etap\n最終形: 段\n漢字: 段\n識別子: なし\n型: basic\nF(汎用性): 2\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:4725",
+      "priority": 0,
+      "sourceRoot": "etap",
+      "type": "basic",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 4725
+    },
+    "metamer": {
+      "prefix": "metamer",
+      "body": "段ᴹ",
+      "kanji": "段",
+      "detail": "metamer → 段ᴹ (piv, F=2)",
+      "documentation": "語根: metamer\n入力: metamer\n最終形: 段ᴹ\n漢字: 段\n識別子: m\n型: piv\nF(汎用性): 2\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:4728",
+      "priority": 0,
+      "sourceRoot": "metamer",
+      "type": "piv",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 4728
+    },
+    "segment": {
+      "prefix": "segment",
+      "body": "段ˢ",
+      "kanji": "段",
+      "detail": "segment → 段ˢ (pejvo, F=5)",
+      "documentation": "語根: segment\n入力: segment\n最終形: 段ˢ\n漢字: 段\n識別子: s\n型: pejvo\nF(汎用性): 5\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:4727",
+      "priority": 0,
+      "sourceRoot": "segment",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 4727
+    }
+  },
+  "expected_target_items": {
+    "aline": {
+      "prefix": "aline",
+      "body": "段ᴬ",
+      "kanji": "段",
+      "detail": "aline → 段ᴬ (pejvo, F=4)",
+      "documentation": "語根: aline\n入力: aline\n最終形: 段ᴬ\n漢字: 段\n識別子: a\n型: pejvo\nF(汎用性): 4\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:6892",
+      "priority": 0,
+      "sourceRoot": "aline",
+      "type": "pejvo",
+      "frequency": 4,
+      "base": false,
+      "sourceLine": 6892
+    },
+    "ekvator": {
+      "prefix": "ekvator",
+      "body": "赤道",
+      "kanji": "赤道",
+      "detail": "ekvator → 赤道 (basic, F=2, 基本形)",
+      "documentation": "語根: ekvator\n入力: ekvator\n最終形: 赤道\n漢字: 赤道\n識別子: なし\n型: basic\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5619",
+      "priority": 0,
+      "sourceRoot": "ekvator",
+      "type": "basic",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 5619
+    },
+    "epizod": {
+      "prefix": "epizod",
+      "body": "段ᴱᴾ",
+      "kanji": "段",
+      "detail": "epizod → 段ᴱᴾ (basic, F=3)",
+      "documentation": "語根: epizod\n入力: epizod\n最終形: 段ᴱᴾ\n漢字: 段\n識別子: ep\n型: basic\nF(汎用性): 3\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:4726",
+      "priority": 0,
+      "sourceRoot": "epizod",
+      "type": "basic",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 4726
+    },
+    "etap": {
+      "prefix": "etap",
+      "body": "段",
+      "kanji": "段",
+      "detail": "etap → 段 (basic, F=2, 基本形)",
+      "documentation": "語根: etap\n入力: etap\n最終形: 段\n漢字: 段\n識別子: なし\n型: basic\nF(汎用性): 2\nグループ数: 5\n基本形: yes\n出典: _identifier_sidecar.tsv:4725",
+      "priority": 0,
+      "sourceRoot": "etap",
+      "type": "basic",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 4725
+    },
+    "metamer": {
+      "prefix": "metamer",
+      "body": "段ᴹ",
+      "kanji": "段",
+      "detail": "metamer → 段ᴹ (piv, F=2)",
+      "documentation": "語根: metamer\n入力: metamer\n最終形: 段ᴹ\n漢字: 段\n識別子: m\n型: piv\nF(汎用性): 2\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:4728",
+      "priority": 0,
+      "sourceRoot": "metamer",
+      "type": "piv",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 4728
+    },
+    "segment": {
+      "prefix": "segment",
+      "body": "段ˢ",
+      "kanji": "段",
+      "detail": "segment → 段ˢ (pejvo, F=5)",
+      "documentation": "語根: segment\n入力: segment\n最終形: 段ˢ\n漢字: 段\n識別子: s\n型: pejvo\nF(汎用性): 5\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:4727",
+      "priority": 0,
+      "sourceRoot": "segment",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 4727
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "9a7e381cc7d425bf4ae0f702b067d7daba713c563fc5e554d3e8554bad1a2c42",
+  "safe_reverse_aliases": {
+    "换行": "aline",
+    "赤": "ekvator"
+  },
+  "ownership_transfer": {},
+  "reason": "aline is a paragraph. 赤道 is the established Chinese and Japanese name for the equator. The historical spellings remain reversible. 赤道 as a whole takes precedence over 赤 plus 道 in the current edition."
+}

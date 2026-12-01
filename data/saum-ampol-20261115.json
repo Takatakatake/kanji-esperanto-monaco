@@ -1,0 +1,217 @@
+{
+  "revision": "saum-ampol-20261115",
+  "changes": {
+    "ŝaŭm": [
+      "沫",
+      "泡"
+    ],
+    "ampol": [
+      "泡",
+      "泡ᴬ"
+    ]
+  },
+  "documentation_only_changes": {
+    "blaz": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "bobel": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "efervesk": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "infuz": {
+      "group_count": [
+        5,
+        6
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "81b5a070ecf4a066c0e38a8192d9ac39b6e1e44eb1605aae437d143b203c8935",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "ampol": {
+      "prefix": "ampol",
+      "body": "泡",
+      "kanji": "泡",
+      "detail": "ampol → 泡 (basic, F=4, 基本形)",
+      "documentation": "語根: ampol\n入力: ampol\n最終形: 泡\n漢字: 泡\n識別子: なし\n型: basic\nF(汎用性): 4\nグループ数: 5\n基本形: yes\n出典: _identifier_sidecar.tsv:5464",
+      "priority": 0,
+      "sourceRoot": "ampol",
+      "type": "basic",
+      "frequency": 4,
+      "base": true,
+      "sourceLine": 5464
+    },
+    "blaz": {
+      "prefix": "blaz",
+      "body": "泡ᴮᴸ",
+      "kanji": "泡",
+      "detail": "blaz → 泡ᴮᴸ (piv, F=3)",
+      "documentation": "語根: blaz\n入力: blaz\n最終形: 泡ᴮᴸ\n漢字: 泡\n識別子: bl\n型: piv\nF(汎用性): 3\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:5468",
+      "priority": 0,
+      "sourceRoot": "blaz",
+      "type": "piv",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 5468
+    },
+    "bobel": {
+      "prefix": "bobel",
+      "body": "泡ᴮ",
+      "kanji": "泡",
+      "detail": "bobel → 泡ᴮ (pejvo, F=5)",
+      "documentation": "語根: bobel\n入力: bobel\n最終形: 泡ᴮ\n漢字: 泡\n識別子: b\n型: pejvo\nF(汎用性): 5\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:5465",
+      "priority": 0,
+      "sourceRoot": "bobel",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 5465
+    },
+    "efervesk": {
+      "prefix": "efervesk",
+      "body": "泡ᴱ",
+      "kanji": "泡",
+      "detail": "efervesk → 泡ᴱ (pejvo, F=3)",
+      "documentation": "語根: efervesk\n入力: efervesk\n最終形: 泡ᴱ\n漢字: 泡\n識別子: e\n型: pejvo\nF(汎用性): 3\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:5467",
+      "priority": 0,
+      "sourceRoot": "efervesk",
+      "type": "pejvo",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 5467
+    },
+    "infuz": {
+      "prefix": "infuz",
+      "body": "泡ᴵ",
+      "kanji": "泡",
+      "detail": "infuz → 泡ᴵ (pejvo, F=5)",
+      "documentation": "語根: infuz\n入力: infuz\n最終形: 泡ᴵ\n漢字: 泡\n識別子: i\n型: pejvo\nF(汎用性): 5\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:5466",
+      "priority": 0,
+      "sourceRoot": "infuz",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 5466
+    },
+    "ŝaŭm": {
+      "prefix": "sxauxm",
+      "body": "沫",
+      "kanji": "沫",
+      "detail": "ŝaŭm → 沫 (basic, F=22, 基本形)",
+      "documentation": "語根: ŝaŭm\n入力: sxauxm\n最終形: 沫\n漢字: 沫\n識別子: なし\n型: basic\nF(汎用性): 22\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5347",
+      "priority": 0,
+      "sourceRoot": "ŝaŭm",
+      "type": "basic",
+      "frequency": 22,
+      "base": true,
+      "sourceLine": 5347
+    }
+  },
+  "expected_target_items": {
+    "ampol": {
+      "prefix": "ampol",
+      "body": "泡ᴬ",
+      "kanji": "泡",
+      "detail": "ampol → 泡ᴬ (basic, F=4)",
+      "documentation": "語根: ampol\n入力: ampol\n最終形: 泡ᴬ\n漢字: 泡\n識別子: a\n型: basic\nF(汎用性): 4\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:5464",
+      "priority": 0,
+      "sourceRoot": "ampol",
+      "type": "basic",
+      "frequency": 4,
+      "base": false,
+      "sourceLine": 5464
+    },
+    "blaz": {
+      "prefix": "blaz",
+      "body": "泡ᴮᴸ",
+      "kanji": "泡",
+      "detail": "blaz → 泡ᴮᴸ (piv, F=3)",
+      "documentation": "語根: blaz\n入力: blaz\n最終形: 泡ᴮᴸ\n漢字: 泡\n識別子: bl\n型: piv\nF(汎用性): 3\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:5468",
+      "priority": 0,
+      "sourceRoot": "blaz",
+      "type": "piv",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 5468
+    },
+    "bobel": {
+      "prefix": "bobel",
+      "body": "泡ᴮ",
+      "kanji": "泡",
+      "detail": "bobel → 泡ᴮ (pejvo, F=5)",
+      "documentation": "語根: bobel\n入力: bobel\n最終形: 泡ᴮ\n漢字: 泡\n識別子: b\n型: pejvo\nF(汎用性): 5\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:5465",
+      "priority": 0,
+      "sourceRoot": "bobel",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 5465
+    },
+    "efervesk": {
+      "prefix": "efervesk",
+      "body": "泡ᴱ",
+      "kanji": "泡",
+      "detail": "efervesk → 泡ᴱ (pejvo, F=3)",
+      "documentation": "語根: efervesk\n入力: efervesk\n最終形: 泡ᴱ\n漢字: 泡\n識別子: e\n型: pejvo\nF(汎用性): 3\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:5467",
+      "priority": 0,
+      "sourceRoot": "efervesk",
+      "type": "pejvo",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 5467
+    },
+    "infuz": {
+      "prefix": "infuz",
+      "body": "泡ᴵ",
+      "kanji": "泡",
+      "detail": "infuz → 泡ᴵ (pejvo, F=5)",
+      "documentation": "語根: infuz\n入力: infuz\n最終形: 泡ᴵ\n漢字: 泡\n識別子: i\n型: pejvo\nF(汎用性): 5\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:5466",
+      "priority": 0,
+      "sourceRoot": "infuz",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 5466
+    },
+    "ŝaŭm": {
+      "prefix": "sxauxm",
+      "body": "泡",
+      "kanji": "泡",
+      "detail": "ŝaŭm → 泡 (basic, F=22, 基本形)",
+      "documentation": "語根: ŝaŭm\n入力: sxauxm\n最終形: 泡\n漢字: 泡\n識別子: なし\n型: basic\nF(汎用性): 22\nグループ数: 6\n基本形: yes\n出典: _identifier_sidecar.tsv:5347",
+      "priority": 0,
+      "sourceRoot": "ŝaŭm",
+      "type": "basic",
+      "frequency": 22,
+      "base": true,
+      "sourceLine": 5347
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "ae989c206d91607b733504f378a1f911a32c4020dbb656dade99c66c5b2d5d44",
+  "safe_reverse_aliases": {
+    "沫": "ŝaŭm"
+  },
+  "ownership_transfer": {
+    "泡": [
+      "ampol",
+      "ŝaŭm"
+    ]
+  },
+  "existing_identifier_owners_unchanged": false,
+  "only_identifier_owner_change": "ampol gains ᴬ; all other identifiers unchanged",
+  "reason": "Explicit adoption ŝaŭm=泡, sharing the established foam glyph. Original identifier priority gives ampol=泡ᴬ. Preserve all glosses, decomposition, sufiĉ=够 and old 沫 inverse alias. Unmarked 泡 prioritizes ŝaŭm in the current edition; fixed legacy preserves ampol."
+}

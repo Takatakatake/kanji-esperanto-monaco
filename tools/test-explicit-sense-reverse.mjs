@@ -1,0 +1,91 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+import { buildReverseItems, buildBundledReverseItems, parseBundledSenseOption } from './generate-reverse-index.mjs';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const source = JSON.parse(await fs.readFile(path.join(root, 'all.json'), 'utf8'));
+const tablePath = path.join(root, 'data/explicit-occurrence-senses.json');
+const table = JSON.parse(await fs.readFile(tablePath, 'utf8'));
+const before = JSON.stringify(source);
+const plain = buildReverseItems(source.items);
+const bundled = buildBundledReverseItems(source.items, table);
+const byBody = rows => new Map(rows.map(row => [row.body, row]));
+const oldMap = byBody(plain), newMap = byBody(bundled);
+assert.equal(oldMap.size, plain.length);
+assert.equal(newMap.size, bundled.length);
+assert.equal(bundled.length, plain.length + 1);
+assert.deepEqual(bundled.filter(row => row.body !== '软玉ᴺ'), plain);
+assert.equal(newMap.get('软玉ᴺ').root, 'nefrit');
+assert.equal(newMap.get('软玉ᴺ').insertText, 'nefrit');
+assert.equal(newMap.get('软玉ᴺ').type, 'explicit-sense-reverse-only');
+assert.deepEqual(newMap.get('肾ᴺ炎ᵀ'), oldMap.get('肾ᴺ炎ᵀ'));
+assert.equal(newMap.get('肾ᴺ炎ᵀ').root, 'nefrit');
+assert.equal(newMap.get('招').root, 'invit');
+assert.equal(newMap.get('邀').root, 'invit');
+assert.equal(newMap.has('软玉'), false);
+assert.equal(oldMap.has('软玉ᴺ'), false);
+assert.equal(JSON.stringify(source), before);
+assert.equal(source.items.some(row => row.body === '软玉ᴺ'), false);
+
+// Ordinary/custom sources never read the adjacent bundled table implicitly.
+const custom = [{ prefix: 'nefrit', sourceRoot: 'nefrit', body: '肾ᴺ炎ᵀ' }];
+assert.deepEqual(buildReverseItems(custom).map(row => row.body), ['肾ᴺ炎ᵀ']);
+assert.deepEqual(buildReverseItems([]), []);
+assert.equal(buildReverseItems([{ prefix: 'custom', body: '软玉ᴺ' }])[0].root, 'custom');
+assert.deepEqual(parseBundledSenseOption(['input.json', 'output.json']), {
+  positional: ['input.json', 'output.json'], sensesPath: null
+});
+assert.throws(() => parseBundledSenseOption(['--bundled-senses']), /exactly once/);
+assert.throws(() => parseBundledSenseOption(['--bundled-senses', 'a', '--bundled-senses', 'b']), /exactly once/);
+assert.throws(() => parseBundledSenseOption(['--other']), /Unknown option/);
+
+for (const edit of [
+  row => { row.edition = 'legacy'; },
+  row => { row.selection = 'automatic'; },
+  row => { row.display = '软玉'; },
+  row => { row.root = 'molgem'; },
+  row => { row.default_display = '软玉ᴺ'; },
+  row => { row.reserved_bare = '玉'; }
+]) {
+  const changed = structuredClone(table);
+  edit(changed.senses[0]);
+  assert.throws(() => buildBundledReverseItems(source.items, changed), /Unreviewed/);
+}
+assert.throws(() => buildBundledReverseItems(source.items, { ...table, senses: [] }), /reviewed bundled/);
+assert.throws(() => buildBundledReverseItems(source.items, { ...table, senses: [...table.senses, ...table.senses] }), /reviewed bundled/);
+for (const body of ['软玉', '软玉ᴺ']) {
+  assert.throws(() => buildBundledReverseItems([...source.items, { prefix: 'custom', sourceRoot: 'custom', body }], table), /conflicts/);
+}
+assert.throws(() => buildBundledReverseItems(custom, table), /bundled mol/);
+for (const owner of ['nefrit', 'mol', 'gem']) {
+  assert.throws(() => buildBundledReverseItems(source.items.filter(row => row.sourceRoot !== owner), table), /default assignment/);
+}
+
+// Exercise the actual CLI with and without explicit opt-in, rather than testing
+// only the exported helper. This file creates no files in the repository.
+const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'monaco-explicit-reverse-'));
+try {
+  const input = path.join(temp, 'custom.json');
+  const output = path.join(temp, 'custom-reverse.json');
+  await fs.writeFile(input, JSON.stringify({ items: custom }));
+  await fs.copyFile(tablePath, path.join(temp, 'explicit-occurrence-senses.json'));
+  const cli = path.join(root, 'tools/generate-reverse-index.mjs');
+  execFileSync(process.execPath, [cli, input, output], { cwd: temp });
+  const got = JSON.parse(await fs.readFile(output, 'utf8'));
+  assert.deepEqual(got.items, buildReverseItems(custom));
+  execFileSync(process.execPath, [cli, path.join(root, 'all.json'), output, '--bundled-senses', tablePath], { cwd: temp });
+  const selected = JSON.parse(await fs.readFile(output, 'utf8'));
+  assert.deepEqual(selected.items, bundled);
+  assert.equal(selected.meta.dictionaryItemCount, source.items.length);
+} finally {
+  // Only this freshly-created, verified temp directory is removed.
+  assert.equal(path.dirname(temp), path.resolve(os.tmpdir()));
+  assert.equal(path.basename(temp).startsWith('monaco-explicit-reverse-'), true);
+  await fs.rm(temp, { recursive: true });
+}
+
+console.log(`PASS: ${plain.length} existing reverse entries unchanged; one explicit mineral entry; custom/default CLI and ownership guards preserved`);

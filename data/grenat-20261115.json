@@ -1,0 +1,52 @@
+{
+  "revision": "grenat-20261115",
+  "changes": {
+    "grenat": [
+      "石榴",
+      "榴石"
+    ]
+  },
+  "documentation_only_changes": {},
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "c12c42c27c1aa978175f7f753258857231ca296a1564208dadbf94f45da86f1e",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "grenat": {
+      "prefix": "grenat",
+      "body": "石榴",
+      "kanji": "石榴",
+      "detail": "grenat → 石榴 (pejvo, F=2, 基本形)",
+      "documentation": "語根: grenat\n入力: grenat\n最終形: 石榴\n漢字: 石榴\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7680",
+      "priority": 0,
+      "sourceRoot": "grenat",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 7680
+    }
+  },
+  "expected_target_items": {
+    "grenat": {
+      "prefix": "grenat",
+      "body": "榴石",
+      "kanji": "榴石",
+      "detail": "grenat → 榴石 (pejvo, F=2, 基本形)",
+      "documentation": "語根: grenat\n入力: grenat\n最終形: 榴石\n漢字: 榴石\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7680",
+      "priority": 0,
+      "sourceRoot": "grenat",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 7680
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "2cde044efd8c1c2cafb648c899fd262f6e493c4f6996384b64650d1b466a7a1b",
+  "safe_reverse_aliases": {
+    "石榴": "grenat"
+  },
+  "ownership_transfer": {},
+  "existing_identifier_owners_unchanged": true,
+  "reason": "Explicit adoption grenat=榴石, the established mineral name; share 榴 and 石 at the same 19 strokes, distinguish the fruit word 石榴. Preserve all existing segmentation, glosses, identifiers, and old 石榴 inverse alias."
+}
