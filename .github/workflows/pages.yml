@@ -27,6 +27,8 @@ jobs:
           node-version: '20'
       - name: Verify dictionary assets match all.json
         run: node tools/check-dictionary-assets.mjs ./all.json ./data --bundled-senses ./data/explicit-occurrence-senses.json
+      - name: Verify kanji forms in the English core table
+        run: node tools/sync-english-core.mjs
       - name: Verify explicit mineral reverse-only scope
         run: node tools/test-explicit-sense-reverse.mjs
       - name: Verify adopted noodle and axis assignments
