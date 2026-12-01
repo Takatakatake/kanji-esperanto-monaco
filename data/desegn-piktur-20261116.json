@@ -1,0 +1,88 @@
+{
+  "revision": "desegn-piktur-20261116",
+  "changes": {
+    "desegn": [
+      "绘",
+      "描ᴰ"
+    ],
+    "piktur": [
+      "描ᴾᴷ",
+      "绘"
+    ]
+  },
+  "documentation_only_changes": {},
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "bc370fa585f5c5d7c8c71ba524ace4be39190e98aec5e6904556c78ad5890f8e",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "desegn": {
+      "prefix": "desegn",
+      "body": "绘",
+      "kanji": "绘",
+      "detail": "desegn → 绘 (basic, F=26, 基本形)",
+      "documentation": "語根: desegn\n入力: desegn\n最終形: 绘\n漢字: 绘\n識別子: なし\n型: basic\nF(汎用性): 26\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:2964",
+      "priority": 0,
+      "sourceRoot": "desegn",
+      "type": "basic",
+      "frequency": 26,
+      "base": true,
+      "sourceLine": 2964
+    },
+    "piktur": {
+      "prefix": "piktur",
+      "body": "描ᴾᴷ",
+      "kanji": "描",
+      "detail": "piktur → 描ᴾᴷ (piv, F=1)",
+      "documentation": "語根: piktur\n入力: piktur\n最終形: 描ᴾᴷ\n漢字: 描\n識別子: pk\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:3144",
+      "priority": 0,
+      "sourceRoot": "piktur",
+      "type": "piv",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 3144
+    }
+  },
+  "expected_target_items": {
+    "desegn": {
+      "prefix": "desegn",
+      "body": "描ᴰ",
+      "kanji": "描",
+      "detail": "desegn → 描ᴰ (basic, F=26)",
+      "documentation": "語根: desegn\n入力: desegn\n最終形: 描ᴰ\n漢字: 描\n識別子: d\n型: basic\nF(汎用性): 26\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:2964",
+      "priority": 0,
+      "sourceRoot": "desegn",
+      "type": "basic",
+      "frequency": 26,
+      "base": false,
+      "sourceLine": 2964
+    },
+    "piktur": {
+      "prefix": "piktur",
+      "body": "绘",
+      "kanji": "绘",
+      "detail": "piktur → 绘 (piv, F=1, 基本形)",
+      "documentation": "語根: piktur\n入力: piktur\n最終形: 绘\n漢字: 绘\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:3144",
+      "priority": 0,
+      "sourceRoot": "piktur",
+      "type": "piv",
+      "frequency": 1,
+      "base": true,
+      "sourceLine": 3144
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "ff23643214fce218393063a3ca569df8182fcdbbf2f5dd17738ff1a5f9ea6c24",
+  "safe_reverse_aliases": {
+    "描ᴾᴷ": "piktur"
+  },
+  "ownership_transfer": {
+    "绘": [
+      "desegn",
+      "piktur"
+    ]
+  },
+  "existing_identifier_owners_unchanged": false,
+  "only_identifier_owner_change": "desegn gains ᴰ; piktur becomes the unmarked owner of 绘; pentr and all unrelated identifiers remain unchanged",
+  "reason": "Explicit adoption desegn=描ᴰ and piktur=绘, preserving pentr=描 and ukij=浮世绘. Root-specific glyph changes only, no gloss or decomposition changes. Current unmarked 绘 prioritizes piktur, fixed legacy preserves desegn, old 描ᴾᴷ remains a piktur inverse alias."
+}

@@ -1,0 +1,50 @@
+{
+  "revision": "invit-nefrit-20261111",
+  "changes": {
+    "invit": [
+      "邀",
+      "招"
+    ]
+  },
+  "documentation_only_changes": {},
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "96e88b149ce23d7a5d7538bc34ab9fbe570f2ec865730509e524212a842cdf4c",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "invit": {
+      "prefix": "invit",
+      "body": "邀",
+      "kanji": "邀",
+      "detail": "invit → 邀 (basic, F=14, 基本形)",
+      "documentation": "語根: invit\n入力: invit\n最終形: 邀\n漢字: 邀\n識別子: なし\n型: basic\nF(汎用性): 14\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:1893",
+      "priority": 0,
+      "sourceRoot": "invit",
+      "type": "basic",
+      "frequency": 14,
+      "base": true,
+      "sourceLine": 1893
+    }
+  },
+  "expected_target_items": {
+    "invit": {
+      "prefix": "invit",
+      "body": "招",
+      "kanji": "招",
+      "detail": "invit → 招 (basic, F=14, 基本形)",
+      "documentation": "語根: invit\n入力: invit\n最終形: 招\n漢字: 招\n識別子: なし\n型: basic\nF(汎用性): 14\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:1893",
+      "priority": 0,
+      "sourceRoot": "invit",
+      "type": "basic",
+      "frequency": 14,
+      "base": true,
+      "sourceLine": 1893
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "4c66bb0b359e17aeb1015b2295ed884f36e5c63fe12a1ac07da302bba5e9e4d7",
+  "safe_reverse_aliases": {
+    "邀": "invit"
+  },
+  "mineral_sense_policy": "Separate explicit occurrence table; never offered as the default nefrit autocomplete."
+}

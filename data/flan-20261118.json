@@ -1,0 +1,308 @@
+{
+  "revision": "flan-20261118",
+  "changes": {
+    "flan": [
+      "蛋奶",
+      "饼ᶠ"
+    ]
+  },
+  "documentation_only_changes": {
+    "biskvit": {
+      "group_count": [
+        8,
+        9
+      ]
+    },
+    "keks": {
+      "group_count": [
+        8,
+        9
+      ]
+    },
+    "kraken": {
+      "group_count": [
+        8,
+        9
+      ]
+    },
+    "kresp": {
+      "group_count": [
+        8,
+        9
+      ]
+    },
+    "oblat": {
+      "group_count": [
+        8,
+        9
+      ]
+    },
+    "pic": {
+      "group_count": [
+        8,
+        9
+      ]
+    },
+    "tort": {
+      "group_count": [
+        8,
+        9
+      ]
+    },
+    "vafl": {
+      "group_count": [
+        8,
+        9
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "dfdaf721313478617d29be06cd3f28630dcc0379c2d70f4c923c2294f2373cb9",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "biskvit": {
+      "prefix": "biskvit",
+      "body": "饼ᴮ",
+      "kanji": "饼",
+      "detail": "biskvit → 饼ᴮ (basic, F=3)",
+      "documentation": "語根: biskvit\n入力: biskvit\n最終形: 饼ᴮ\n漢字: 饼\n識別子: b\n型: basic\nF(汎用性): 3\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:4493",
+      "priority": 0,
+      "sourceRoot": "biskvit",
+      "type": "basic",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 4493
+    },
+    "flan": {
+      "prefix": "flan",
+      "body": "蛋奶",
+      "kanji": "蛋奶",
+      "detail": "flan → 蛋奶 (pejvo, F=2, 基本形)",
+      "documentation": "語根: flan\n入力: flan\n最終形: 蛋奶\n漢字: 蛋奶\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8285",
+      "priority": 0,
+      "sourceRoot": "flan",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 8285
+    },
+    "keks": {
+      "prefix": "keks",
+      "body": "饼ᴷˢ",
+      "kanji": "饼",
+      "detail": "keks → 饼ᴷˢ (pejvo, F=1)",
+      "documentation": "語根: keks\n入力: keks\n最終形: 饼ᴷˢ\n漢字: 饼\n識別子: ks\n型: pejvo\nF(汎用性): 1\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:4499",
+      "priority": 0,
+      "sourceRoot": "keks",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 4499
+    },
+    "kraken": {
+      "prefix": "kraken",
+      "body": "饼ᴷᴷ",
+      "kanji": "饼",
+      "detail": "kraken → 饼ᴷᴷ (pejvo, F=2)",
+      "documentation": "語根: kraken\n入力: kraken\n最終形: 饼ᴷᴷ\n漢字: 饼\n識別子: kk\n型: pejvo\nF(汎用性): 2\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:4498",
+      "priority": 0,
+      "sourceRoot": "kraken",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 4498
+    },
+    "kresp": {
+      "prefix": "kresp",
+      "body": "饼ᴷ",
+      "kanji": "饼",
+      "detail": "kresp → 饼ᴷ (pejvo, F=2)",
+      "documentation": "語根: kresp\n入力: kresp\n最終形: 饼ᴷ\n漢字: 饼\n識別子: k\n型: pejvo\nF(汎用性): 2\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:4497",
+      "priority": 0,
+      "sourceRoot": "kresp",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 4497
+    },
+    "oblat": {
+      "prefix": "oblat",
+      "body": "饼ᴼ",
+      "kanji": "饼",
+      "detail": "oblat → 饼ᴼ (pejvo, F=2)",
+      "documentation": "語根: oblat\n入力: oblat\n最終形: 饼ᴼ\n漢字: 饼\n識別子: o\n型: pejvo\nF(汎用性): 2\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:4496",
+      "priority": 0,
+      "sourceRoot": "oblat",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 4496
+    },
+    "pic": {
+      "prefix": "pic",
+      "body": "饼ᴾ",
+      "kanji": "饼",
+      "detail": "pic → 饼ᴾ (pejvo, F=3)",
+      "documentation": "語根: pic\n入力: pic\n最終形: 饼ᴾ\n漢字: 饼\n識別子: p\n型: pejvo\nF(汎用性): 3\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:4494",
+      "priority": 0,
+      "sourceRoot": "pic",
+      "type": "pejvo",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 4494
+    },
+    "tort": {
+      "prefix": "tort",
+      "body": "饼",
+      "kanji": "饼",
+      "detail": "tort → 饼 (basic, F=7, 基本形)",
+      "documentation": "語根: tort\n入力: tort\n最終形: 饼\n漢字: 饼\n識別子: なし\n型: basic\nF(汎用性): 7\nグループ数: 8\n基本形: yes\n出典: _identifier_sidecar.tsv:4492",
+      "priority": 0,
+      "sourceRoot": "tort",
+      "type": "basic",
+      "frequency": 7,
+      "base": true,
+      "sourceLine": 4492
+    },
+    "vafl": {
+      "prefix": "vafl",
+      "body": "饼ⱽ",
+      "kanji": "饼",
+      "detail": "vafl → 饼ⱽ (pejvo, F=5)",
+      "documentation": "語根: vafl\n入力: vafl\n最終形: 饼ⱽ\n漢字: 饼\n識別子: v\n型: pejvo\nF(汎用性): 5\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:4495",
+      "priority": 0,
+      "sourceRoot": "vafl",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 4495
+    }
+  },
+  "expected_target_items": {
+    "biskvit": {
+      "prefix": "biskvit",
+      "body": "饼ᴮ",
+      "kanji": "饼",
+      "detail": "biskvit → 饼ᴮ (basic, F=3)",
+      "documentation": "語根: biskvit\n入力: biskvit\n最終形: 饼ᴮ\n漢字: 饼\n識別子: b\n型: basic\nF(汎用性): 3\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:4493",
+      "priority": 0,
+      "sourceRoot": "biskvit",
+      "type": "basic",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 4493
+    },
+    "flan": {
+      "prefix": "flan",
+      "body": "饼ᶠ",
+      "kanji": "饼",
+      "detail": "flan → 饼ᶠ (pejvo, F=2)",
+      "documentation": "語根: flan\n入力: flan\n最終形: 饼ᶠ\n漢字: 饼\n識別子: f\n型: pejvo\nF(汎用性): 2\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:8285",
+      "priority": 0,
+      "sourceRoot": "flan",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 8285
+    },
+    "keks": {
+      "prefix": "keks",
+      "body": "饼ᴷˢ",
+      "kanji": "饼",
+      "detail": "keks → 饼ᴷˢ (pejvo, F=1)",
+      "documentation": "語根: keks\n入力: keks\n最終形: 饼ᴷˢ\n漢字: 饼\n識別子: ks\n型: pejvo\nF(汎用性): 1\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:4499",
+      "priority": 0,
+      "sourceRoot": "keks",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 4499
+    },
+    "kraken": {
+      "prefix": "kraken",
+      "body": "饼ᴷᴷ",
+      "kanji": "饼",
+      "detail": "kraken → 饼ᴷᴷ (pejvo, F=2)",
+      "documentation": "語根: kraken\n入力: kraken\n最終形: 饼ᴷᴷ\n漢字: 饼\n識別子: kk\n型: pejvo\nF(汎用性): 2\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:4498",
+      "priority": 0,
+      "sourceRoot": "kraken",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 4498
+    },
+    "kresp": {
+      "prefix": "kresp",
+      "body": "饼ᴷ",
+      "kanji": "饼",
+      "detail": "kresp → 饼ᴷ (pejvo, F=2)",
+      "documentation": "語根: kresp\n入力: kresp\n最終形: 饼ᴷ\n漢字: 饼\n識別子: k\n型: pejvo\nF(汎用性): 2\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:4497",
+      "priority": 0,
+      "sourceRoot": "kresp",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 4497
+    },
+    "oblat": {
+      "prefix": "oblat",
+      "body": "饼ᴼ",
+      "kanji": "饼",
+      "detail": "oblat → 饼ᴼ (pejvo, F=2)",
+      "documentation": "語根: oblat\n入力: oblat\n最終形: 饼ᴼ\n漢字: 饼\n識別子: o\n型: pejvo\nF(汎用性): 2\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:4496",
+      "priority": 0,
+      "sourceRoot": "oblat",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 4496
+    },
+    "pic": {
+      "prefix": "pic",
+      "body": "饼ᴾ",
+      "kanji": "饼",
+      "detail": "pic → 饼ᴾ (pejvo, F=3)",
+      "documentation": "語根: pic\n入力: pic\n最終形: 饼ᴾ\n漢字: 饼\n識別子: p\n型: pejvo\nF(汎用性): 3\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:4494",
+      "priority": 0,
+      "sourceRoot": "pic",
+      "type": "pejvo",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 4494
+    },
+    "tort": {
+      "prefix": "tort",
+      "body": "饼",
+      "kanji": "饼",
+      "detail": "tort → 饼 (basic, F=7, 基本形)",
+      "documentation": "語根: tort\n入力: tort\n最終形: 饼\n漢字: 饼\n識別子: なし\n型: basic\nF(汎用性): 7\nグループ数: 9\n基本形: yes\n出典: _identifier_sidecar.tsv:4492",
+      "priority": 0,
+      "sourceRoot": "tort",
+      "type": "basic",
+      "frequency": 7,
+      "base": true,
+      "sourceLine": 4492
+    },
+    "vafl": {
+      "prefix": "vafl",
+      "body": "饼ⱽ",
+      "kanji": "饼",
+      "detail": "vafl → 饼ⱽ (pejvo, F=5)",
+      "documentation": "語根: vafl\n入力: vafl\n最終形: 饼ⱽ\n漢字: 饼\n識別子: v\n型: pejvo\nF(汎用性): 5\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:4495",
+      "priority": 0,
+      "sourceRoot": "vafl",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 4495
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "bfadb07e1549f91584879302a47c722ac286dc274e687ffc29d88a692b14dc10",
+  "safe_reverse_aliases": {
+    "蛋奶": "flan"
+  },
+  "ownership_transfer": {},
+  "reason": "Approved flan=饼ᶠ. Share the established pastry character while retaining fruit-tart and custard-tart learning meanings. Keep 蛋奶 as a safe historical inverse alias, preserve longer 蛋奶酥=sufle and every existing 饼 identifier. Fixed legacy, annotations and segmentation are unchanged."
+}

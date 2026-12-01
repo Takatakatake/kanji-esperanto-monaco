@@ -1,0 +1,52 @@
+{
+  "revision": "rekrut-20261115",
+  "changes": {
+    "rekrut": [
+      "征募",
+      "新兵"
+    ]
+  },
+  "documentation_only_changes": {},
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "b440f4cb563bd2d55f58c1818169860c153b47bda5d9cd6208d5c3bc81b5d8ba",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "rekrut": {
+      "prefix": "rekrut",
+      "body": "征募",
+      "kanji": "征募",
+      "detail": "rekrut → 征募 (pejvo, F=8, 基本形)",
+      "documentation": "語根: rekrut\n入力: rekrut\n最終形: 征募\n漢字: 征募\n識別子: なし\n型: pejvo\nF(汎用性): 8\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6390",
+      "priority": 0,
+      "sourceRoot": "rekrut",
+      "type": "pejvo",
+      "frequency": 8,
+      "base": true,
+      "sourceLine": 6390
+    }
+  },
+  "expected_target_items": {
+    "rekrut": {
+      "prefix": "rekrut",
+      "body": "新兵",
+      "kanji": "新兵",
+      "detail": "rekrut → 新兵 (pejvo, F=8, 基本形)",
+      "documentation": "語根: rekrut\n入力: rekrut\n最終形: 新兵\n漢字: 新兵\n識別子: なし\n型: pejvo\nF(汎用性): 8\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6390",
+      "priority": 0,
+      "sourceRoot": "rekrut",
+      "type": "pejvo",
+      "frequency": 8,
+      "base": true,
+      "sourceLine": 6390
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "3ce5508c7f0a6866e80faa646d8860f8e2d115370f2ae1bc758f8d4ab84544c2",
+  "safe_reverse_aliases": {
+    "征募": "rekrut"
+  },
+  "ownership_transfer": {},
+  "existing_identifier_owners_unchanged": true,
+  "reason": "Explicit adoption rekrut=新兵 to make the new recruit noun clear, sharing 新 and 兵. Preserve all existing segmentation, glosses, identifiers, and old 征募 inverse alias."
+}

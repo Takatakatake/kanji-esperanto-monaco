@@ -1,0 +1,216 @@
+{
+  "revision": "admir-20261113",
+  "changes": {
+    "admir": [
+      "佩",
+      "赏"
+    ],
+    "aprez": [
+      "赏",
+      "赏ᴬᴾ"
+    ]
+  },
+  "documentation_only_changes": {
+    "aprec": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "gratif": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "gratifik": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "gratifikaci": {
+      "group_count": [
+        5,
+        6
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "6680302c1a91fc9a502d40a791220350ee6166db501e1bcd63b3e7eaf978789b",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "admir": {
+      "prefix": "admir",
+      "body": "佩",
+      "kanji": "佩",
+      "detail": "admir → 佩 (basic, F=11, 基本形)",
+      "documentation": "語根: admir\n入力: admir\n最終形: 佩\n漢字: 佩\n識別子: なし\n型: basic\nF(汎用性): 11\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:3616",
+      "priority": 0,
+      "sourceRoot": "admir",
+      "type": "basic",
+      "frequency": 11,
+      "base": true,
+      "sourceLine": 3616
+    },
+    "aprec": {
+      "prefix": "aprec",
+      "body": "赏ᴬᶜ",
+      "kanji": "赏",
+      "detail": "aprec → 赏ᴬᶜ (pejvo, F=1)",
+      "documentation": "語根: aprec\n入力: aprec\n最終形: 赏ᴬᶜ\n漢字: 赏\n識別子: ac\n型: pejvo\nF(汎用性): 1\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:7717",
+      "priority": 0,
+      "sourceRoot": "aprec",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 7717
+    },
+    "aprez": {
+      "prefix": "aprez",
+      "body": "赏",
+      "kanji": "赏",
+      "detail": "aprez → 赏 (pejvo, F=2, 基本形)",
+      "documentation": "語根: aprez\n入力: aprez\n最終形: 赏\n漢字: 赏\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 5\n基本形: yes\n出典: _identifier_sidecar.tsv:7715",
+      "priority": 0,
+      "sourceRoot": "aprez",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 7715
+    },
+    "gratif": {
+      "prefix": "gratif",
+      "body": "赏ᴳᴿ",
+      "kanji": "赏",
+      "detail": "gratif → 赏ᴳᴿ (pejvo, F=1)",
+      "documentation": "語根: gratif\n入力: gratif\n最終形: 赏ᴳᴿ\n漢字: 赏\n識別子: gr\n型: pejvo\nF(汎用性): 1\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:7718",
+      "priority": 0,
+      "sourceRoot": "gratif",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 7718
+    },
+    "gratifik": {
+      "prefix": "gratifik",
+      "body": "赏ᴳ",
+      "kanji": "赏",
+      "detail": "gratifik → 赏ᴳ (pejvo, F=2)",
+      "documentation": "語根: gratifik\n入力: gratifik\n最終形: 赏ᴳ\n漢字: 赏\n識別子: g\n型: pejvo\nF(汎用性): 2\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:7716",
+      "priority": 0,
+      "sourceRoot": "gratifik",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 7716
+    },
+    "gratifikaci": {
+      "prefix": "gratifikaci",
+      "body": "赏ᴳᶜ",
+      "kanji": "赏",
+      "detail": "gratifikaci → 赏ᴳᶜ (pejvo, F=1)",
+      "documentation": "語根: gratifikaci\n入力: gratifikaci\n最終形: 赏ᴳᶜ\n漢字: 赏\n識別子: gc\n型: pejvo\nF(汎用性): 1\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:7719",
+      "priority": 0,
+      "sourceRoot": "gratifikaci",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 7719
+    }
+  },
+  "expected_target_items": {
+    "admir": {
+      "prefix": "admir",
+      "body": "赏",
+      "kanji": "赏",
+      "detail": "admir → 赏 (basic, F=11, 基本形)",
+      "documentation": "語根: admir\n入力: admir\n最終形: 赏\n漢字: 赏\n識別子: なし\n型: basic\nF(汎用性): 11\nグループ数: 6\n基本形: yes\n出典: _identifier_sidecar.tsv:3616",
+      "priority": 0,
+      "sourceRoot": "admir",
+      "type": "basic",
+      "frequency": 11,
+      "base": true,
+      "sourceLine": 3616
+    },
+    "aprec": {
+      "prefix": "aprec",
+      "body": "赏ᴬᶜ",
+      "kanji": "赏",
+      "detail": "aprec → 赏ᴬᶜ (pejvo, F=1)",
+      "documentation": "語根: aprec\n入力: aprec\n最終形: 赏ᴬᶜ\n漢字: 赏\n識別子: ac\n型: pejvo\nF(汎用性): 1\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:7717",
+      "priority": 0,
+      "sourceRoot": "aprec",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 7717
+    },
+    "aprez": {
+      "prefix": "aprez",
+      "body": "赏ᴬᴾ",
+      "kanji": "赏",
+      "detail": "aprez → 赏ᴬᴾ (pejvo, F=2)",
+      "documentation": "語根: aprez\n入力: aprez\n最終形: 赏ᴬᴾ\n漢字: 赏\n識別子: ap\n型: pejvo\nF(汎用性): 2\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:7715",
+      "priority": 0,
+      "sourceRoot": "aprez",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 7715
+    },
+    "gratif": {
+      "prefix": "gratif",
+      "body": "赏ᴳᴿ",
+      "kanji": "赏",
+      "detail": "gratif → 赏ᴳᴿ (pejvo, F=1)",
+      "documentation": "語根: gratif\n入力: gratif\n最終形: 赏ᴳᴿ\n漢字: 赏\n識別子: gr\n型: pejvo\nF(汎用性): 1\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:7718",
+      "priority": 0,
+      "sourceRoot": "gratif",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 7718
+    },
+    "gratifik": {
+      "prefix": "gratifik",
+      "body": "赏ᴳ",
+      "kanji": "赏",
+      "detail": "gratifik → 赏ᴳ (pejvo, F=2)",
+      "documentation": "語根: gratifik\n入力: gratifik\n最終形: 赏ᴳ\n漢字: 赏\n識別子: g\n型: pejvo\nF(汎用性): 2\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:7716",
+      "priority": 0,
+      "sourceRoot": "gratifik",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 7716
+    },
+    "gratifikaci": {
+      "prefix": "gratifikaci",
+      "body": "赏ᴳᶜ",
+      "kanji": "赏",
+      "detail": "gratifikaci → 赏ᴳᶜ (pejvo, F=1)",
+      "documentation": "語根: gratifikaci\n入力: gratifikaci\n最終形: 赏ᴳᶜ\n漢字: 赏\n識別子: gc\n型: pejvo\nF(汎用性): 1\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:7719",
+      "priority": 0,
+      "sourceRoot": "gratifikaci",
+      "type": "pejvo",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 7719
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "9f021d8589ececf6f9ffc10815da3f6b359deba30f41458a1ac7710146354a53",
+  "safe_reverse_aliases": {
+    "佩": "admir"
+  },
+  "ownership_transfer": {
+    "赏": [
+      "aprez",
+      "admir"
+    ]
+  },
+  "no_aprez_alias_for_transferred_display": true,
+  "reason": "User adoption 2026-11-13: admir shares 赏 with appreciation. Existing identifier algorithm reallocates aprez to 赏ᴬᴾ. Retain 佩 as a reverse-only alias, never alias 赏 back to aprez. Fixed legacy and explicit mineral sense stay unchanged."
+}

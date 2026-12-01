@@ -1,0 +1,42 @@
+{
+  "revision": "unci-fenikopter-20261123",
+  "changes": {
+    "unci": {
+      "old": "兽ᵁᶜ",
+      "current": "豹ᵁ"
+    },
+    "fenikopter": {
+      "old": "鸟ᶠᴾ",
+      "current": "火烈鸟ᶠᴱ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "兽ᵁᶜ": "unci",
+    "鸟ᶠᴾ": "fenikopter"
+  },
+  "ownership_transfers": {},
+  "group_counts": {
+    "鸟": [
+      144,
+      143
+    ],
+    "兽": [
+      75,
+      74
+    ],
+    "豹": [
+      4,
+      5
+    ],
+    "火烈鸟": [
+      1,
+      2
+    ]
+  },
+  "canonical_sidecar_sha256": "1d6a2f94fadfcaa90c85e54f27fd98cb7ecaccb0cecbb3c2431677c4a456884c",
+  "baseline_monaco_sha256": "06b65229fc00c3f1d8d15d87fe0a44caa4b06c44a081bc4dc5cec536ad89eb95",
+  "current_monaco_sha256": "2e28f3f39e6fcba460145cce33572885da2a493af64a65f7284cbc82d2dba889",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10638,
+  "group_count_documentation_changes": 222
+}

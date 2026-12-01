@@ -1,0 +1,244 @@
+{
+  "revision": "ego-20261115",
+  "changes": {
+    "ego": [
+      "吾",
+      "我ᴱ"
+    ],
+    "egoist": [
+      "己ᴱ",
+      "我ᴱ家"
+    ]
+  },
+  "documentation_only_changes": {
+    "mi": {
+      "group_count": [
+        2,
+        3
+      ]
+    },
+    "atm": {
+      "group_count": [
+        2,
+        3
+      ]
+    },
+    "si": {
+      "group_count": [
+        4,
+        3
+      ]
+    },
+    "propr": {
+      "group_count": [
+        4,
+        3
+      ]
+    },
+    "propriet": {
+      "group_count": [
+        4,
+        3
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "b0cc1ba07a62c47926127947286f856ab8853ef5912d968fe32253655ebe9b1a",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "ego": {
+      "prefix": "ego",
+      "body": "吾",
+      "kanji": "吾",
+      "detail": "ego → 吾 (pejvo, F=9, 基本形)",
+      "documentation": "語根: ego\n入力: ego\n最終形: 吾\n漢字: 吾\n識別子: なし\n型: pejvo\nF(汎用性): 9\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6266",
+      "priority": 0,
+      "sourceRoot": "ego",
+      "type": "pejvo",
+      "frequency": 9,
+      "base": true,
+      "sourceLine": 6266
+    },
+    "egoist": {
+      "prefix": "egoist",
+      "body": "己ᴱ",
+      "kanji": "己",
+      "detail": "egoist → 己ᴱ (basic, F=0)",
+      "documentation": "語根: egoist\n入力: egoist\n最終形: 己ᴱ\n漢字: 己\n識別子: e\n型: basic\nF(汎用性): 0\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:726",
+      "priority": 0,
+      "sourceRoot": "egoist",
+      "type": "basic",
+      "frequency": 0,
+      "base": false,
+      "sourceLine": 726
+    },
+    "mi": {
+      "prefix": "mi",
+      "body": "我",
+      "kanji": "我",
+      "detail": "mi → 我 (func, F=20, 基本形)",
+      "documentation": "語根: mi\n入力: mi\n最終形: 我\n漢字: 我\n識別子: なし\n型: func\nF(汎用性): 20\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:697",
+      "priority": 0,
+      "sourceRoot": "mi",
+      "type": "func",
+      "frequency": 20,
+      "base": true,
+      "sourceLine": 697
+    },
+    "atm": {
+      "prefix": "atm",
+      "body": "我ᴬ",
+      "kanji": "我",
+      "detail": "atm → 我ᴬ (piv, F=2)",
+      "documentation": "語根: atm\n入力: atm\n最終形: 我ᴬ\n漢字: 我\n識別子: a\n型: piv\nF(汎用性): 2\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:698",
+      "priority": 0,
+      "sourceRoot": "atm",
+      "type": "piv",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 698
+    },
+    "si": {
+      "prefix": "si",
+      "body": "己",
+      "kanji": "己",
+      "detail": "si → 己 (func, F=95, 基本形)",
+      "documentation": "語根: si\n入力: si\n最終形: 己\n漢字: 己\n識別子: なし\n型: func\nF(汎用性): 95\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:724",
+      "priority": 0,
+      "sourceRoot": "si",
+      "type": "func",
+      "frequency": 95,
+      "base": true,
+      "sourceLine": 724
+    },
+    "propr": {
+      "prefix": "propr",
+      "body": "己ᴾ",
+      "kanji": "己",
+      "detail": "propr → 己ᴾ (basic, F=32)",
+      "documentation": "語根: propr\n入力: propr\n最終形: 己ᴾ\n漢字: 己\n識別子: p\n型: basic\nF(汎用性): 32\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:725",
+      "priority": 0,
+      "sourceRoot": "propr",
+      "type": "basic",
+      "frequency": 32,
+      "base": false,
+      "sourceLine": 725
+    },
+    "propriet": {
+      "prefix": "propriet",
+      "body": "己ᴾᵀ",
+      "kanji": "己",
+      "detail": "propriet → 己ᴾᵀ (pejvo, F=8)",
+      "documentation": "語根: propriet\n入力: propriet\n最終形: 己ᴾᵀ\n漢字: 己\n識別子: pt\n型: pejvo\nF(汎用性): 8\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:727",
+      "priority": 0,
+      "sourceRoot": "propriet",
+      "type": "pejvo",
+      "frequency": 8,
+      "base": false,
+      "sourceLine": 727
+    }
+  },
+  "expected_target_items": {
+    "ego": {
+      "prefix": "ego",
+      "body": "我ᴱ",
+      "kanji": "我",
+      "detail": "ego → 我ᴱ (pejvo, F=9)",
+      "documentation": "語根: ego\n入力: ego\n最終形: 我ᴱ\n漢字: 我\n識別子: e\n型: pejvo\nF(汎用性): 9\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:6266",
+      "priority": 0,
+      "sourceRoot": "ego",
+      "type": "pejvo",
+      "frequency": 9,
+      "base": false,
+      "sourceLine": 6266
+    },
+    "egoist": {
+      "prefix": "egoist",
+      "body": "我ᴱ家",
+      "kanji": "我ᴱ家",
+      "detail": "egoist → 我ᴱ家 (basic, F=0, 基本形)",
+      "documentation": "語根: egoist\n入力: egoist\n最終形: 我ᴱ家\n漢字: 我ᴱ家\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:726",
+      "priority": 0,
+      "sourceRoot": "egoist",
+      "type": "basic",
+      "frequency": 0,
+      "base": true,
+      "sourceLine": 726
+    },
+    "mi": {
+      "prefix": "mi",
+      "body": "我",
+      "kanji": "我",
+      "detail": "mi → 我 (func, F=20, 基本形)",
+      "documentation": "語根: mi\n入力: mi\n最終形: 我\n漢字: 我\n識別子: なし\n型: func\nF(汎用性): 20\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:697",
+      "priority": 0,
+      "sourceRoot": "mi",
+      "type": "func",
+      "frequency": 20,
+      "base": true,
+      "sourceLine": 697
+    },
+    "atm": {
+      "prefix": "atm",
+      "body": "我ᴬ",
+      "kanji": "我",
+      "detail": "atm → 我ᴬ (piv, F=2)",
+      "documentation": "語根: atm\n入力: atm\n最終形: 我ᴬ\n漢字: 我\n識別子: a\n型: piv\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:698",
+      "priority": 0,
+      "sourceRoot": "atm",
+      "type": "piv",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 698
+    },
+    "si": {
+      "prefix": "si",
+      "body": "己",
+      "kanji": "己",
+      "detail": "si → 己 (func, F=95, 基本形)",
+      "documentation": "語根: si\n入力: si\n最終形: 己\n漢字: 己\n識別子: なし\n型: func\nF(汎用性): 95\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:724",
+      "priority": 0,
+      "sourceRoot": "si",
+      "type": "func",
+      "frequency": 95,
+      "base": true,
+      "sourceLine": 724
+    },
+    "propr": {
+      "prefix": "propr",
+      "body": "己ᴾ",
+      "kanji": "己",
+      "detail": "propr → 己ᴾ (basic, F=32)",
+      "documentation": "語根: propr\n入力: propr\n最終形: 己ᴾ\n漢字: 己\n識別子: p\n型: basic\nF(汎用性): 32\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:725",
+      "priority": 0,
+      "sourceRoot": "propr",
+      "type": "basic",
+      "frequency": 32,
+      "base": false,
+      "sourceLine": 725
+    },
+    "propriet": {
+      "prefix": "propriet",
+      "body": "己ᴾᵀ",
+      "kanji": "己",
+      "detail": "propriet → 己ᴾᵀ (pejvo, F=8)",
+      "documentation": "語根: propriet\n入力: propriet\n最終形: 己ᴾᵀ\n漢字: 己\n識別子: pt\n型: pejvo\nF(汎用性): 8\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:727",
+      "priority": 0,
+      "sourceRoot": "propriet",
+      "type": "pejvo",
+      "frequency": 8,
+      "base": false,
+      "sourceLine": 727
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "44501e6f0ed6701a9d68a8a495f18acd58e67bde81ff9c3bce13a6303d9fa993",
+  "safe_reverse_aliases": {
+    "吾": "ego",
+    "己ᴱ": "egoist"
+  },
+  "ownership_transfer": {},
+  "existing_identifier_owners_unchanged": true,
+  "reason": "Explicit adoption ego=我ᴱ and whole egoist=我ᴱ家, consistent with active ego+ist. Keep klorofil=叶绿 and old 吾/己ᴱ reverse aliases."
+}

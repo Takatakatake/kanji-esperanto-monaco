@@ -1,0 +1,74 @@
+{
+  "revision": "hektar-dig-20261120",
+  "changes": {
+    "izatis": {
+      "old": "兽ᴵ",
+      "current": "狐ᴵ"
+    },
+    "mug": {
+      "old": "木ᴹᵁ",
+      "current": "松ᴹ"
+    },
+    "dig": {
+      "old": "拦",
+      "current": "堤"
+    },
+    "g^et": {
+      "old": "堤",
+      "current": "堤ᴳ̂"
+    },
+    "klementin": {
+      "old": "木ᴷᴸᴱ",
+      "current": "橘ᴷ"
+    },
+    "hektar": {
+      "old": "公顷",
+      "current": "百亩ᴴ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "兽ᴵ": "izatis",
+    "木ᴹᵁ": "mug",
+    "拦": "dig",
+    "木ᴷᴸᴱ": "klementin",
+    "公顷": "hektar"
+  },
+  "ownership_transfers": {
+    "堤": {
+      "old": "ĝet",
+      "current": "dig"
+    }
+  },
+  "group_counts": {
+    "木": [
+      269,
+      267
+    ],
+    "兽": [
+      78,
+      77
+    ],
+    "松": [
+      4,
+      5
+    ],
+    "狐": [
+      1,
+      2
+    ],
+    "堤": [
+      2,
+      3
+    ],
+    "橘": [
+      1,
+      2
+    ]
+  },
+  "canonical_sidecar_sha256": "5fcfc6198eb80c50008e5aef9408ab45aa253ca79134d072e29b995c814dd428",
+  "baseline_monaco_sha256": "121f74fd5d75c3b7434dbd45296fb39be4c6c5398881cefaa709f7ad6269053c",
+  "current_monaco_sha256": "f7682d35dde27fec70312640320cafeb59c5833d2622a7e3a9db493ad662fe54",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10634,
+  "group_count_documentation_changes": 351
+}

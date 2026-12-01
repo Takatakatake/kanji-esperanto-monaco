@@ -1,0 +1,378 @@
+{
+  "revision": "gajn-sor-20261114",
+  "changes": {
+    "gajn": [
+      "赢",
+      "获ᴳ"
+    ],
+    "sor": [
+      "腾",
+      "升ˢ"
+    ]
+  },
+  "documentation_only_changes": {
+    "akir": {
+      "group_count": [
+        3,
+        4
+      ]
+    },
+    "dies": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "his": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "litr": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "obten": {
+      "group_count": [
+        3,
+        4
+      ]
+    },
+    "parvenu": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "promoci": {
+      "group_count": [
+        5,
+        6
+      ]
+    },
+    "rikolt": {
+      "group_count": [
+        3,
+        4
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "3a8bf08533fd750e5ad52c323b26902cfb17cefd67f00a04f5c83b179c7a40c4",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "akir": {
+      "prefix": "akir",
+      "body": "获",
+      "kanji": "获",
+      "detail": "akir → 获 (basic, F=21, 基本形)",
+      "documentation": "語根: akir\n入力: akir\n最終形: 获\n漢字: 获\n識別子: なし\n型: basic\nF(汎用性): 21\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:2905",
+      "priority": 0,
+      "sourceRoot": "akir",
+      "type": "basic",
+      "frequency": 21,
+      "base": true,
+      "sourceLine": 2905
+    },
+    "dies": {
+      "prefix": "dies",
+      "body": "升ᴰ",
+      "kanji": "升",
+      "detail": "dies → 升ᴰ (pejvo, F=2)",
+      "documentation": "語根: dies\n入力: dies\n最終形: 升ᴰ\n漢字: 升\n識別子: d\n型: pejvo\nF(汎用性): 2\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:3460",
+      "priority": 0,
+      "sourceRoot": "dies",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 3460
+    },
+    "gajn": {
+      "prefix": "gajn",
+      "body": "赢",
+      "kanji": "赢",
+      "detail": "gajn → 赢 (basic, F=11, 基本形)",
+      "documentation": "語根: gajn\n入力: gajn\n最終形: 赢\n漢字: 赢\n識別子: なし\n型: basic\nF(汎用性): 11\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:2021",
+      "priority": 0,
+      "sourceRoot": "gajn",
+      "type": "basic",
+      "frequency": 11,
+      "base": true,
+      "sourceLine": 2021
+    },
+    "his": {
+      "prefix": "his",
+      "body": "升ᴴ",
+      "kanji": "升",
+      "detail": "his → 升ᴴ (pejvo, F=6)",
+      "documentation": "語根: his\n入力: his\n最終形: 升ᴴ\n漢字: 升\n識別子: h\n型: pejvo\nF(汎用性): 6\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:3458",
+      "priority": 0,
+      "sourceRoot": "his",
+      "type": "pejvo",
+      "frequency": 6,
+      "base": false,
+      "sourceLine": 3458
+    },
+    "litr": {
+      "prefix": "litr",
+      "body": "升",
+      "kanji": "升",
+      "detail": "litr → 升 (basic, F=7, 基本形)",
+      "documentation": "語根: litr\n入力: litr\n最終形: 升\n漢字: 升\n識別子: なし\n型: basic\nF(汎用性): 7\nグループ数: 5\n基本形: yes\n出典: _identifier_sidecar.tsv:3457",
+      "priority": 0,
+      "sourceRoot": "litr",
+      "type": "basic",
+      "frequency": 7,
+      "base": true,
+      "sourceLine": 3457
+    },
+    "obten": {
+      "prefix": "obten",
+      "body": "获ᴼ",
+      "kanji": "获",
+      "detail": "obten → 获ᴼ (piv, F=1)",
+      "documentation": "語根: obten\n入力: obten\n最終形: 获ᴼ\n漢字: 获\n識別子: o\n型: piv\nF(汎用性): 1\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:2907",
+      "priority": 0,
+      "sourceRoot": "obten",
+      "type": "piv",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 2907
+    },
+    "parvenu": {
+      "prefix": "parvenu",
+      "body": "升ᴾⱽ",
+      "kanji": "升",
+      "detail": "parvenu → 升ᴾⱽ (pejvo, F=3)",
+      "documentation": "語根: parvenu\n入力: parvenu\n最終形: 升ᴾⱽ\n漢字: 升\n識別子: pv\n型: pejvo\nF(汎用性): 3\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:3461",
+      "priority": 0,
+      "sourceRoot": "parvenu",
+      "type": "pejvo",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 3461
+    },
+    "promoci": {
+      "prefix": "promoci",
+      "body": "升ᴾ",
+      "kanji": "升",
+      "detail": "promoci → 升ᴾ (pejvo, F=9)",
+      "documentation": "語根: promoci\n入力: promoci\n最終形: 升ᴾ\n漢字: 升\n識別子: p\n型: pejvo\nF(汎用性): 9\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:3459",
+      "priority": 0,
+      "sourceRoot": "promoci",
+      "type": "pejvo",
+      "frequency": 9,
+      "base": false,
+      "sourceLine": 3459
+    },
+    "rikolt": {
+      "prefix": "rikolt",
+      "body": "获ᴿ",
+      "kanji": "获",
+      "detail": "rikolt → 获ᴿ (basic, F=12)",
+      "documentation": "語根: rikolt\n入力: rikolt\n最終形: 获ᴿ\n漢字: 获\n識別子: r\n型: basic\nF(汎用性): 12\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:2906",
+      "priority": 0,
+      "sourceRoot": "rikolt",
+      "type": "basic",
+      "frequency": 12,
+      "base": false,
+      "sourceLine": 2906
+    },
+    "sor": {
+      "prefix": "sor",
+      "body": "腾",
+      "kanji": "腾",
+      "detail": "sor → 腾 (pejvo, F=4, 基本形)",
+      "documentation": "語根: sor\n入力: sor\n最終形: 腾\n漢字: 腾\n識別子: なし\n型: pejvo\nF(汎用性): 4\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7133",
+      "priority": 0,
+      "sourceRoot": "sor",
+      "type": "pejvo",
+      "frequency": 4,
+      "base": true,
+      "sourceLine": 7133
+    }
+  },
+  "expected_target_items": {
+    "akir": {
+      "prefix": "akir",
+      "body": "获",
+      "kanji": "获",
+      "detail": "akir → 获 (basic, F=21, 基本形)",
+      "documentation": "語根: akir\n入力: akir\n最終形: 获\n漢字: 获\n識別子: なし\n型: basic\nF(汎用性): 21\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:2905",
+      "priority": 0,
+      "sourceRoot": "akir",
+      "type": "basic",
+      "frequency": 21,
+      "base": true,
+      "sourceLine": 2905
+    },
+    "dies": {
+      "prefix": "dies",
+      "body": "升ᴰ",
+      "kanji": "升",
+      "detail": "dies → 升ᴰ (pejvo, F=2)",
+      "documentation": "語根: dies\n入力: dies\n最終形: 升ᴰ\n漢字: 升\n識別子: d\n型: pejvo\nF(汎用性): 2\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:3460",
+      "priority": 0,
+      "sourceRoot": "dies",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 3460
+    },
+    "gajn": {
+      "prefix": "gajn",
+      "body": "获ᴳ",
+      "kanji": "获",
+      "detail": "gajn → 获ᴳ (basic, F=11)",
+      "documentation": "語根: gajn\n入力: gajn\n最終形: 获ᴳ\n漢字: 获\n識別子: g\n型: basic\nF(汎用性): 11\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:2021",
+      "priority": 0,
+      "sourceRoot": "gajn",
+      "type": "basic",
+      "frequency": 11,
+      "base": false,
+      "sourceLine": 2021
+    },
+    "his": {
+      "prefix": "his",
+      "body": "升ᴴ",
+      "kanji": "升",
+      "detail": "his → 升ᴴ (pejvo, F=6)",
+      "documentation": "語根: his\n入力: his\n最終形: 升ᴴ\n漢字: 升\n識別子: h\n型: pejvo\nF(汎用性): 6\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:3458",
+      "priority": 0,
+      "sourceRoot": "his",
+      "type": "pejvo",
+      "frequency": 6,
+      "base": false,
+      "sourceLine": 3458
+    },
+    "litr": {
+      "prefix": "litr",
+      "body": "升",
+      "kanji": "升",
+      "detail": "litr → 升 (basic, F=7, 基本形)",
+      "documentation": "語根: litr\n入力: litr\n最終形: 升\n漢字: 升\n識別子: なし\n型: basic\nF(汎用性): 7\nグループ数: 6\n基本形: yes\n出典: _identifier_sidecar.tsv:3457",
+      "priority": 0,
+      "sourceRoot": "litr",
+      "type": "basic",
+      "frequency": 7,
+      "base": true,
+      "sourceLine": 3457
+    },
+    "obten": {
+      "prefix": "obten",
+      "body": "获ᴼ",
+      "kanji": "获",
+      "detail": "obten → 获ᴼ (piv, F=1)",
+      "documentation": "語根: obten\n入力: obten\n最終形: 获ᴼ\n漢字: 获\n識別子: o\n型: piv\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:2907",
+      "priority": 0,
+      "sourceRoot": "obten",
+      "type": "piv",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 2907
+    },
+    "parvenu": {
+      "prefix": "parvenu",
+      "body": "升ᴾⱽ",
+      "kanji": "升",
+      "detail": "parvenu → 升ᴾⱽ (pejvo, F=3)",
+      "documentation": "語根: parvenu\n入力: parvenu\n最終形: 升ᴾⱽ\n漢字: 升\n識別子: pv\n型: pejvo\nF(汎用性): 3\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:3461",
+      "priority": 0,
+      "sourceRoot": "parvenu",
+      "type": "pejvo",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 3461
+    },
+    "promoci": {
+      "prefix": "promoci",
+      "body": "升ᴾ",
+      "kanji": "升",
+      "detail": "promoci → 升ᴾ (pejvo, F=9)",
+      "documentation": "語根: promoci\n入力: promoci\n最終形: 升ᴾ\n漢字: 升\n識別子: p\n型: pejvo\nF(汎用性): 9\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:3459",
+      "priority": 0,
+      "sourceRoot": "promoci",
+      "type": "pejvo",
+      "frequency": 9,
+      "base": false,
+      "sourceLine": 3459
+    },
+    "rikolt": {
+      "prefix": "rikolt",
+      "body": "获ᴿ",
+      "kanji": "获",
+      "detail": "rikolt → 获ᴿ (basic, F=12)",
+      "documentation": "語根: rikolt\n入力: rikolt\n最終形: 获ᴿ\n漢字: 获\n識別子: r\n型: basic\nF(汎用性): 12\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:2906",
+      "priority": 0,
+      "sourceRoot": "rikolt",
+      "type": "basic",
+      "frequency": 12,
+      "base": false,
+      "sourceLine": 2906
+    },
+    "sor": {
+      "prefix": "sor",
+      "body": "升ˢ",
+      "kanji": "升",
+      "detail": "sor → 升ˢ (pejvo, F=4)",
+      "documentation": "語根: sor\n入力: sor\n最終形: 升ˢ\n漢字: 升\n識別子: s\n型: pejvo\nF(汎用性): 4\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:7133",
+      "priority": 0,
+      "sourceRoot": "sor",
+      "type": "pejvo",
+      "frequency": 4,
+      "base": false,
+      "sourceLine": 7133
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "reference_note_only_changes": [
+    {
+      "baseline_item": {
+        "prefix": "sor",
+        "body": "胞ˢ",
+        "kanji": "胞",
+        "detail": "sor → 胞ˢ (語限定 胞子嚢群: sor/o)",
+        "documentation": "語根: sor\n入力: sor\n最終形: 胞ˢ\n漢字: 胞\n識別子: ˢ\n型: sep(語限定)\n語義: 胞子嚢群\n適用語: sor/o\n注記: 胞子嚢群。sor=腾と別\n基本形: no\n出典: homonym-alt.tsv:166",
+        "priority": 1,
+        "sourceRoot": "sor",
+        "type": "sep",
+        "frequency": 0,
+        "base": false,
+        "sourceLine": 166
+      },
+      "expected_item": {
+        "prefix": "sor",
+        "body": "胞ˢ",
+        "kanji": "胞",
+        "detail": "sor → 胞ˢ (語限定 胞子嚢群: sor/o)",
+        "documentation": "語根: sor\n入力: sor\n最終形: 胞ˢ\n漢字: 胞\n識別子: ˢ\n型: sep(語限定)\n語義: 胞子嚢群\n適用語: sor/o\n注記: 胞子嚢群。sor=升ˢと別\n基本形: no\n出典: homonym-alt.tsv:166",
+        "priority": 1,
+        "sourceRoot": "sor",
+        "type": "sep",
+        "frequency": 0,
+        "base": false,
+        "sourceLine": 166
+      },
+      "old_note": "胞子嚢群。sor=腾と別",
+      "new_note": "胞子嚢群。sor=升ˢと別"
+    }
+  ],
+  "reference_source_sha256": {
+    "_homonym.tsv": "6a9610c1959edb09218a4117233fcd4d835ce64dcc643cfc54dc6663e4752fe2",
+    "_homonym_disp.tsv": "c635161f3242ff538cbc537d88cbbfe9e8fe856013596c69af46b39b019fd521",
+    "_build_homonym.ps1": "e46b60da1818df0bf4ce1643f5bc895f29dd3bc955827d4bfff62c0c9bf8c1d5"
+  },
+  "monaco_homonym_source_sha256": "75f83922bdeeefa921913aa0b1527cd93dc0a97630f0f687783aa8c4b3c75905",
+  "unrelated_items_sha256": "a1881b6d1b7ca825991425640dea03fa05c5f296b8f2224099b70dba593a1455",
+  "safe_reverse_aliases": {
+    "赢": "gajn",
+    "腾": "sor"
+  },
+  "ownership_transfer": {},
+  "existing_identifier_owners_unchanged": true,
+  "reason": "User adopted gajn=获ᴳ and sor=升ˢ. Share existing obtaining/gaining and rising characters, remove sole-use 赢/腾 from current base assignments, retain both as safe reverse aliases. No existing identifier owner changes. Fixed legacy, annotations, segmentation, 智ᴵᴳ/聪 and 洪/洪ᴰ remain unchanged."
+}

@@ -1,0 +1,276 @@
+{
+  "revision": "masag-pauz-20261114",
+  "changes": {
+    "masaĝ": [
+      "摩",
+      "揉ᴹ"
+    ],
+    "paŭz": [
+      "歇",
+      "停ᴾ"
+    ]
+  },
+  "documentation_only_changes": {
+    "halt": {
+      "group_count": [
+        4,
+        5
+      ]
+    },
+    "kape": {
+      "group_count": [
+        4,
+        5
+      ]
+    },
+    "kned": {
+      "group_count": [
+        2,
+        3
+      ]
+    },
+    "stop": {
+      "group_count": [
+        4,
+        5
+      ]
+    },
+    "suspend": {
+      "group_count": [
+        4,
+        5
+      ]
+    },
+    "tau^z": {
+      "group_count": [
+        2,
+        3
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "07617785b58bfde52f2b45696990e694c19d62071c107b066ba62b0253e5cb0b",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "halt": {
+      "prefix": "halt",
+      "body": "停",
+      "kanji": "停",
+      "detail": "halt → 停 (basic, F=31, 基本形)",
+      "documentation": "語根: halt\n入力: halt\n最終形: 停\n漢字: 停\n識別子: なし\n型: basic\nF(汎用性): 31\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:1979",
+      "priority": 0,
+      "sourceRoot": "halt",
+      "type": "basic",
+      "frequency": 31,
+      "base": true,
+      "sourceLine": 1979
+    },
+    "kape": {
+      "prefix": "kape",
+      "body": "停ᴷ",
+      "kanji": "停",
+      "detail": "kape → 停ᴷ (pejvo, F=2)",
+      "documentation": "語根: kape\n入力: kape\n最終形: 停ᴷ\n漢字: 停\n識別子: k\n型: pejvo\nF(汎用性): 2\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1980",
+      "priority": 0,
+      "sourceRoot": "kape",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 1980
+    },
+    "kned": {
+      "prefix": "kned",
+      "body": "揉",
+      "kanji": "揉",
+      "detail": "kned → 揉 (basic, F=8, 基本形)",
+      "documentation": "語根: kned\n入力: kned\n最終形: 揉\n漢字: 揉\n識別子: なし\n型: basic\nF(汎用性): 8\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:4524",
+      "priority": 0,
+      "sourceRoot": "kned",
+      "type": "basic",
+      "frequency": 8,
+      "base": true,
+      "sourceLine": 4524
+    },
+    "masaĝ": {
+      "prefix": "masagx",
+      "body": "摩",
+      "kanji": "摩",
+      "detail": "masaĝ → 摩 (basic, F=3, 基本形)",
+      "documentation": "語根: masaĝ\n入力: masagx\n最終形: 摩\n漢字: 摩\n識別子: なし\n型: basic\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5120",
+      "priority": 0,
+      "sourceRoot": "masaĝ",
+      "type": "basic",
+      "frequency": 3,
+      "base": true,
+      "sourceLine": 5120
+    },
+    "paŭz": {
+      "prefix": "pauxz",
+      "body": "歇",
+      "kanji": "歇",
+      "detail": "paŭz → 歇 (basic, F=9, 基本形)",
+      "documentation": "語根: paŭz\n入力: pauxz\n最終形: 歇\n漢字: 歇\n識別子: なし\n型: basic\nF(汎用性): 9\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:4149",
+      "priority": 0,
+      "sourceRoot": "paŭz",
+      "type": "basic",
+      "frequency": 9,
+      "base": true,
+      "sourceLine": 4149
+    },
+    "stop": {
+      "prefix": "stop",
+      "body": "停ˢᵀ",
+      "kanji": "停",
+      "detail": "stop → 停ˢᵀ (piv, F=1)",
+      "documentation": "語根: stop\n入力: stop\n最終形: 停ˢᵀ\n漢字: 停\n識別子: st\n型: piv\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1982",
+      "priority": 0,
+      "sourceRoot": "stop",
+      "type": "piv",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 1982
+    },
+    "suspend": {
+      "prefix": "suspend",
+      "body": "停ˢ",
+      "kanji": "停",
+      "detail": "suspend → 停ˢ (piv, F=2)",
+      "documentation": "語根: suspend\n入力: suspend\n最終形: 停ˢ\n漢字: 停\n識別子: s\n型: piv\nF(汎用性): 2\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1981",
+      "priority": 0,
+      "sourceRoot": "suspend",
+      "type": "piv",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 1981
+    },
+    "tau^z": {
+      "prefix": "tauxz",
+      "body": "揉ᵀ",
+      "kanji": "揉",
+      "detail": "tau^z → 揉ᵀ (pejvo, F=7)",
+      "documentation": "語根: tau^z\n入力: tauxz\n最終形: 揉ᵀ\n漢字: 揉\n識別子: t\n型: pejvo\nF(汎用性): 7\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:4525",
+      "priority": 0,
+      "sourceRoot": "tau^z",
+      "type": "pejvo",
+      "frequency": 7,
+      "base": false,
+      "sourceLine": 4525
+    }
+  },
+  "expected_target_items": {
+    "halt": {
+      "prefix": "halt",
+      "body": "停",
+      "kanji": "停",
+      "detail": "halt → 停 (basic, F=31, 基本形)",
+      "documentation": "語根: halt\n入力: halt\n最終形: 停\n漢字: 停\n識別子: なし\n型: basic\nF(汎用性): 31\nグループ数: 5\n基本形: yes\n出典: _identifier_sidecar.tsv:1979",
+      "priority": 0,
+      "sourceRoot": "halt",
+      "type": "basic",
+      "frequency": 31,
+      "base": true,
+      "sourceLine": 1979
+    },
+    "kape": {
+      "prefix": "kape",
+      "body": "停ᴷ",
+      "kanji": "停",
+      "detail": "kape → 停ᴷ (pejvo, F=2)",
+      "documentation": "語根: kape\n入力: kape\n最終形: 停ᴷ\n漢字: 停\n識別子: k\n型: pejvo\nF(汎用性): 2\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:1980",
+      "priority": 0,
+      "sourceRoot": "kape",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 1980
+    },
+    "kned": {
+      "prefix": "kned",
+      "body": "揉",
+      "kanji": "揉",
+      "detail": "kned → 揉 (basic, F=8, 基本形)",
+      "documentation": "語根: kned\n入力: kned\n最終形: 揉\n漢字: 揉\n識別子: なし\n型: basic\nF(汎用性): 8\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:4524",
+      "priority": 0,
+      "sourceRoot": "kned",
+      "type": "basic",
+      "frequency": 8,
+      "base": true,
+      "sourceLine": 4524
+    },
+    "masaĝ": {
+      "prefix": "masagx",
+      "body": "揉ᴹ",
+      "kanji": "揉",
+      "detail": "masaĝ → 揉ᴹ (basic, F=3)",
+      "documentation": "語根: masaĝ\n入力: masagx\n最終形: 揉ᴹ\n漢字: 揉\n識別子: m\n型: basic\nF(汎用性): 3\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:5120",
+      "priority": 0,
+      "sourceRoot": "masaĝ",
+      "type": "basic",
+      "frequency": 3,
+      "base": false,
+      "sourceLine": 5120
+    },
+    "paŭz": {
+      "prefix": "pauxz",
+      "body": "停ᴾ",
+      "kanji": "停",
+      "detail": "paŭz → 停ᴾ (basic, F=9)",
+      "documentation": "語根: paŭz\n入力: pauxz\n最終形: 停ᴾ\n漢字: 停\n識別子: p\n型: basic\nF(汎用性): 9\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:4149",
+      "priority": 0,
+      "sourceRoot": "paŭz",
+      "type": "basic",
+      "frequency": 9,
+      "base": false,
+      "sourceLine": 4149
+    },
+    "stop": {
+      "prefix": "stop",
+      "body": "停ˢᵀ",
+      "kanji": "停",
+      "detail": "stop → 停ˢᵀ (piv, F=1)",
+      "documentation": "語根: stop\n入力: stop\n最終形: 停ˢᵀ\n漢字: 停\n識別子: st\n型: piv\nF(汎用性): 1\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:1982",
+      "priority": 0,
+      "sourceRoot": "stop",
+      "type": "piv",
+      "frequency": 1,
+      "base": false,
+      "sourceLine": 1982
+    },
+    "suspend": {
+      "prefix": "suspend",
+      "body": "停ˢ",
+      "kanji": "停",
+      "detail": "suspend → 停ˢ (piv, F=2)",
+      "documentation": "語根: suspend\n入力: suspend\n最終形: 停ˢ\n漢字: 停\n識別子: s\n型: piv\nF(汎用性): 2\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:1981",
+      "priority": 0,
+      "sourceRoot": "suspend",
+      "type": "piv",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 1981
+    },
+    "tau^z": {
+      "prefix": "tauxz",
+      "body": "揉ᵀ",
+      "kanji": "揉",
+      "detail": "tau^z → 揉ᵀ (pejvo, F=7)",
+      "documentation": "語根: tau^z\n入力: tauxz\n最終形: 揉ᵀ\n漢字: 揉\n識別子: t\n型: pejvo\nF(汎用性): 7\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:4525",
+      "priority": 0,
+      "sourceRoot": "tau^z",
+      "type": "pejvo",
+      "frequency": 7,
+      "base": false,
+      "sourceLine": 4525
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "87f41249bd00f0f122dc22c01959b20e67ed89444997ce73b704fed27d509bcd",
+  "safe_reverse_aliases": {
+    "摩": "masaĝ",
+    "歇": "paŭz"
+  },
+  "ownership_transfer": {},
+  "existing_identifier_owners_unchanged": true,
+  "reason": "User adopted masaĝ=揉ᴹ and paŭz=停ᴾ. Share existing kneading/rubbing and stopping characters, remove sole-use 摩/歇 from current base assignments, retain both as safe reverse aliases. No existing identifier owner changes. Fixed legacy, annotations, segmentation, 智ᴵᴳ/聪 and 洪/洪ᴰ remain unchanged."
+}

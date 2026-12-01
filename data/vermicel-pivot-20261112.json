@@ -1,0 +1,375 @@
+{
+  "revision": "vermicel-pivot-20261112",
+  "changes": {
+    "vermic^el": [
+      "粉丝",
+      "细面"
+    ],
+    "pivot": [
+      "旋ᴾ",
+      "轴ᴾ"
+    ],
+    "piruet": [
+      "旋ᴾᴿ",
+      "旋ᴾ"
+    ]
+  },
+  "documentation_only_changes": {
+    "aks": {
+      "group_count": [
+        2,
+        3
+      ]
+    },
+    "ciklon": {
+      "group_count": [
+        8,
+        7
+      ]
+    },
+    "gir": {
+      "group_count": [
+        8,
+        7
+      ]
+    },
+    "giro": {
+      "group_count": [
+        8,
+        7
+      ]
+    },
+    "rotaci": {
+      "group_count": [
+        8,
+        7
+      ]
+    },
+    "spiral": {
+      "group_count": [
+        8,
+        7
+      ]
+    },
+    "s^aft": {
+      "group_count": [
+        2,
+        3
+      ]
+    },
+    "turb": {
+      "group_count": [
+        8,
+        7
+      ]
+    }
+  },
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "711282368ded1205479a65f35c037bab22b4bfa06231705aca20631c669c1d5f",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "aks": {
+      "prefix": "aks",
+      "body": "轴",
+      "kanji": "轴",
+      "detail": "aks → 轴 (basic, F=18, 基本形)",
+      "documentation": "語根: aks\n入力: aks\n最終形: 轴\n漢字: 轴\n識別子: なし\n型: basic\nF(汎用性): 18\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:5434",
+      "priority": 0,
+      "sourceRoot": "aks",
+      "type": "basic",
+      "frequency": 18,
+      "base": true,
+      "sourceLine": 5434
+    },
+    "ciklon": {
+      "prefix": "ciklon",
+      "body": "旋ᶜ",
+      "kanji": "旋",
+      "detail": "ciklon → 旋ᶜ (pejvo, F=5)",
+      "documentation": "語根: ciklon\n入力: ciklon\n最終形: 旋ᶜ\n漢字: 旋\n識別子: c\n型: pejvo\nF(汎用性): 5\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:6116",
+      "priority": 0,
+      "sourceRoot": "ciklon",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 6116
+    },
+    "gir": {
+      "prefix": "gir",
+      "body": "旋",
+      "kanji": "旋",
+      "detail": "gir → 旋 (pejvo, F=5, 基本形)",
+      "documentation": "語根: gir\n入力: gir\n最終形: 旋\n漢字: 旋\n識別子: なし\n型: pejvo\nF(汎用性): 5\nグループ数: 8\n基本形: yes\n出典: _identifier_sidecar.tsv:6110",
+      "priority": 0,
+      "sourceRoot": "gir",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": true,
+      "sourceLine": 6110
+    },
+    "giro": {
+      "prefix": "giro",
+      "body": "旋ᴳᴼ",
+      "kanji": "旋",
+      "detail": "giro → 旋ᴳᴼ (pejvo, F=2)",
+      "documentation": "語根: giro\n入力: giro\n最終形: 旋ᴳᴼ\n漢字: 旋\n識別子: go\n型: pejvo\nF(汎用性): 2\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:6115",
+      "priority": 0,
+      "sourceRoot": "giro",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 6115
+    },
+    "piruet": {
+      "prefix": "piruet",
+      "body": "旋ᴾᴿ",
+      "kanji": "旋",
+      "detail": "piruet → 旋ᴾᴿ (pejvo, F=2)",
+      "documentation": "語根: piruet\n入力: piruet\n最終形: 旋ᴾᴿ\n漢字: 旋\n識別子: pr\n型: pejvo\nF(汎用性): 2\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:6117",
+      "priority": 0,
+      "sourceRoot": "piruet",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 6117
+    },
+    "pivot": {
+      "prefix": "pivot",
+      "body": "旋ᴾ",
+      "kanji": "旋",
+      "detail": "pivot → 旋ᴾ (pejvo, F=8)",
+      "documentation": "語根: pivot\n入力: pivot\n最終形: 旋ᴾ\n漢字: 旋\n識別子: p\n型: pejvo\nF(汎用性): 8\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:6111",
+      "priority": 0,
+      "sourceRoot": "pivot",
+      "type": "pejvo",
+      "frequency": 8,
+      "base": false,
+      "sourceLine": 6111
+    },
+    "rotaci": {
+      "prefix": "rotaci",
+      "body": "旋ᴿ",
+      "kanji": "旋",
+      "detail": "rotaci → 旋ᴿ (pejvo, F=12)",
+      "documentation": "語根: rotaci\n入力: rotaci\n最終形: 旋ᴿ\n漢字: 旋\n識別子: r\n型: pejvo\nF(汎用性): 12\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:6113",
+      "priority": 0,
+      "sourceRoot": "rotaci",
+      "type": "pejvo",
+      "frequency": 12,
+      "base": false,
+      "sourceLine": 6113
+    },
+    "spiral": {
+      "prefix": "spiral",
+      "body": "旋ˢ",
+      "kanji": "旋",
+      "detail": "spiral → 旋ˢ (pejvo, F=14)",
+      "documentation": "語根: spiral\n入力: spiral\n最終形: 旋ˢ\n漢字: 旋\n識別子: s\n型: pejvo\nF(汎用性): 14\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:6112",
+      "priority": 0,
+      "sourceRoot": "spiral",
+      "type": "pejvo",
+      "frequency": 14,
+      "base": false,
+      "sourceLine": 6112
+    },
+    "s^aft": {
+      "prefix": "sxaft",
+      "body": "轴ˢ̂",
+      "kanji": "轴",
+      "detail": "s^aft → 轴ˢ̂ (pejvo, F=5)",
+      "documentation": "語根: s^aft\n入力: sxaft\n最終形: 轴ˢ̂\n漢字: 轴\n識別子: ŝ\n型: pejvo\nF(汎用性): 5\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:5435",
+      "priority": 0,
+      "sourceRoot": "s^aft",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 5435
+    },
+    "turb": {
+      "prefix": "turb",
+      "body": "旋ᵀ",
+      "kanji": "旋",
+      "detail": "turb → 旋ᵀ (pejvo, F=4)",
+      "documentation": "語根: turb\n入力: turb\n最終形: 旋ᵀ\n漢字: 旋\n識別子: t\n型: pejvo\nF(汎用性): 4\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:6114",
+      "priority": 0,
+      "sourceRoot": "turb",
+      "type": "pejvo",
+      "frequency": 4,
+      "base": false,
+      "sourceLine": 6114
+    },
+    "vermic^el": {
+      "prefix": "vermicxel",
+      "body": "粉丝",
+      "kanji": "粉丝",
+      "detail": "vermic^el → 粉丝 (pejvo, F=4, 基本形)",
+      "documentation": "語根: vermic^el\n入力: vermicxel\n最終形: 粉丝\n漢字: 粉丝\n識別子: なし\n型: pejvo\nF(汎用性): 4\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7035",
+      "priority": 0,
+      "sourceRoot": "vermic^el",
+      "type": "pejvo",
+      "frequency": 4,
+      "base": true,
+      "sourceLine": 7035
+    }
+  },
+  "expected_target_items": {
+    "aks": {
+      "prefix": "aks",
+      "body": "轴",
+      "kanji": "轴",
+      "detail": "aks → 轴 (basic, F=18, 基本形)",
+      "documentation": "語根: aks\n入力: aks\n最終形: 轴\n漢字: 轴\n識別子: なし\n型: basic\nF(汎用性): 18\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:5434",
+      "priority": 0,
+      "sourceRoot": "aks",
+      "type": "basic",
+      "frequency": 18,
+      "base": true,
+      "sourceLine": 5434
+    },
+    "ciklon": {
+      "prefix": "ciklon",
+      "body": "旋ᶜ",
+      "kanji": "旋",
+      "detail": "ciklon → 旋ᶜ (pejvo, F=5)",
+      "documentation": "語根: ciklon\n入力: ciklon\n最終形: 旋ᶜ\n漢字: 旋\n識別子: c\n型: pejvo\nF(汎用性): 5\nグループ数: 7\n基本形: no\n出典: _identifier_sidecar.tsv:6116",
+      "priority": 0,
+      "sourceRoot": "ciklon",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 6116
+    },
+    "gir": {
+      "prefix": "gir",
+      "body": "旋",
+      "kanji": "旋",
+      "detail": "gir → 旋 (pejvo, F=5, 基本形)",
+      "documentation": "語根: gir\n入力: gir\n最終形: 旋\n漢字: 旋\n識別子: なし\n型: pejvo\nF(汎用性): 5\nグループ数: 7\n基本形: yes\n出典: _identifier_sidecar.tsv:6110",
+      "priority": 0,
+      "sourceRoot": "gir",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": true,
+      "sourceLine": 6110
+    },
+    "giro": {
+      "prefix": "giro",
+      "body": "旋ᴳᴼ",
+      "kanji": "旋",
+      "detail": "giro → 旋ᴳᴼ (pejvo, F=2)",
+      "documentation": "語根: giro\n入力: giro\n最終形: 旋ᴳᴼ\n漢字: 旋\n識別子: go\n型: pejvo\nF(汎用性): 2\nグループ数: 7\n基本形: no\n出典: _identifier_sidecar.tsv:6115",
+      "priority": 0,
+      "sourceRoot": "giro",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 6115
+    },
+    "piruet": {
+      "prefix": "piruet",
+      "body": "旋ᴾ",
+      "kanji": "旋",
+      "detail": "piruet → 旋ᴾ (pejvo, F=2)",
+      "documentation": "語根: piruet\n入力: piruet\n最終形: 旋ᴾ\n漢字: 旋\n識別子: p\n型: pejvo\nF(汎用性): 2\nグループ数: 7\n基本形: no\n出典: _identifier_sidecar.tsv:6117",
+      "priority": 0,
+      "sourceRoot": "piruet",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 6117
+    },
+    "pivot": {
+      "prefix": "pivot",
+      "body": "轴ᴾ",
+      "kanji": "轴",
+      "detail": "pivot → 轴ᴾ (pejvo, F=8)",
+      "documentation": "語根: pivot\n入力: pivot\n最終形: 轴ᴾ\n漢字: 轴\n識別子: p\n型: pejvo\nF(汎用性): 8\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:6111",
+      "priority": 0,
+      "sourceRoot": "pivot",
+      "type": "pejvo",
+      "frequency": 8,
+      "base": false,
+      "sourceLine": 6111
+    },
+    "rotaci": {
+      "prefix": "rotaci",
+      "body": "旋ᴿ",
+      "kanji": "旋",
+      "detail": "rotaci → 旋ᴿ (pejvo, F=12)",
+      "documentation": "語根: rotaci\n入力: rotaci\n最終形: 旋ᴿ\n漢字: 旋\n識別子: r\n型: pejvo\nF(汎用性): 12\nグループ数: 7\n基本形: no\n出典: _identifier_sidecar.tsv:6113",
+      "priority": 0,
+      "sourceRoot": "rotaci",
+      "type": "pejvo",
+      "frequency": 12,
+      "base": false,
+      "sourceLine": 6113
+    },
+    "spiral": {
+      "prefix": "spiral",
+      "body": "旋ˢ",
+      "kanji": "旋",
+      "detail": "spiral → 旋ˢ (pejvo, F=14)",
+      "documentation": "語根: spiral\n入力: spiral\n最終形: 旋ˢ\n漢字: 旋\n識別子: s\n型: pejvo\nF(汎用性): 14\nグループ数: 7\n基本形: no\n出典: _identifier_sidecar.tsv:6112",
+      "priority": 0,
+      "sourceRoot": "spiral",
+      "type": "pejvo",
+      "frequency": 14,
+      "base": false,
+      "sourceLine": 6112
+    },
+    "s^aft": {
+      "prefix": "sxaft",
+      "body": "轴ˢ̂",
+      "kanji": "轴",
+      "detail": "s^aft → 轴ˢ̂ (pejvo, F=5)",
+      "documentation": "語根: s^aft\n入力: sxaft\n最終形: 轴ˢ̂\n漢字: 轴\n識別子: ŝ\n型: pejvo\nF(汎用性): 5\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:5435",
+      "priority": 0,
+      "sourceRoot": "s^aft",
+      "type": "pejvo",
+      "frequency": 5,
+      "base": false,
+      "sourceLine": 5435
+    },
+    "turb": {
+      "prefix": "turb",
+      "body": "旋ᵀ",
+      "kanji": "旋",
+      "detail": "turb → 旋ᵀ (pejvo, F=4)",
+      "documentation": "語根: turb\n入力: turb\n最終形: 旋ᵀ\n漢字: 旋\n識別子: t\n型: pejvo\nF(汎用性): 4\nグループ数: 7\n基本形: no\n出典: _identifier_sidecar.tsv:6114",
+      "priority": 0,
+      "sourceRoot": "turb",
+      "type": "pejvo",
+      "frequency": 4,
+      "base": false,
+      "sourceLine": 6114
+    },
+    "vermic^el": {
+      "prefix": "vermicxel",
+      "body": "细面",
+      "kanji": "细面",
+      "detail": "vermic^el → 细面 (pejvo, F=4, 基本形)",
+      "documentation": "語根: vermic^el\n入力: vermicxel\n最終形: 细面\n漢字: 细面\n識別子: なし\n型: pejvo\nF(汎用性): 4\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7035",
+      "priority": 0,
+      "sourceRoot": "vermic^el",
+      "type": "pejvo",
+      "frequency": 4,
+      "base": true,
+      "sourceLine": 7035
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "da9aeccf298467eefa2a916f98776eefcf22b6eab235cd0a911e3a3d3be0d6b1",
+  "safe_reverse_aliases": {
+    "粉丝": "vermic^el",
+    "旋ᴾᴿ": "piruet"
+  },
+  "ownership_transfer": {
+    "旋ᴾ": [
+      "pivot",
+      "piruet"
+    ]
+  },
+  "no_pivot_alias_for_transferred_display": true,
+  "reason": "User adoption 2026-11-12: threadlike noodles 细面; tangible axle 轴ᴾ. Existing identifier algorithm reallocates piruet to 旋ᴾ. User keeps ŝutr=百叶窗. Shared-spelling ambiguity with delikat+fac is accepted. Fixed legacy edition stays unchanged."
+}

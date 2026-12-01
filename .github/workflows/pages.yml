@@ -26,7 +26,43 @@ jobs:
         with:
           node-version: '20'
       - name: Verify dictionary assets match all.json
-        run: node tools/check-dictionary-assets.mjs ./all.json ./data
+        run: node tools/check-dictionary-assets.mjs ./all.json ./data --bundled-senses ./data/explicit-occurrence-senses.json
+      - name: Verify explicit mineral reverse-only scope
+        run: node tools/test-explicit-sense-reverse.mjs
+      - name: Verify adopted noodle and axis assignments
+        run: node tools/test-vermicel-pivot-reverse-compat.mjs
+      - name: Verify adopted admir assignments
+        run: node tools/test-admir-reverse-compat.mjs
+      - name: Verify adopted inteligent assignment
+        run: node tools/test-inteligent-reverse-compat.mjs
+      - name: Verify adopted inund and diluv assignments
+        run: node tools/test-inund-reverse-compat.mjs
+      - name: Verify adopted masag and pauz assignments
+        run: node tools/test-masag-pauz-reverse-compat.mjs
+      - name: Verify adopted gajn and sor assignments
+        run: node tools/test-gajn-sor-reverse-compat.mjs
+      - name: Verify adopted sakristi, sambuk and svarm assignments
+        run: node tools/test-sakristi-sambuk-svarm-reverse-compat.mjs
+      - name: Verify adopted beton assignment
+        run: node tools/test-beton-reverse-compat.mjs
+      - name: Verify adopted flan spelling and pastry compatibility
+        run: node tools/test-flan-reverse-compat.mjs
+      - name: Verify paragraph and equator spellings and historical reverse keys
+        run: node tools/test-aline-ekvator-reverse-compat.mjs
+      - name: Verify halophyte and deodar spellings and historical reverse keys
+        run: node tools/test-halofit-deodar-reverse-compat.mjs
+      - name: Verify ducal and baronial spellings and historical reverse keys
+        run: node tools/test-duk-reverse-compat.mjs
+      - name: Verify area, embankment and species spellings and historical readings
+        run: node tools/test-hektar-dig-reverse-compat.mjs
+      - name: Verify the six revised roots and historical readings
+        run: node tools/test-six-roots-20261121-reverse-compat.mjs
+      - name: Verify revised leopard and flamingo spellings
+        run: node tools/test-unci-fenikopter-reverse-compat.mjs
+      - name: Verify pollen, sea lion and pachyderm readings
+        run: node tools/test-polen-otari-pakiderm-reverse-compat.mjs
+      - name: Verify mushroom identifiers and former spellings
+        run: node tools/test-mushrooms-49-20261201-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 

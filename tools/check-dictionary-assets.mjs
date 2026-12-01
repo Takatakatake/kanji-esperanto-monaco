@@ -2,12 +2,13 @@
 // Verify that split dictionary assets match all.json.
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { buildReverseItems } from './generate-reverse-index.mjs';
+import { buildReverseItems, buildBundledReverseItems, parseBundledSenseOption } from './generate-reverse-index.mjs';
 import { ALT_TYPES, INLINE_TYPE } from './candidate-types.mjs';
 import { classifyAlternates, parseAlternateTsv } from './merge-homonym-alt.mjs';
 import { classifyInlineTokens, parseInlineTokenTsv } from './merge-inline-tokens.mjs';
 
-const [,, allPath = './all.json', dataDir = './data'] = process.argv;
+const { positional, sensesPath } = parseBundledSenseOption(process.argv.slice(2));
+const [allPath = './all.json', dataDir = './data'] = positional;
 
 function priorityOf(item) {
   const n = Number(item.priority);
@@ -104,7 +105,9 @@ try {
   // collation that can differ slightly across environments/ICU versions, but its set of
   // entries must match all.json exactly. We normalise by sorting each side's serialised
   // entries, so ordering never causes a false failure while any content change is caught.
-  const expectedReverseItems = buildReverseItems(items);
+  const expectedReverseItems = sensesPath
+    ? buildBundledReverseItems(items, JSON.parse(await fs.readFile(sensesPath, 'utf8')))
+    : buildReverseItems(items);
   if (Number(reverse.meta?.dictionaryItemCount) !== items.length) {
     errors.push(`wrong reverse dictionaryItemCount: ${reverse.meta?.dictionaryItemCount}`);
   }

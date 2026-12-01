@@ -29,9 +29,14 @@ import { toXSystem } from './x-system.mjs';
 // distinguishes 微镜 mikroskop from 微镜ˢᴷ mikroskopi), the pin no longer matches and the
 // build FAILS, forcing a re-review instead of the exclusion silently outliving its reason.
 // Keys are toXSystem() forms of the sidecar root spelling.
+// 2026-10-17: endoskopi/mikroskopi now have distinguishing whole-root IDs;
+// their bare component concatenations belong to endoskop/mikroskop. They are
+// included again, with full before/after corpus regression and a pre-update profile.
+// Keep the old-body exclusion for historical input; only the reviewed resolvedBody
+// re-enables each root. A later unknown value still requires explicit review.
 export const EXCLUDED_ROOTS = new Map([
-  ['mikroskopi', { body: '微镜ˢᴷ', reason: '学習者版 微(mikro)+镜ˢᴷ(skop) の連結と同字面 — 顕微鏡系の実コーパス13語が mikroskopio 系の別語へ誤読される' }],
-  ['endoskopi', { body: '内ᴱᴰ镜ˢᴷ', reason: '学習者版 内ᴱᴰ(endo)+镜ˢᴷ(skop) の連結と同字面 — endoskopo→endoskopio の退行' }],
+  ['mikroskopi', { body: '微镜ˢᴷ', resolvedBody: '微镜ˢᴷᴹᴵ', reason: '旧版の微(mikro)+镜ˢᴷ(skop)と衝突。全体識別子ᴹᴵ付きの承認済み表記のみ再収録' }],
+  ['endoskopi', { body: '内ᴱᴰ镜ˢᴷ', resolvedBody: '内ᴱᴰ镜ˢᴷᴱᴵ', reason: '旧版の内ᴱᴰ(endo)+镜ˢᴷ(skop)と衝突。全体識別子ᴱᴵ付きの承認済み表記のみ再収録' }],
   ['euxfoni', { body: '良ᴱ声ᶠᴼ', reason: '学習者版 良ᴱ(eu^)+声ᶠᴼ(fon 別義) の連結と同字面 — eŭfonio→eŭfoniio の退行' }],
   ['asistoli', { body: '无ᴬ缩ˢ', reason: '学習者版 无ᴬ(a)+缩ˢ(sistol) の連結と同字面 — 无ᴬ缩ˢio(asistolio) が二重iの誤語 asistoliio になる' }]
 ]);
@@ -193,7 +198,7 @@ for (const row of rows) {
     }
 
     const excluded = EXCLUDED_ROOTS.get(prefix);
-    if (excluded) {
+    if (excluded && excluded.resolvedBody !== body) {
       if (excluded.body !== body) {
         console.error(`ERROR: excluded root "${prefix}" now has body "${body}" (pinned "${excluded.body}").`);
         console.error('The master changed this root since the exclusion was recorded — re-review EXCLUDED_ROOTS (see header) before building.');

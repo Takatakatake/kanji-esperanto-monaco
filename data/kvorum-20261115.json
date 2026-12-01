@@ -1,0 +1,52 @@
+{
+  "revision": "kvorum-20261115",
+  "changes": {
+    "kvorum": [
+      "足数",
+      "够数"
+    ]
+  },
+  "documentation_only_changes": {},
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "067f6d98f9e99d409a109fa0d16f21e06fe9f1a169c7d4e4507770cfe3a54f88",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "kvorum": {
+      "prefix": "kvorum",
+      "body": "足数",
+      "kanji": "足数",
+      "detail": "kvorum → 足数 (pejvo, F=2, 基本形)",
+      "documentation": "語根: kvorum\n入力: kvorum\n最終形: 足数\n漢字: 足数\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7793",
+      "priority": 0,
+      "sourceRoot": "kvorum",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 7793
+    }
+  },
+  "expected_target_items": {
+    "kvorum": {
+      "prefix": "kvorum",
+      "body": "够数",
+      "kanji": "够数",
+      "detail": "kvorum → 够数 (pejvo, F=2, 基本形)",
+      "documentation": "語根: kvorum\n入力: kvorum\n最終形: 够数\n漢字: 够数\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7793",
+      "priority": 0,
+      "sourceRoot": "kvorum",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 7793
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "ccb66a878622f4d64c5203415b0840b92e3ffaa767141d88a182ebd3c7678de9",
+  "safe_reverse_aliases": {
+    "足数": "kvorum"
+  },
+  "ownership_transfer": {},
+  "existing_identifier_owners_unchanged": true,
+  "reason": "Explicit adoption kvorum=够数 for quorum, sharing 够 with sufiĉ while retaining the minimum attendance required for valid decisions in the unchanged learning annotations. User rejects 足 for this sense. Preserve all existing segmentation, glosses, identifiers, and old 足数 inverse alias."
+}

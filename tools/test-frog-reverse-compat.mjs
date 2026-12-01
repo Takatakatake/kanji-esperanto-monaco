@@ -1,0 +1,23 @@
+// Forward completion stays current; only the reverse index retains the former frog key.
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import { buildReverseItems } from './generate-reverse-index.mjs';
+const item = (body, root = 'frog') => ({ body, sourceRoot: root, prefix: root });
+assert.deepEqual(buildReverseItems([item('辙叉')]).map(x => x.body), ['辙叉']);
+assert.deepEqual(buildReverseItems([item('custom')]).map(x => x.body), ['custom']);
+assert.deepEqual(buildReverseItems([item('轨叉')]).map(x => x.body).sort(), ['轨叉','辙叉'].sort());
+assert.throws(() => buildReverseItems([item('轨叉'), item('辙叉','other')]), /conflicts/);
+assert.throws(() => buildReverseItems([item('轨叉'), item(' 辙叉 ','other')]), /conflicts/);
+assert.throws(() => buildReverseItems([item(' 轨叉 ', ' frog '), item(' 辙叉 ',' other ')]), /conflicts/);
+assert.deepEqual(buildReverseItems([item(' 轨叉 ', ' frog '), item(' 辙叉 ',' frog ')]).map(x => [x.body,x.root]).sort(), [['轨叉','frog'],['辙叉','frog']].sort());
+assert.throws(() => buildReverseItems([item('轨叉'), item(' 轨叉 ', ' frog ')]), /Expected one/);
+assert.deepEqual(buildReverseItems([{...item('轨叉'), prefix: ''}, item('辙叉','other')]).map(x => [x.body,x.root]), [['辙叉','other']]);
+assert.deepEqual(buildReverseItems([item('轨叉'), {...item('轨叉'), prefix: '  '}]).map(x => x.body).sort(), ['轨叉','辙叉'].sort());
+assert.deepEqual(buildReverseItems([item('轨叉'), {...item('辙叉','other'), prefix: ''}]).map(x => [x.body,x.root]).sort(), [['轨叉','frog'],['辙叉','frog']].sort());
+const all = JSON.parse(await fs.readFile(new URL('../all.json', import.meta.url), 'utf8'));
+assert.deepEqual(all.items.filter(x => x.sourceRoot === 'frog').map(x => x.body), ['轨叉']);
+const reverse = JSON.parse(await fs.readFile(new URL('../data/reverse.json', import.meta.url), 'utf8'));
+assert.deepEqual(reverse.items.filter(x => x.root === 'frog').map(x => x.body).sort(), ['轨叉','辙叉'].sort());
+assert.ok(all.items.some(x => x.sourceRoot === 'top' && x.body === '帆楼'));
+assert.ok(all.items.some(x => x.sourceRoot === 'top' && x.body === '境ᵀ'));
+console.log('PASS: frog forward/reverse distinction; previous/custom sources; conflict rejection; both top meanings.');

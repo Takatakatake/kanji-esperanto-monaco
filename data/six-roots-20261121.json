@@ -1,0 +1,74 @@
+{
+  "revision": "six-roots-20261121",
+  "changes": {
+    "korsak": {
+      "old": "兽ᴷˢ",
+      "current": "狐ᴷ"
+    },
+    "hematit": {
+      "old": "矿ᴴ",
+      "current": "赤铁矿"
+    },
+    "kolokazi": {
+      "old": "草ᴷᶻ",
+      "current": "芋"
+    },
+    "kolokasi": {
+      "old": "草ᴷᴼᴸ",
+      "current": "芋ᴷˢ"
+    },
+    "orcin": {
+      "old": "兽ᴼᴿ",
+      "current": "虎鲸ᴼᶜ"
+    },
+    "grosulari": {
+      "old": "木ᴳˢ",
+      "current": "醋栗ᴳᴸ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "兽ᴷˢ": "korsak",
+    "矿ᴴ": "hematit",
+    "草ᴷᶻ": "kolokazi",
+    "草ᴷᴼᴸ": "kolokasi",
+    "兽ᴼᴿ": "orcin",
+    "木ᴳˢ": "grosulari"
+  },
+  "ownership_transfers": {},
+  "group_counts": {
+    "木": [
+      267,
+      266
+    ],
+    "兽": [
+      77,
+      75
+    ],
+    "狐": [
+      2,
+      3
+    ],
+    "草": [
+      381,
+      379
+    ],
+    "矿": [
+      9,
+      8
+    ],
+    "醋栗": [
+      2,
+      3
+    ],
+    "虎鲸": [
+      1,
+      2
+    ]
+  },
+  "canonical_sidecar_sha256": "b6e16a69cfca12215cce0b49b2cda7bcc96c97985b59e55686a6f4886d2291c0",
+  "baseline_monaco_sha256": "f7682d35dde27fec70312640320cafeb59c5833d2622a7e3a9db493ad662fe54",
+  "current_monaco_sha256": "06b65229fc00c3f1d8d15d87fe0a44caa4b06c44a081bc4dc5cec536ad89eb95",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10634,
+  "group_count_documentation_changes": 733
+}

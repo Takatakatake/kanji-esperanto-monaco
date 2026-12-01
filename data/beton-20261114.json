@@ -1,0 +1,52 @@
+{
+  "revision": "beton-20261114",
+  "changes": {
+    "beton": [
+      "混凝",
+      "混凝土"
+    ]
+  },
+  "documentation_only_changes": {},
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "976c58c0858f485032f0c383dc28c356478c0db1a3634f370c79c15711303fd0",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "beton": {
+      "prefix": "beton",
+      "body": "混凝",
+      "kanji": "混凝",
+      "detail": "beton → 混凝 (pejvo, F=11, 基本形)",
+      "documentation": "語根: beton\n入力: beton\n最終形: 混凝\n漢字: 混凝\n識別子: なし\n型: pejvo\nF(汎用性): 11\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6190",
+      "priority": 0,
+      "sourceRoot": "beton",
+      "type": "pejvo",
+      "frequency": 11,
+      "base": true,
+      "sourceLine": 6190
+    }
+  },
+  "expected_target_items": {
+    "beton": {
+      "prefix": "beton",
+      "body": "混凝土",
+      "kanji": "混凝土",
+      "detail": "beton → 混凝土 (pejvo, F=11, 基本形)",
+      "documentation": "語根: beton\n入力: beton\n最終形: 混凝土\n漢字: 混凝土\n識別子: なし\n型: pejvo\nF(汎用性): 11\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6190",
+      "priority": 0,
+      "sourceRoot": "beton",
+      "type": "pejvo",
+      "frequency": 11,
+      "base": true,
+      "sourceLine": 6190
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "009e7148667f59b1a7bec5a572601fd18647a2afe55ceaddd7bcb9521e539739",
+  "safe_reverse_aliases": {
+    "混凝": "beton"
+  },
+  "ownership_transfer": {},
+  "existing_identifier_owners_unchanged": true,
+  "reason": "The user adopted the complete material name 混凝土 for beton. Keep sakristi=圣器室, sambuk=接骨木, tiroid=甲状; annotations, decomposition and identifier owners remain unchanged."
+}

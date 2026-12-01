@@ -1,0 +1,87 @@
+{
+  "revision": "inund-20261113",
+  "changes": {
+    "inund": [
+      "淹",
+      "洪"
+    ],
+    "diluv": [
+      "洪",
+      "洪ᴰ"
+    ]
+  },
+  "documentation_only_changes": {},
+  "metadata_only_changes": {},
+  "canonical_sidecar_sha256": "ff23dd5c90c93bb56ce685d1961a839752c4050c79d0ac68332f9dc08f4f0970",
+  "generator_sha256": "1a883a2e453d7d2c1155d7751d81f08adc43e1b004de96a695099f407b2aa570",
+  "baseline_target_items": {
+    "diluv": {
+      "prefix": "diluv",
+      "body": "洪",
+      "kanji": "洪",
+      "detail": "diluv → 洪 (pejvo, F=2, 基本形)",
+      "documentation": "語根: diluv\n入力: diluv\n最終形: 洪\n漢字: 洪\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8534",
+      "priority": 0,
+      "sourceRoot": "diluv",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": true,
+      "sourceLine": 8534
+    },
+    "inund": {
+      "prefix": "inund",
+      "body": "淹",
+      "kanji": "淹",
+      "detail": "inund → 淹 (basic, F=3, 基本形)",
+      "documentation": "語根: inund\n入力: inund\n最終形: 淹\n漢字: 淹\n識別子: なし\n型: basic\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5691",
+      "priority": 0,
+      "sourceRoot": "inund",
+      "type": "basic",
+      "frequency": 3,
+      "base": true,
+      "sourceLine": 5691
+    }
+  },
+  "expected_target_items": {
+    "diluv": {
+      "prefix": "diluv",
+      "body": "洪ᴰ",
+      "kanji": "洪",
+      "detail": "diluv → 洪ᴰ (pejvo, F=2)",
+      "documentation": "語根: diluv\n入力: diluv\n最終形: 洪ᴰ\n漢字: 洪\n識別子: d\n型: pejvo\nF(汎用性): 2\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:8534",
+      "priority": 0,
+      "sourceRoot": "diluv",
+      "type": "pejvo",
+      "frequency": 2,
+      "base": false,
+      "sourceLine": 8534
+    },
+    "inund": {
+      "prefix": "inund",
+      "body": "洪",
+      "kanji": "洪",
+      "detail": "inund → 洪 (basic, F=3, 基本形)",
+      "documentation": "語根: inund\n入力: inund\n最終形: 洪\n漢字: 洪\n識別子: なし\n型: basic\nF(汎用性): 3\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:5691",
+      "priority": 0,
+      "sourceRoot": "inund",
+      "type": "basic",
+      "frequency": 3,
+      "base": true,
+      "sourceLine": 5691
+    }
+  },
+  "baseline_item_count": 10640,
+  "current_item_count": 10640,
+  "unrelated_items_sha256": "efbf5f9c9768c123d3101c64cfe336379e96277dcc9212fb0e8ce416cf6b26a5",
+  "safe_reverse_aliases": {
+    "淹": "inund"
+  },
+  "ownership_transfer": {
+    "洪": [
+      "diluv",
+      "inund"
+    ]
+  },
+  "no_conflicting_hong_alias": true,
+  "reason": "User explicitly adopted inund=洪 and diluv=洪ᴰ, accepting the bare 洪 inverse owner change. Share the water/flood character and remove sole-use 淹 from current assignments. Preserve safe 淹-to-inund alias; never add a competing current 洪-to-diluv alias. Fixed legacy, 智ᴵᴳ/聪, annotations and segmentation stay unchanged."
+}
