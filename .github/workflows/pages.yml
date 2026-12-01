@@ -63,6 +63,8 @@ jobs:
         run: node tools/test-polen-otari-pakiderm-reverse-compat.mjs
       - name: Verify mushroom identifiers and former spellings
         run: node tools/test-mushrooms-49-20261201-reverse.mjs
+      - name: Verify the six approved roots and anticyclone
+        run: node tools/test-six-and-anticiklon-20261201-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
