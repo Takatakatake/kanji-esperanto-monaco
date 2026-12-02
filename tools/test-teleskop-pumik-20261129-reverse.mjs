@@ -7,7 +7,6 @@ const reverse = JSON.parse(await fs.readFile(new URL('../data/reverse.json', imp
 const changes = [
   ["teleskop", "远镜ˢᴷ", "镜ᵀ"],
   ["kiang", "驴ᴷ", "兽ᴷ"],
-  ["stratus", "层云", "层ˢ"],
   ["balot", "投票", "票ᴮᴬ"],
   ["bantam", "鸡ᴮ", "鸟ᴮᴺ"],
   ["vanes", "蝶ⱽ", "虫ⱽᴺ"],
