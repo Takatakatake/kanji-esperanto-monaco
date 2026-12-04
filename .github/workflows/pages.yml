@@ -71,6 +71,8 @@ jobs:
         run: node tools/test-veter-palms-20261202-reverse.mjs
       - name: Verify beetle, aromatic grass and espalier readings
         run: node tools/test-kalosom-cimbopogon-spalir-20261203-reverse.mjs
+      - name: Verify ground beetle, sea urchin and leafroller readings
+        run: node tools/test-harpal-spatang-tortrik-20261205-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
