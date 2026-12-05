@@ -26,6 +26,9 @@ function sortBucketItems(items) {
 const errors = [];
 const src = JSON.parse(await fs.readFile(allPath, 'utf8'));
 const items = Array.isArray(src.items) ? src.items : [];
+if (src.meta && Number(src.meta.itemCount) !== items.length) {
+  errors.push(`wrong itemCount in ${allPath}: ${src.meta.itemCount}`);
+}
 const buckets = new Map();
 
 for (const item of items) {
