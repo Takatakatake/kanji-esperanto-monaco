@@ -75,6 +75,8 @@ jobs:
         run: node tools/test-harpal-spatang-tortrik-20261205-reverse.mjs
       - name: Verify beetle, orangutan and temperament readings
         run: node tools/test-beetles-orangutans-temperament-20261205-reverse.mjs
+      - name: Verify Smilodon and parliament readings
+        run: node tools/test-smilodont-parlament-20261205-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
