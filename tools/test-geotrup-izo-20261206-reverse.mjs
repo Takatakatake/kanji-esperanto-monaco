@@ -20,7 +20,7 @@ for (const [body, root] of neighbours) {
   assert.deepEqual(reverse.items.filter(item => item.body === body).map(item => item.root), [root]);
 }
 
-const forms = {"异ᴵ丙基": "izopropil", "等ᴵ丙基": "izopropil", "异丙基": "fremdpropil"};
+const forms = {"异ᴵ丙基": "izopropil", "等ᴵ丙基": "izopropil", "异丙基": "fremdpropil", "等丙基": "egalpropil"};
 for (const [body, root] of Object.entries(forms)) {
   assert.deepEqual(reverse.items.filter(item => item.body === body).map(item => item.root), [root]);
   assert.ok(!forward.items.some(item => item.body === body));
