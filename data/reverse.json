@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 10886,
+    "itemCount": 10889,
     "dictionaryItemCount": 10640
   },
   "items": [
@@ -24356,6 +24356,22 @@
       "base": false,
       "type": "sep",
       "sourceLine": 4
+    },
+    {
+      "body": "反ᴬ句",
+      "kanji": "反ᴬ句",
+      "root": "antifraz",
+      "prefixes": [
+        "antifraz"
+      ],
+      "insertText": "antifraz",
+      "detail": "antifraz → 反ᴬ句 (piv, F=1, 基本形)",
+      "documentation": "語根: antifraz\n入力: antifraz\n最終形: 反ᴬ句\n漢字: 反ᴬ句\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8796",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8796
     },
     {
       "body": "反ᴬ名ᴼ",
@@ -54541,8 +54557,8 @@
         "antifraz"
       ],
       "insertText": "antifraz",
-      "detail": "antifraz → 抗ᴬ句 (piv, F=1, 基本形)",
-      "documentation": "語根: antifraz\n入力: antifraz\n最終形: 抗ᴬ句\n漢字: 抗ᴬ句\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8796",
+      "detail": "antifraz → 抗ᴬ句 (旧表記・逆変換専用)",
+      "documentation": "旧表記 抗ᴬ句 を antifraz に復元するための互換キー。現在の漢字割り当ては反ᴬ句。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -164558,7 +164574,7 @@
       ],
       "insertText": "cxeval",
       "detail": "ĉeval → 马 (basic, F=51, 基本形)",
-      "documentation": "語根: ĉeval\n入力: cxeval\n最終形: 马\n漢字: 马\n識別子: なし\n型: basic\nF(汎用性): 51\nグループ数: 6\n基本形: yes\n出典: _identifier_sidecar.tsv:1974",
+      "documentation": "語根: ĉeval\n入力: cxeval\n最終形: 马\n漢字: 马\n識別子: なし\n型: basic\nF(汎用性): 51\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:1974",
       "priority": 0,
       "frequency": 51,
       "base": true,
@@ -164574,7 +164590,7 @@
       ],
       "insertText": "ekv",
       "detail": "ekv → 马ᴱ (piv, F=1)",
-      "documentation": "語根: ekv\n入力: ekv\n最終形: 马ᴱ\n漢字: 马\n識別子: e\n型: piv\nF(汎用性): 1\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:1454",
+      "documentation": "語根: ekv\n入力: ekv\n最終形: 马ᴱ\n漢字: 马\n識別子: e\n型: piv\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1454",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -164583,14 +164599,14 @@
     },
     {
       "body": "马ᴴ",
-      "kanji": "马",
+      "kanji": "马ᴴ",
       "root": "hemion",
       "prefixes": [
         "hemion"
       ],
       "insertText": "hemion",
-      "detail": "hemion → 马ᴴ (pejvo, F=1)",
-      "documentation": "語根: hemion\n入力: hemion\n最終形: 马ᴴ\n漢字: 马\n識別子: h\n型: pejvo\nF(汎用性): 1\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:1976",
+      "detail": "hemion → 马ᴴ (旧表記・逆変換専用)",
+      "documentation": "旧表記 马ᴴ を hemion に復元するための互換キー。現在の漢字割り当ては驴ᴴ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -164599,14 +164615,14 @@
     },
     {
       "body": "马ᴷ",
-      "kanji": "马",
+      "kanji": "马ᴷ",
       "root": "kulan",
       "prefixes": [
         "kulan"
       ],
       "insertText": "kulan",
-      "detail": "kulan → 马ᴷ (piv, F=1)",
-      "documentation": "語根: kulan\n入力: kulan\n最終形: 马ᴷ\n漢字: 马\n識別子: k\n型: piv\nF(汎用性): 1\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:1978",
+      "detail": "kulan → 马ᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 马ᴷ を kulan に復元するための互換キー。現在の漢字割り当ては驴ᴷᴸ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -164622,7 +164638,7 @@
       ],
       "insertText": "mul",
       "detail": "mul → 马ᴹ (pejvo, F=1)",
-      "documentation": "語根: mul\n入力: mul\n最終形: 马ᴹ\n漢字: 马\n識別子: m\n型: pejvo\nF(汎用性): 1\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:1975",
+      "documentation": "語根: mul\n入力: mul\n最終形: 马ᴹ\n漢字: 马\n識別子: m\n型: pejvo\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1975",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -164638,7 +164654,7 @@
       ],
       "insertText": "onagr",
       "detail": "onagr → 马ᴼ (piv, F=1)",
-      "documentation": "語根: onagr\n入力: onagr\n最終形: 马ᴼ\n漢字: 马\n識別子: o\n型: piv\nF(汎用性): 1\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:1977",
+      "documentation": "語根: onagr\n入力: onagr\n最終形: 马ᴼ\n漢字: 马\n識別子: o\n型: piv\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1977",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -164990,12 +165006,28 @@
       ],
       "insertText": "azen",
       "detail": "azen → 驴 (basic, F=9, 基本形)",
-      "documentation": "語根: azen\n入力: azen\n最終形: 驴\n漢字: 驴\n識別子: なし\n型: basic\nF(汎用性): 9\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:3736",
+      "documentation": "語根: azen\n入力: azen\n最終形: 驴\n漢字: 驴\n識別子: なし\n型: basic\nF(汎用性): 9\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:3736",
       "priority": 0,
       "frequency": 9,
       "base": true,
       "type": "basic",
       "sourceLine": 3736
+    },
+    {
+      "body": "驴ᴴ",
+      "kanji": "驴",
+      "root": "hemion",
+      "prefixes": [
+        "hemion"
+      ],
+      "insertText": "hemion",
+      "detail": "hemion → 驴ᴴ (pejvo, F=1)",
+      "documentation": "語根: hemion\n入力: hemion\n最終形: 驴ᴴ\n漢字: 驴\n識別子: h\n型: pejvo\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1976",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 1976
     },
     {
       "body": "驴ᴷ",
@@ -165006,12 +165038,28 @@
       ],
       "insertText": "kiang",
       "detail": "kiang → 驴ᴷ (piv, F=1)",
-      "documentation": "語根: kiang\n入力: kiang\n最終形: 驴ᴷ\n漢字: 驴\n識別子: k\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:1468",
+      "documentation": "語根: kiang\n入力: kiang\n最終形: 驴ᴷ\n漢字: 驴\n識別子: k\n型: piv\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1468",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
       "sourceLine": 1468
+    },
+    {
+      "body": "驴ᴷᴸ",
+      "kanji": "驴",
+      "root": "kulan",
+      "prefixes": [
+        "kulan"
+      ],
+      "insertText": "kulan",
+      "detail": "kulan → 驴ᴷᴸ (piv, F=1)",
+      "documentation": "語根: kulan\n入力: kulan\n最終形: 驴ᴷᴸ\n漢字: 驴\n識別子: kl\n型: piv\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1978",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1978
     },
     {
       "body": "驻",
