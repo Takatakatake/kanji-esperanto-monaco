@@ -4,7 +4,7 @@ import {buildReverseItems} from './generate-reverse-index.mjs';
 
 const forward = JSON.parse(await fs.readFile(new URL('../all.json', import.meta.url), 'utf8'));
 const reverse = JSON.parse(await fs.readFile(new URL('../data/reverse.json', import.meta.url), 'utf8'));
-const changes = [["biont", "生ᴮᴵ在ᴼ", "生ᴮᴵ将"], ["verbezen", "菊ⱽᶻ", "草ⱽᶻ"], ["kokcinel", "甲ᴷᴷ", "虫ᴷᶜ"], ["izopropil", "异丙", "等丙"]];
+const changes = [["biont", "生ᴮᴵ在ᴼ", "生ᴮᴵ将"], ["verbezen", "菊ⱽᶻ", "草ⱽᶻ"], ["kokcinel", "甲ᴷᴷ", "虫ᴷᶜ"], ["izopropil", "等丙", "异丙"]];
 for (const [root, current, old] of changes) {
   assert.deepEqual(forward.items.filter(item => item.sourceRoot === root).map(item => item.body), [current]);
   for (const key of [current, old]) {
