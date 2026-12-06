@@ -17,8 +17,13 @@ const byBody = rows => new Map(rows.map(row => [row.body, row]));
 const oldMap = byBody(plain), newMap = byBody(bundled);
 assert.equal(oldMap.size, plain.length);
 assert.equal(newMap.size, bundled.length);
-assert.equal(bundled.length, plain.length + 1);
-assert.deepEqual(bundled.filter(row => row.body !== '软玉ᴺ'), plain);
+const bundledOnly = new Set(['软玉ᴺ', '异ᴵ丙基', '等ᴵ丙基', '异丙基']);
+assert.equal(bundled.length, plain.length + bundledOnly.size);
+assert.deepEqual(bundled.filter(row => !bundledOnly.has(row.body)), plain);
+for (const body of bundledOnly) {
+  assert.ok(newMap.has(body));
+  assert.ok(!oldMap.has(body));
+}
 assert.equal(newMap.get('软玉ᴺ').root, 'nefrit');
 assert.equal(newMap.get('软玉ᴺ').insertText, 'nefrit');
 assert.equal(newMap.get('软玉ᴺ').type, 'explicit-sense-reverse-only');
@@ -88,4 +93,4 @@ try {
   await fs.rm(temp, { recursive: true });
 }
 
-console.log(`PASS: ${plain.length} existing reverse entries unchanged; one explicit mineral entry; custom/default CLI and ownership guards preserved`);
+console.log(`PASS: ${plain.length} original reverse entries, one mineral sense, and three complete learner spellings checked`);
