@@ -85,6 +85,8 @@ jobs:
         run: node tools/test-sorp-six-20261206-reverse.mjs
       - name: Verify antifraz, hemion and kulan readings
         run: node tools/test-antifraz-three-20261206-reverse.mjs
+      - name: Verify biont, verbezen, kokcinel and isopropyl readings
+        run: node tools/test-biont-four-20261206-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
