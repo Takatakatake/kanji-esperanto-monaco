@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 10897,
+    "itemCount": 10898,
     "dictionaryItemCount": 10640
   },
   "items": [
@@ -106516,6 +106516,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10279
+    },
+    {
+      "body": "等丙基",
+      "kanji": "等丙基",
+      "root": "egalpropil",
+      "prefixes": [
+        "egalpropil"
+      ],
+      "insertText": "egalpropil",
+      "detail": "等丙基 → egalpropil (語根分解表示の逆引き)",
+      "documentation": "語根分解を保った表記 等丙基 を egalpropil に戻します。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
     },
     {
       "body": "等分",
