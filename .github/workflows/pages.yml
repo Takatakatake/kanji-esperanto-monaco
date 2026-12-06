@@ -87,6 +87,8 @@ jobs:
         run: node tools/test-antifraz-three-20261206-reverse.mjs
       - name: Verify biont, verbezen, kokcinel and isopropyl readings
         run: node tools/test-biont-four-20261206-reverse.mjs
+      - name: Verify geotrup, izopropil and their earlier spellings
+        run: node tools/test-geotrup-izo-20261206-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
