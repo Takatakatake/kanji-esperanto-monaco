@@ -1575,15 +1575,15 @@
     },
     {
       "prefix": "onkocerk",
-      "body": "盘尾",
-      "kanji": "盘尾",
-      "detail": "onkocerk → 盘尾 (piv, F=2, 基本形)",
-      "documentation": "語根: onkocerk\n入力: onkocerk\n最終形: 盘尾\n漢字: 盘尾\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8261",
+      "body": "丝虫ᴼ",
+      "kanji": "丝虫",
+      "detail": "onkocerk → 丝虫ᴼ (piv, F=2)",
+      "documentation": "語根: onkocerk\n入力: onkocerk\n最終形: 丝虫ᴼ\n漢字: 丝虫\n識別子: o\n型: piv\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:8261",
       "priority": 0,
       "sourceRoot": "onkocerk",
       "type": "piv",
       "frequency": 2,
-      "base": true,
+      "base": false,
       "sourceLine": 8261
     },
     {
