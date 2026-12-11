@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 10915,
+    "itemCount": 10917,
     "dictionaryItemCount": 10641
   },
   "items": [
@@ -1422,12 +1422,28 @@
       ],
       "insertText": "filari",
       "detail": "filari → 丝虫 (piv, F=3, 基本形)",
-      "documentation": "語根: filari\n入力: filari\n最終形: 丝虫\n漢字: 丝虫\n識別子: なし\n型: piv\nF(汎用性): 3\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:7418",
+      "documentation": "語根: filari\n入力: filari\n最終形: 丝虫\n漢字: 丝虫\n識別子: なし\n型: piv\nF(汎用性): 3\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:7418",
       "priority": 0,
       "frequency": 3,
       "base": true,
       "type": "piv",
       "sourceLine": 7418
+    },
+    {
+      "body": "丝虫ᴼ",
+      "kanji": "丝虫",
+      "root": "onkocerk",
+      "prefixes": [
+        "onkocerk"
+      ],
+      "insertText": "onkocerk",
+      "detail": "onkocerk → 丝虫ᴼ (piv, F=2)",
+      "documentation": "語根: onkocerk\n入力: onkocerk\n最終形: 丝虫ᴼ\n漢字: 丝虫\n識別子: o\n型: piv\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:8261",
+      "priority": 0,
+      "frequency": 2,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 8261
     },
     {
       "body": "丝虫ⱽ",
@@ -1438,7 +1454,7 @@
       ],
       "insertText": "vukeri",
       "detail": "vukeri → 丝虫ⱽ (piv, F=1)",
-      "documentation": "語根: vukeri\n入力: vukeri\n最終形: 丝虫ⱽ\n漢字: 丝虫\n識別子: v\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:2639",
+      "documentation": "語根: vukeri\n入力: vukeri\n最終形: 丝虫ⱽ\n漢字: 丝虫\n識別子: v\n型: piv\nF(汎用性): 1\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:2639",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -11364,6 +11380,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10273
+    },
+    {
+      "body": "全ᴴ骨",
+      "kanji": "全ᴴ骨",
+      "root": "holoste",
+      "prefixes": [
+        "holoste"
+      ],
+      "insertText": "holoste",
+      "detail": "holoste → 全ᴴ骨 (piv, F=2, 基本形)",
+      "documentation": "語根: holoste\n入力: holoste\n最終形: 全ᴴ骨\n漢字: 全ᴴ骨\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8487",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8487
     },
     {
       "body": "全ᴷ",
@@ -98541,11 +98573,11 @@
         "onkocerk"
       ],
       "insertText": "onkocerk",
-      "detail": "onkocerk → 盘尾 (piv, F=2, 基本形)",
-      "documentation": "語根: onkocerk\n入力: onkocerk\n最終形: 盘尾\n漢字: 盘尾\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8261",
+      "detail": "onkocerk → 盘尾 (旧表記・逆変換専用)",
+      "documentation": "旧表記 盘尾 を onkocerk に復元するための互換キー。現在の漢字割り当ては丝虫ᴼ。",
       "priority": 0,
       "frequency": 2,
-      "base": true,
+      "base": false,
       "type": "piv",
       "sourceLine": 8261
     },
@@ -101677,8 +101709,8 @@
         "holoste"
       ],
       "insertText": "holoste",
-      "detail": "holoste → 硬骨 (piv, F=2, 基本形)",
-      "documentation": "語根: holoste\n入力: holoste\n最終形: 硬骨\n漢字: 硬骨\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8487",
+      "detail": "holoste → 硬骨 (旧表記・逆変換専用)",
+      "documentation": "旧表記 硬骨 を holoste に復元するための互換キー。現在の漢字割り当ては全ᴴ骨。",
       "priority": 0,
       "frequency": 2,
       "base": true,
