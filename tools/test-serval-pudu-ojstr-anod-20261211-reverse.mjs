@@ -15,7 +15,10 @@ for (const [root, current, old] of changes) {
   assert.deepEqual(synthetic.map(row => row.body), ["custom"]);
   assert.throws(() => buildReverseItems([item(root, current), item('another', old)]), /conflicts/);
 }
-const neighbours = [["睡鼠", "glir"], ["蚌", "ostr"], ["蚌ᴹ", "mitul"], ["蚌ᴸ", "lima"], ["洗", "lav"], ["洗ᴮ", "bapt"], ["学", "lern"], ["学ˢ", "student"], ["胶", "glu"], ["胶ᴷᴸ", "koloid"]];
+const anode = forward.items.filter(item => item.sourceRoot === 'anod');
+assert.deepEqual(anode.map(item => item.body), ['阳ᴬ']);
+assert.deepEqual(buildReverseItems([{prefix:'anod',sourceRoot:'anod',body:'alternate'}]).map(item => item.body), ['alternate']);
+const neighbours = [['猫', 'kat'], ['鹿', 'cerv'], ['蝇', 'muŝ'], ['蝇ˢ','sirfed'], ['阳ᴬ','anod'], ['阳','sun'], ['阴','katod'], ['蚌ᴬ','anodont'], ['贝ᴬ','anodont']];
 for (const [body, root] of neighbours) {
   assert.deepEqual(reverse.items.filter(item => item.body === body).map(item => item.root), [root]);
 }
