@@ -97,6 +97,8 @@ jobs:
         run: node tools/test-serval-pudu-ojstr-anod-20261211-reverse.mjs
       - name: Verify the spade and tsetse fly assignments
         run: node tools/test-spat-cece-glosin-20261211-reverse.mjs
+      - name: Verify the filarial worms and palaeontology assignments
+        run: node tools/test-vukeri-paleont-20261212-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
