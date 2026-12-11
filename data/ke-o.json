@@ -10,7 +10,7 @@
     "inlineSourceName": "inline-tokens.tsv",
     "inlineTokenCount": 6,
     "bucket": "o",
-    "dictionaryItemCount": 10640
+    "dictionaryItemCount": 10641
   },
   "items": [
     {
@@ -369,7 +369,7 @@
       "body": "猫ᴼ",
       "kanji": "猫",
       "detail": "ocelot → 猫ᴼ (piv, F=1)",
-      "documentation": "語根: ocelot\n入力: ocelot\n最終形: 猫ᴼ\n漢字: 猫\n識別子: o\n型: piv\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1485",
+      "documentation": "語根: ocelot\n入力: ocelot\n最終形: 猫ᴼ\n漢字: 猫\n識別子: o\n型: piv\nF(汎用性): 1\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:1485",
       "priority": 0,
       "sourceRoot": "ocelot",
       "type": "piv",
@@ -743,10 +743,10 @@
     },
     {
       "prefix": "ojstr",
-      "body": "虫ᴼ",
-      "kanji": "虫",
-      "detail": "ojstr → 虫ᴼ (pejvo, F=1)",
-      "documentation": "語根: ojstr\n入力: ojstr\n最終形: 虫ᴼ\n漢字: 虫\n識別子: o\n型: pejvo\nF(汎用性): 1\nグループ数: 85\n基本形: no\n出典: _identifier_sidecar.tsv:2587",
+      "body": "蝇ᴼ",
+      "kanji": "蝇",
+      "detail": "ojstr → 蝇ᴼ (pejvo, F=1)",
+      "documentation": "語根: ojstr\n入力: ojstr\n最終形: 蝇ᴼ\n漢字: 蝇\n識別子: o\n型: pejvo\nF(汎用性): 1\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:2587",
       "priority": 0,
       "sourceRoot": "ojstr",
       "type": "pejvo",
@@ -772,7 +772,7 @@
       "body": "兽ᴼᴷ",
       "kanji": "兽",
       "detail": "okapi → 兽ᴼᴷ (piv, F=1)",
-      "documentation": "語根: okapi\n入力: okapi\n最終形: 兽ᴼᴷ\n漢字: 兽\n識別子: ok\n型: piv\nF(汎用性): 1\nグループ数: 56\n基本形: no\n出典: _identifier_sidecar.tsv:1470",
+      "documentation": "語根: okapi\n入力: okapi\n最終形: 兽ᴼᴷ\n漢字: 兽\n識別子: ok\n型: piv\nF(汎用性): 1\nグループ数: 54\n基本形: no\n出典: _identifier_sidecar.tsv:1470",
       "priority": 0,
       "sourceRoot": "okapi",
       "type": "piv",
@@ -941,7 +941,7 @@
       "body": "虫ᴼᴷ",
       "kanji": "虫",
       "detail": "oksiur → 虫ᴼᴷ (piv, F=1)",
-      "documentation": "語根: oksiur\n入力: oksiur\n最終形: 虫ᴼᴷ\n漢字: 虫\n識別子: ok\n型: piv\nF(汎用性): 1\nグループ数: 85\n基本形: no\n出典: _identifier_sidecar.tsv:2627",
+      "documentation": "語根: oksiur\n入力: oksiur\n最終形: 虫ᴼᴷ\n漢字: 虫\n識別子: ok\n型: piv\nF(汎用性): 1\nグループ数: 84\n基本形: no\n出典: _identifier_sidecar.tsv:2627",
       "priority": 0,
       "sourceRoot": "oksiur",
       "type": "piv",
