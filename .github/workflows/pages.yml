@@ -95,6 +95,8 @@ jobs:
         run: node tools/test-muskarden-anodont-20261211-reverse.mjs
       - name: Verify the serval, pudu, bot fly, and anode assignments
         run: node tools/test-serval-pudu-ojstr-anod-20261211-reverse.mjs
+      - name: Verify the spade and tsetse fly assignments
+        run: node tools/test-spat-cece-glosin-20261211-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
