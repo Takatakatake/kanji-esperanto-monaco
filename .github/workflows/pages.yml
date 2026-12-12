@@ -107,6 +107,8 @@ jobs:
         run: node tools/test-deer-vine-20261212-reverse.mjs
       - name: Verify engineer and saccharide assignments and retained spellings
         run: node tools/test-engineer-saccharide-20261212-reverse.mjs
+      - name: Verify tang, opposition, botanical and insect assignments
+        run: node tools/test-tang-anti-20261212-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
