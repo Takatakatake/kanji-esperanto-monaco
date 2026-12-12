@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 10942,
+    "itemCount": 10944,
     "dictionaryItemCount": 10641
   },
   "items": [
@@ -35326,7 +35326,7 @@
       ],
       "insertText": "son",
       "detail": "son → 声 (basic, F=95, 基本形)",
-      "documentation": "語根: son\n入力: son\n最終形: 声\n漢字: 声\n識別子: なし\n型: basic\nF(汎用性): 95\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:1352",
+      "documentation": "語根: son\n入力: son\n最終形: 声\n漢字: 声\n識別子: なし\n型: basic\nF(汎用性): 95\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:1352",
       "priority": 0,
       "frequency": 95,
       "base": true,
@@ -35335,17 +35335,17 @@
     },
     {
       "body": "声ᶠ",
-      "kanji": "声",
+      "kanji": "声ᶠ",
       "root": "fonograf",
       "prefixes": [
         "fonograf"
       ],
       "insertText": "fonograf",
-      "detail": "fonograf → 声ᶠ (basic, F=0)",
-      "documentation": "語根: fonograf\n入力: fonograf\n最終形: 声ᶠ\n漢字: 声\n識別子: f\n型: basic\nF(汎用性): 0\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1354",
+      "detail": "fonograf → 声ᶠ (旧表記・逆変換専用)",
+      "documentation": "旧表記 声ᶠ を fonograf に復元するための互換キー。現在の漢字割り当ては声ᶠᴼ记ᴳ。",
       "priority": 0,
       "frequency": 0,
-      "base": false,
+      "base": true,
       "type": "basic",
       "sourceLine": 1354
     },
@@ -35358,7 +35358,7 @@
       ],
       "insertText": "foni",
       "detail": "foni → 声ᶠᴵ (pejvo, F=2)",
-      "documentation": "語根: foni\n入力: foni\n最終形: 声ᶠᴵ\n漢字: 声\n識別子: fi\n型: pejvo\nF(汎用性): 2\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1355",
+      "documentation": "語根: foni\n入力: foni\n最終形: 声ᶠᴵ\n漢字: 声\n識別子: fi\n型: pejvo\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1355",
       "priority": 0,
       "frequency": 2,
       "base": false,
@@ -35446,6 +35446,22 @@
       "sourceLine": 9155
     },
     {
+      "body": "声ᶠᴼ记ᴳ",
+      "kanji": "声ᶠᴼ记ᴳ",
+      "root": "fonograf",
+      "prefixes": [
+        "fonograf"
+      ],
+      "insertText": "fonograf",
+      "detail": "fonograf → 声ᶠᴼ记ᴳ (basic, F=0, 基本形)",
+      "documentation": "語根: fonograf\n入力: fonograf\n最終形: 声ᶠᴼ记ᴳ\n漢字: 声ᶠᴼ记ᴳ\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:1354",
+      "priority": 0,
+      "frequency": 0,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 1354
+    },
+    {
       "body": "声ᶠᴼ镜ˢᴷ",
       "kanji": "声ᶠᴼ镜ˢᴷ",
       "root": "fonoskop",
@@ -35470,7 +35486,7 @@
       ],
       "insertText": "vocx",
       "detail": "voĉ → 声ⱽ (basic, F=55)",
-      "documentation": "語根: voĉ\n入力: vocx\n最終形: 声ⱽ\n漢字: 声\n識別子: v\n型: basic\nF(汎用性): 55\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1353",
+      "documentation": "語根: voĉ\n入力: vocx\n最終形: 声ⱽ\n漢字: 声\n識別子: v\n型: basic\nF(汎用性): 55\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1353",
       "priority": 0,
       "frequency": 55,
       "base": false,
@@ -102510,7 +102526,7 @@
       ],
       "insertText": "magnet",
       "detail": "magnet → 磁 (basic, F=66, 基本形)",
-      "documentation": "語根: magnet\n入力: magnet\n最終形: 磁\n漢字: 磁\n識別子: なし\n型: basic\nF(汎用性): 66\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:5117",
+      "documentation": "語根: magnet\n入力: magnet\n最終形: 磁\n漢字: 磁\n識別子: なし\n型: basic\nF(汎用性): 66\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5117",
       "priority": 0,
       "frequency": 66,
       "base": true,
@@ -102519,17 +102535,17 @@
     },
     {
       "body": "磁ᴹᶠ",
-      "kanji": "磁",
+      "kanji": "磁ᴹᶠ",
       "root": "magnetofon",
       "prefixes": [
         "magnetofon"
       ],
       "insertText": "magnetofon",
-      "detail": "magnetofon → 磁ᴹᶠ (basic, F=0)",
-      "documentation": "語根: magnetofon\n入力: magnetofon\n最終形: 磁ᴹᶠ\n漢字: 磁\n識別子: mf\n型: basic\nF(汎用性): 0\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:5118",
+      "detail": "magnetofon → 磁ᴹᶠ (旧表記・逆変換専用)",
+      "documentation": "旧表記 磁ᴹᶠ を magnetofon に復元するための互換キー。現在の漢字割り当ては磁声ᶠᴼ。",
       "priority": 0,
       "frequency": 0,
-      "base": false,
+      "base": true,
       "type": "basic",
       "sourceLine": 5118
     },
@@ -102548,6 +102564,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9578
+    },
+    {
+      "body": "磁声ᶠᴼ",
+      "kanji": "磁声ᶠᴼ",
+      "root": "magnetofon",
+      "prefixes": [
+        "magnetofon"
+      ],
+      "insertText": "magnetofon",
+      "detail": "magnetofon → 磁声ᶠᴼ (basic, F=0, 基本形)",
+      "documentation": "語根: magnetofon\n入力: magnetofon\n最終形: 磁声ᶠᴼ\n漢字: 磁声ᶠᴼ\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5118",
+      "priority": 0,
+      "frequency": 0,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 5118
     },
     {
       "body": "磁子",

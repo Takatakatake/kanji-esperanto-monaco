@@ -111,6 +111,8 @@ jobs:
         run: node tools/test-tang-anti-20261212-reverse.mjs
       - name: Verify credit and trilobite assignments and earlier spellings
         run: node tools/test-kredit-trilobit-20261213-reverse.mjs
+      - name: Verify phonograph and tape recorder assignments and earlier spellings
+        run: node tools/test-kredit-audio-20261213-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
