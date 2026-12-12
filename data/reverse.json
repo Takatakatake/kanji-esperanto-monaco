@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 10940,
+    "itemCount": 10942,
     "dictionaryItemCount": 10641
   },
   "items": [
@@ -381,8 +381,24 @@
         "trilobit"
       ],
       "insertText": "trilobit",
-      "detail": "trilobit → 三叶ᴸ受 (piv, F=1, 基本形)",
-      "documentation": "語根: trilobit\n入力: trilobit\n最終形: 三叶ᴸ受\n漢字: 三叶ᴸ受\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10161",
+      "detail": "trilobit → 三叶ᴸ受 (旧表記・逆変換専用)",
+      "documentation": "旧表記 三叶ᴸ受 を trilobit に復元するための互換キー。現在の漢字割り当ては三叶ᴸ虫。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10161
+    },
+    {
+      "body": "三叶ᴸ虫",
+      "kanji": "三叶ᴸ虫",
+      "root": "trilobit",
+      "prefixes": [
+        "trilobit"
+      ],
+      "insertText": "trilobit",
+      "detail": "trilobit → 三叶ᴸ虫 (piv, F=1, 基本形)",
+      "documentation": "語根: trilobit\n入力: trilobit\n最終形: 三叶ᴸ虫\n漢字: 三叶ᴸ虫\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10161",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -9188,6 +9204,22 @@
       "base": true,
       "type": "pejvo",
       "sourceLine": 6182
+    },
+    {
+      "body": "信受",
+      "kanji": "信受",
+      "root": "kredit",
+      "prefixes": [
+        "kredit"
+      ],
+      "insertText": "kredit",
+      "detail": "kredit → 信受 (basic, F=0, 基本形)",
+      "documentation": "語根: kredit\n入力: kredit\n最終形: 信受\n漢字: 信受\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5739",
+      "priority": 0,
+      "frequency": 0,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 5739
     },
     {
       "body": "信委",
@@ -148253,8 +148285,8 @@
         "kredit"
       ],
       "insertText": "kredit",
-      "detail": "kredit → 贷 (basic, F=0, 基本形)",
-      "documentation": "語根: kredit\n入力: kredit\n最終形: 贷\n漢字: 贷\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5739",
+      "detail": "kredit → 贷 (旧表記・逆変換専用)",
+      "documentation": "旧表記 贷 を kredit に復元するための互換キー。現在の漢字割り当ては信受。",
       "priority": 0,
       "frequency": 0,
       "base": true,
