@@ -2082,15 +2082,15 @@
     },
     {
       "prefix": "ingxenier",
-      "body": "技ᴵ",
-      "kanji": "技",
-      "detail": "inĝenier → 技ᴵ (basic, F=12)",
-      "documentation": "語根: inĝenier\n入力: ingxenier\n最終形: 技ᴵ\n漢字: 技\n識別子: i\n型: basic\nF(汎用性): 12\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:4336",
+      "body": "技师",
+      "kanji": "技师",
+      "detail": "inĝenier → 技师 (basic, F=12, 基本形)",
+      "documentation": "語根: inĝenier\n入力: ingxenier\n最終形: 技师\n漢字: 技师\n識別子: なし\n型: basic\nF(汎用性): 12\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:4336",
       "priority": 0,
       "sourceRoot": "inĝenier",
       "type": "basic",
       "frequency": 12,
-      "base": false,
+      "base": true,
       "sourceLine": 4336
     },
     {
