@@ -103,6 +103,8 @@ jobs:
         run: node tools/test-holoste-onkocerk-20261212-reverse.mjs
       - name: Verify the skafark assignment and retained spellings
         run: node tools/test-skafark-20261212-reverse.mjs
+      - name: Verify five new assignments and retained spellings
+        run: node tools/test-deer-vine-20261212-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
