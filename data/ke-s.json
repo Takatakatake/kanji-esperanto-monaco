@@ -5150,15 +5150,15 @@
     },
     {
       "prefix": "skafark",
-      "body": "贝ˢ",
-      "kanji": "贝",
-      "detail": "skafark → 贝ˢ (piv, F=1)",
-      "documentation": "語根: skafark\n入力: skafark\n最終形: 贝ˢ\n漢字: 贝\n識別子: s\n型: piv\nF(汎用性): 1\nグループ数: 21\n基本形: no\n出典: _identifier_sidecar.tsv:4867",
+      "body": "赤贝",
+      "kanji": "赤贝",
+      "detail": "skafark → 赤贝 (piv, F=1, 基本形)",
+      "documentation": "語根: skafark\n入力: skafark\n最終形: 赤贝\n漢字: 赤贝\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:4867",
       "priority": 0,
       "sourceRoot": "skafark",
       "type": "piv",
       "frequency": 1,
-      "base": false,
+      "base": true,
       "sourceLine": 4867
     },
     {

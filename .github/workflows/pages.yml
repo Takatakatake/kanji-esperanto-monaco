@@ -101,6 +101,8 @@ jobs:
         run: node tools/test-vukeri-paleont-20261212-reverse.mjs
       - name: Verify the holoste and onkocerk assignments
         run: node tools/test-holoste-onkocerk-20261212-reverse.mjs
+      - name: Verify the skafark assignment and retained spellings
+        run: node tools/test-skafark-20261212-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
