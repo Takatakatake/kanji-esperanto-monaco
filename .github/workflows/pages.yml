@@ -117,6 +117,8 @@ jobs:
         run: node tools/test-megateri-20261213-reverse.mjs
       - name: Verify seven assignments from latir through astronomi and earlier spellings
         run: node tools/test-latir-20261213-reverse.mjs
+      - name: Verify termometr, safran, fonetik and earlier spellings
+        run: node tools/test-termometr-20261213-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 

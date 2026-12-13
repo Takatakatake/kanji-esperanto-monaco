@@ -2940,15 +2940,15 @@
     },
     {
       "prefix": "termometr",
-      "body": "计ᵀ",
-      "kanji": "计",
-      "detail": "termometr → 计ᵀ (basic, F=0)",
-      "documentation": "語根: termometr\n入力: termometr\n最終形: 计ᵀ\n漢字: 计\n識別子: t\n型: basic\nF(汎用性): 0\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:5219",
+      "body": "热ᵀ计ᴹ",
+      "kanji": "热ᵀ计ᴹ",
+      "detail": "termometr → 热ᵀ计ᴹ (basic, F=0, 基本形)",
+      "documentation": "語根: termometr\n入力: termometr\n最終形: 热ᵀ计ᴹ\n漢字: 热ᵀ计ᴹ\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5219",
       "priority": 0,
       "sourceRoot": "termometr",
       "type": "basic",
       "frequency": 0,
-      "base": false,
+      "base": true,
       "sourceLine": 5219
     },
     {

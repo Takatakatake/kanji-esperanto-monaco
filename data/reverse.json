@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 10959,
+    "itemCount": 10962,
     "dictionaryItemCount": 10641
   },
   "items": [
@@ -88886,6 +88886,22 @@
       "sourceLine": 10122
     },
     {
+      "body": "热ᵀ计ᴹ",
+      "kanji": "热ᵀ计ᴹ",
+      "root": "termometr",
+      "prefixes": [
+        "termometr"
+      ],
+      "insertText": "termometr",
+      "detail": "termometr → 热ᵀ计ᴹ (basic, F=0, 基本形)",
+      "documentation": "語根: termometr\n入力: termometr\n最終形: 热ᵀ计ᴹ\n漢字: 热ᵀ计ᴹ\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5219",
+      "priority": 0,
+      "frequency": 0,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 5219
+    },
+    {
       "body": "热ᵀ记ᴳ",
       "kanji": "热ᵀ记ᴳ",
       "root": "termograf",
@@ -135789,8 +135805,8 @@
         "safran"
       ],
       "insertText": "safran",
-      "detail": "safran → 藏红花 (pejvo, F=3, 基本形)",
-      "documentation": "語根: safran\n入力: safran\n最終形: 藏红花\n漢字: 藏红花\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7589",
+      "detail": "safran → 藏红花 (旧表記・逆変換専用)",
+      "documentation": "旧表記 藏红花 を safran に復元するための互換キー。現在の漢字割り当ては西红花。",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -142918,6 +142934,22 @@
       "sourceLine": 7533
     },
     {
+      "body": "西红花",
+      "kanji": "西红花",
+      "root": "safran",
+      "prefixes": [
+        "safran"
+      ],
+      "insertText": "safran",
+      "detail": "safran → 西红花 (pejvo, F=3, 基本形)",
+      "documentation": "語根: safran\n入力: safran\n最終形: 西红花\n漢字: 西红花\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7589",
+      "priority": 0,
+      "frequency": 3,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7589
+    },
+    {
       "body": "覆",
       "kanji": "覆",
       "root": "teg",
@@ -143614,7 +143646,7 @@
       ],
       "insertText": "statistik",
       "detail": "statistik → 计 (basic, F=9, 基本形)",
-      "documentation": "語根: statistik\n入力: statistik\n最終形: 计\n漢字: 计\n識別子: なし\n型: basic\nF(汎用性): 9\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:5218",
+      "documentation": "語根: statistik\n入力: statistik\n最終形: 计\n漢字: 计\n識別子: なし\n型: basic\nF(汎用性): 9\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5218",
       "priority": 0,
       "frequency": 9,
       "base": true,
@@ -143655,17 +143687,17 @@
     },
     {
       "body": "计ᵀ",
-      "kanji": "计",
+      "kanji": "计ᵀ",
       "root": "termometr",
       "prefixes": [
         "termometr"
       ],
       "insertText": "termometr",
-      "detail": "termometr → 计ᵀ (basic, F=0)",
-      "documentation": "語根: termometr\n入力: termometr\n最終形: 计ᵀ\n漢字: 计\n識別子: t\n型: basic\nF(汎用性): 0\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:5219",
+      "detail": "termometr → 计ᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 计ᵀ を termometr に復元するための互換キー。現在の漢字割り当ては热ᵀ计ᴹ。",
       "priority": 0,
       "frequency": 0,
-      "base": false,
+      "base": true,
       "type": "basic",
       "sourceLine": 5219
     },
@@ -163006,7 +163038,7 @@
       ],
       "insertText": "prononc",
       "detail": "prononc → 音 (basic, F=8, 基本形)",
-      "documentation": "語根: prononc\n入力: prononc\n最終形: 音\n漢字: 音\n識別子: なし\n型: basic\nF(汎用性): 8\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:3801",
+      "documentation": "語根: prononc\n入力: prononc\n最終形: 音\n漢字: 音\n識別子: なし\n型: basic\nF(汎用性): 8\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:3801",
       "priority": 0,
       "frequency": 8,
       "base": true,
@@ -163022,7 +163054,7 @@
       ],
       "insertText": "akustik",
       "detail": "akustik → 音ᴬ (pejvo, F=3)",
-      "documentation": "語根: akustik\n入力: akustik\n最終形: 音ᴬ\n漢字: 音\n識別子: a\n型: pejvo\nF(汎用性): 3\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:3804",
+      "documentation": "語根: akustik\n入力: akustik\n最終形: 音ᴬ\n漢字: 音\n識別子: a\n型: pejvo\nF(汎用性): 3\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:3804",
       "priority": 0,
       "frequency": 3,
       "base": false,
@@ -163031,17 +163063,17 @@
     },
     {
       "body": "音ᶠ",
-      "kanji": "音",
+      "kanji": "音ᶠ",
       "root": "fonetik",
       "prefixes": [
         "fonetik"
       ],
       "insertText": "fonetik",
-      "detail": "fonetik → 音ᶠ (basic, F=4)",
-      "documentation": "語根: fonetik\n入力: fonetik\n最終形: 音ᶠ\n漢字: 音\n識別子: f\n型: basic\nF(汎用性): 4\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:3802",
+      "detail": "fonetik → 音ᶠ (旧表記・逆変換専用)",
+      "documentation": "旧表記 音ᶠ を fonetik に復元するための互換キー。現在の漢字割り当ては音ᶠᴼ学ᴵ。",
       "priority": 0,
       "frequency": 4,
-      "base": false,
+      "base": true,
       "type": "basic",
       "sourceLine": 3802
     },
@@ -163054,7 +163086,7 @@
       ],
       "insertText": "fonet",
       "detail": "fonet → 音ᶠᴼ (pejvo, F=2)",
-      "documentation": "語根: fonet\n入力: fonet\n最終形: 音ᶠᴼ\n漢字: 音\n識別子: fo\n型: pejvo\nF(汎用性): 2\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:3803",
+      "documentation": "語根: fonet\n入力: fonet\n最終形: 音ᶠᴼ\n漢字: 音\n識別子: fo\n型: pejvo\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:3803",
       "priority": 0,
       "frequency": 2,
       "base": false,
@@ -163076,6 +163108,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9150
+    },
+    {
+      "body": "音ᶠᴼ学ᴵ",
+      "kanji": "音ᶠᴼ学ᴵ",
+      "root": "fonetik",
+      "prefixes": [
+        "fonetik"
+      ],
+      "insertText": "fonetik",
+      "detail": "fonetik → 音ᶠᴼ学ᴵ (basic, F=4, 基本形)",
+      "documentation": "語根: fonetik\n入力: fonetik\n最終形: 音ᶠᴼ学ᴵ\n漢字: 音ᶠᴼ学ᴵ\n識別子: なし\n型: basic\nF(汎用性): 4\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:3802",
+      "priority": 0,
+      "frequency": 4,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 3802
     },
     {
       "body": "音ᶠᴼ家",
