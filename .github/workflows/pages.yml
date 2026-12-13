@@ -123,6 +123,8 @@ jobs:
         run: node tools/test-regul-20261213-reverse.mjs
       - name: Verify venad, eleven companion roots and earlier spellings
         run: node tools/test-venado-20261213-reverse.mjs
+      - name: Verify edition-specific glacier spelling and earlier readings
+        run: node tools/test-glacier-20261213-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 

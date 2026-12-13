@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 10985,
+    "itemCount": 10986,
     "dictionaryItemCount": 10641
   },
   "items": [
@@ -15453,8 +15453,24 @@
         "glacxer"
       ],
       "insertText": "glacxer",
-      "detail": "glac^er → 冰川 (piv, F=4, 基本形)",
-      "documentation": "語根: glac^er\n入力: glacxer\n最終形: 冰川\n漢字: 冰川\n識別子: なし\n型: piv\nF(汎用性): 4\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7145",
+      "detail": "glac^er → 冰川 (旧表記・逆変換専用)",
+      "documentation": "旧表記 冰川 を glac^er に復元するための互換キー。現在の漢字割り当ては冰河。",
+      "priority": 0,
+      "frequency": 4,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 7145
+    },
+    {
+      "body": "冰河",
+      "kanji": "冰河",
+      "root": "glac^er",
+      "prefixes": [
+        "glacxer"
+      ],
+      "insertText": "glacxer",
+      "detail": "glac^er → 冰河 (piv, F=4, 基本形)",
+      "documentation": "語根: glac^er\n入力: glacxer\n最終形: 冰河\n漢字: 冰河\n識別子: なし\n型: piv\nF(汎用性): 4\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7145",
       "priority": 0,
       "frequency": 4,
       "base": true,
