@@ -113,6 +113,8 @@ jobs:
         run: node tools/test-kredit-trilobit-20261213-reverse.mjs
       - name: Verify phonograph and tape recorder assignments and earlier spellings
         run: node tools/test-kredit-audio-20261213-reverse.mjs
+      - name: Verify eight assignments from megateri through lamn and earlier spellings
+        run: node tools/test-megateri-20261213-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
