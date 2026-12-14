@@ -15,7 +15,7 @@ for (const [root, current, old] of changes) {
   assert.deepEqual(synthetic.map(row => row.body), ["custom"]);
   assert.throws(() => buildReverseItems([item(root, current), item('another', old)]), /conflicts/);
 }
-const neighbours = [["蟹", "krab"], ["三角", "trigonometri"], ["龙", "drak"]];
+const neighbours = [["蟹", "krab"], ["三角ᵀᴿ测ᴹᵀ", "trigonometri"], ["三角ᵀᴿ", "trigon"], ["龙", "drak"]];
 for (const [body, root] of neighbours) {
   assert.deepEqual(reverse.items.filter(item => item.body === body).map(item => item.root), [root]);
 }
