@@ -127,6 +127,8 @@ jobs:
         run: node tools/test-glacier-20261213-reverse.mjs
       - name: Verify giant sequoia and pterodactyl spellings and earlier readings
         run: node tools/test-sequoia-20261213-reverse.mjs
+      - name: Verify bird, science and archaeological spellings, aliases and reused forms
+        run: node tools/test-grouse-20261214-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
