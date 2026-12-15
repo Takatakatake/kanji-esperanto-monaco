@@ -1,8 +1,8 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 10999,
-    "dictionaryItemCount": 10641
+    "itemCount": 11045,
+    "dictionaryItemCount": 10640
   },
   "items": [
     {
@@ -493,8 +493,24 @@
         "trigonometri"
       ],
       "insertText": "trigonometri",
-      "detail": "trigonometri → 三角ᵀᴿ测ᴹᵀ (pejvo, F=3, 基本形)",
-      "documentation": "語根: trigonometri\n入力: trigonometri\n最終形: 三角ᵀᴿ测ᴹᵀ\n漢字: 三角ᵀᴿ测ᴹᵀ\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7354",
+      "detail": "trigonometri → 三角ᵀᴿ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 三角ᵀᴿ测ᴹᵀ を trigonometri に復元するための互換キー。現在の漢字割り当ては三角ᵀᴿ计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 3,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7354
+    },
+    {
+      "body": "三角ᵀᴿ计ᴹᵀ",
+      "kanji": "三角ᵀᴿ计ᴹᵀ",
+      "root": "trigonometri",
+      "prefixes": [
+        "trigonometri"
+      ],
+      "insertText": "trigonometri",
+      "detail": "trigonometri → 三角ᵀᴿ计ᴹᵀ (pejvo, F=3, 基本形)",
+      "documentation": "語根: trigonometri\n入力: trigonometri\n最終形: 三角ᵀᴿ计ᴹᵀ\n漢字: 三角ᵀᴿ计ᴹᵀ\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7354",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -5101,8 +5117,24 @@
         "antropometri"
       ],
       "insertText": "antropometri",
-      "detail": "antropometri → 人ᴬ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: antropometri\n入力: antropometri\n最終形: 人ᴬ测ᴹᵀ\n漢字: 人ᴬ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8812",
+      "detail": "antropometri → 人ᴬ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 人ᴬ测ᴹᵀ を antropometri に復元するための互換キー。現在の漢字割り当ては人ᴬ计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8812
+    },
+    {
+      "body": "人ᴬ计ᴹᵀ",
+      "kanji": "人ᴬ计ᴹᵀ",
+      "root": "antropometri",
+      "prefixes": [
+        "antropometri"
+      ],
+      "insertText": "antropometri",
+      "detail": "antropometri → 人ᴬ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: antropometri\n入力: antropometri\n最終形: 人ᴬ计ᴹᵀ\n漢字: 人ᴬ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8812",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -10989,8 +11021,8 @@
         "fotometri"
       ],
       "insertText": "fotometri",
-      "detail": "fotometri → 光ᶠ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: fotometri\n入力: fotometri\n最終形: 光ᶠ测ᴹᵀ\n漢字: 光ᶠ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9171",
+      "detail": "fotometri → 光ᶠ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 光ᶠ测ᴹᵀ を fotometri に復元するための互換キー。現在の漢字割り当ては光ᶠ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -11060,6 +11092,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10261
+    },
+    {
+      "body": "光ᶠ计ᴹᵀ",
+      "kanji": "光ᶠ计ᴹᵀ",
+      "root": "fotometri",
+      "prefixes": [
+        "fotometri"
+      ],
+      "insertText": "fotometri",
+      "detail": "fotometri → 光ᶠ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: fotometri\n入力: fotometri\n最終形: 光ᶠ计ᴹᵀ\n漢字: 光ᶠ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9171",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9171
     },
     {
       "body": "光子",
@@ -15901,8 +15949,8 @@
         "kriometri"
       ],
       "insertText": "kriometri",
-      "detail": "kriometri → 冻测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: kriometri\n入力: kriometri\n最終形: 冻测ᴹᵀ\n漢字: 冻测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9517",
+      "detail": "kriometri → 冻测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 冻测ᴹᵀ を kriometri に復元するための互換キー。現在の漢字割り当ては冻计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -15940,6 +15988,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9520
+    },
+    {
+      "body": "冻计ᴹᵀ",
+      "kanji": "冻计ᴹᵀ",
+      "root": "kriometri",
+      "prefixes": [
+        "kriometri"
+      ],
+      "insertText": "kriometri",
+      "detail": "kriometri → 冻计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: kriometri\n入力: kriometri\n最終形: 冻计ᴹᵀ\n漢字: 冻计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9517",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9517
     },
     {
       "body": "冻镜ˢᴷ",
@@ -23357,8 +23421,8 @@
         "tensimetri"
       ],
       "insertText": "tensimetri",
-      "detail": "tensimetri → 压ᵀ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: tensimetri\n入力: tensimetri\n最終形: 压ᵀ测ᴹᵀ\n漢字: 压ᵀ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10097",
+      "detail": "tensimetri → 压ᵀ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 压ᵀ测ᴹᵀ を tensimetri に復元するための互換キー。現在の漢字割り当ては压ᵀ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -23380,6 +23444,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 7994
+    },
+    {
+      "body": "压ᵀ计ᴹᵀ",
+      "kanji": "压ᵀ计ᴹᵀ",
+      "root": "tensimetri",
+      "prefixes": [
+        "tensimetri"
+      ],
+      "insertText": "tensimetri",
+      "detail": "tensimetri → 压ᵀ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: tensimetri\n入力: tensimetri\n最終形: 压ᵀ计ᴹᵀ\n漢字: 压ᵀ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10097",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10097
     },
     {
       "body": "压ᵀ计ᴹᵀᴼ",
@@ -31837,8 +31917,8 @@
         "perimetr"
       ],
       "insertText": "perimetr",
-      "detail": "perimetr → 围ᴾ测ᴹᴱ (piv, F=1, 基本形)",
-      "documentation": "語根: perimetr\n入力: perimetr\n最終形: 围ᴾ测ᴹᴱ\n漢字: 围ᴾ测ᴹᴱ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9834",
+      "detail": "perimetr → 围ᴾ测ᴹᴱ (旧表記・逆変換専用)",
+      "documentation": "旧表記 围ᴾ测ᴹᴱ を perimetr に復元するための互換キー。現在の漢字割り当ては围ᴾ计ᴹ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -31892,6 +31972,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9836
+    },
+    {
+      "body": "围ᴾ计ᴹ",
+      "kanji": "围ᴾ计ᴹ",
+      "root": "perimetr",
+      "prefixes": [
+        "perimetr"
+      ],
+      "insertText": "perimetr",
+      "detail": "perimetr → 围ᴾ计ᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: perimetr\n入力: perimetr\n最終形: 围ᴾ计ᴹ\n漢字: 围ᴾ计ᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9834",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9834
     },
     {
       "body": "围ᴾ镜ˢᴷ",
@@ -33165,8 +33261,8 @@
         "geometr"
       ],
       "insertText": "geometr",
-      "detail": "geometr → 地ᴳ测ᴹᴱ (piv, F=1, 基本形)",
-      "documentation": "語根: geometr\n入力: geometr\n最終形: 地ᴳ测ᴹᴱ\n漢字: 地ᴳ测ᴹᴱ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9224",
+      "detail": "geometr → 地ᴳ测ᴹᴱ (旧表記・逆変換専用)",
+      "documentation": "旧表記 地ᴳ测ᴹᴱ を geometr に復元するための互換キー。現在の漢字割り当ては地ᴳ计ᴹ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -33181,8 +33277,8 @@
         "geometri"
       ],
       "insertText": "geometri",
-      "detail": "geometri → 地ᴳ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: geometri\n入力: geometri\n最終形: 地ᴳ测ᴹᵀ\n漢字: 地ᴳ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9223",
+      "detail": "geometri → 地ᴳ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 地ᴳ测ᴹᵀ を geometri に復元するための互換キー。現在の漢字割り当ては地ᴳ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -33252,6 +33348,38 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9227
+    },
+    {
+      "body": "地ᴳ计ᴹ",
+      "kanji": "地ᴳ计ᴹ",
+      "root": "geometr",
+      "prefixes": [
+        "geometr"
+      ],
+      "insertText": "geometr",
+      "detail": "geometr → 地ᴳ计ᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: geometr\n入力: geometr\n最終形: 地ᴳ计ᴹ\n漢字: 地ᴳ计ᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9224",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9224
+    },
+    {
+      "body": "地ᴳ计ᴹᵀ",
+      "kanji": "地ᴳ计ᴹᵀ",
+      "root": "geometri",
+      "prefixes": [
+        "geometri"
+      ],
+      "insertText": "geometri",
+      "detail": "geometri → 地ᴳ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: geometri\n入力: geometri\n最終形: 地ᴳ计ᴹᵀ\n漢字: 地ᴳ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9223",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9223
     },
     {
       "body": "地ᴳ记ᴳ",
@@ -35549,8 +35677,8 @@
         "fonometri"
       ],
       "insertText": "fonometri",
-      "detail": "fonometri → 声ᶠᴼ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: fonometri\n入力: fonometri\n最終形: 声ᶠᴼ测ᴹᵀ\n漢字: 声ᶠᴼ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9156",
+      "detail": "fonometri → 声ᶠᴼ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 声ᶠᴼ测ᴹᵀ を fonometri に復元するための互換キー。現在の漢字割り当ては声ᶠᴼ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -35572,6 +35700,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9155
+    },
+    {
+      "body": "声ᶠᴼ计ᴹᵀ",
+      "kanji": "声ᶠᴼ计ᴹᵀ",
+      "root": "fonometri",
+      "prefixes": [
+        "fonometri"
+      ],
+      "insertText": "fonometri",
+      "detail": "fonometri → 声ᶠᴼ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: fonometri\n入力: fonometri\n最終形: 声ᶠᴼ计ᴹᵀ\n漢字: 声ᶠᴼ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9156",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9156
     },
     {
       "body": "声ᶠᴼ记ᴳ",
@@ -41837,8 +41981,8 @@
         "densometri"
       ],
       "insertText": "densometri",
-      "detail": "densometri → 密测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: densometri\n入力: densometri\n最終形: 密测ᴹᵀ\n漢字: 密测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8983",
+      "detail": "densometri → 密测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 密测ᴹᵀ を densometri に復元するための互換キー。現在の漢字割り当ては密计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -41908,6 +42052,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10239
+    },
+    {
+      "body": "密计ᴹᵀ",
+      "kanji": "密计ᴹᵀ",
+      "root": "densometri",
+      "prefixes": [
+        "densometri"
+      ],
+      "insertText": "densometri",
+      "detail": "densometri → 密计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: densometri\n入力: densometri\n最終形: 密计ᴹᵀ\n漢字: 密计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8983",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8983
     },
     {
       "body": "富",
@@ -46589,8 +46749,8 @@
         "planimetri"
       ],
       "insertText": "planimetri",
-      "detail": "planimetri → 平ᴾ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: planimetri\n入力: planimetri\n最終形: 平ᴾ测ᴹᵀ\n漢字: 平ᴾ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9868",
+      "detail": "planimetri → 平ᴾ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 平ᴾ测ᴹᵀ を planimetri に復元するための互換キー。現在の漢字割り当ては平ᴾ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -46612,6 +46772,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9867
+    },
+    {
+      "body": "平ᴾ计ᴹᵀ",
+      "kanji": "平ᴾ计ᴹᵀ",
+      "root": "planimetri",
+      "prefixes": [
+        "planimetri"
+      ],
+      "insertText": "planimetri",
+      "detail": "planimetri → 平ᴾ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: planimetri\n入力: planimetri\n最終形: 平ᴾ计ᴹᵀ\n漢字: 平ᴾ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9868",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9868
     },
     {
       "body": "平局",
@@ -48733,8 +48909,8 @@
         "gravitometri"
       ],
       "insertText": "gravitometri",
-      "detail": "gravitometri → 引ᴳ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: gravitometri\n入力: gravitometri\n最終形: 引ᴳ测ᴹᵀ\n漢字: 引ᴳ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9259",
+      "detail": "gravitometri → 引ᴳ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 引ᴳ测ᴹᵀ を gravitometri に復元するための互換キー。現在の漢字割り当ては引ᴳ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -48756,6 +48932,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9258
+    },
+    {
+      "body": "引ᴳ计ᴹᵀ",
+      "kanji": "引ᴳ计ᴹᵀ",
+      "root": "gravitometri",
+      "prefixes": [
+        "gravitometri"
+      ],
+      "insertText": "gravitometri",
+      "detail": "gravitometri → 引ᴳ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: gravitometri\n入力: gravitometri\n最終形: 引ᴳ计ᴹᵀ\n漢字: 引ᴳ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9259",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9259
     },
     {
       "body": "引信",
@@ -52189,8 +52381,8 @@
         "spirometri"
       ],
       "insertText": "spirometri",
-      "detail": "spirometri → 息测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: spirometri\n入力: spirometri\n最終形: 息测ᴹᵀ\n漢字: 息测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10041",
+      "detail": "spirometri → 息测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 息测ᴹᵀ を spirometri に復元するための互換キー。現在の漢字割り当ては息计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -52244,6 +52436,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10040
+    },
+    {
+      "body": "息计ᴹᵀ",
+      "kanji": "息计ᴹᵀ",
+      "root": "spirometri",
+      "prefixes": [
+        "spirometri"
+      ],
+      "insertText": "spirometri",
+      "detail": "spirometri → 息计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: spirometri\n入力: spirometri\n最終形: 息计ᴹᵀ\n漢字: 息计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10041",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10041
     },
     {
       "body": "恶",
@@ -53341,8 +53549,24 @@
         "sensometri"
       ],
       "insertText": "sensometri",
-      "detail": "sensometri → 感ˢˢ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: sensometri\n入力: sensometri\n最終形: 感ˢˢ测ᴹᵀ\n漢字: 感ˢˢ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9996",
+      "detail": "sensometri → 感ˢˢ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 感ˢˢ测ᴹᵀ を sensometri に復元するための互換キー。現在の漢字割り当ては感ˢˢ计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9996
+    },
+    {
+      "body": "感ˢˢ计ᴹᵀ",
+      "kanji": "感ˢˢ计ᴹᵀ",
+      "root": "sensometri",
+      "prefixes": [
+        "sensometri"
+      ],
+      "insertText": "sensometri",
+      "detail": "sensometri → 感ˢˢ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: sensometri\n入力: sensometri\n最終形: 感ˢˢ计ᴹᵀ\n漢字: 感ˢˢ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9996",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -63405,8 +63629,8 @@
         "kronometri"
       ],
       "insertText": "kronometri",
-      "detail": "kronometri → 时ᴷ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: kronometri\n入力: kronometri\n最終形: 时ᴷ测ᴹᵀ\n漢字: 时ᴷ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9531",
+      "detail": "kronometri → 时ᴷ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 时ᴷ测ᴹᵀ を kronometri に復元するための互換キー。現在の漢字割り当ては时ᴷ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -63428,6 +63652,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10298
+    },
+    {
+      "body": "时ᴷ计ᴹᵀ",
+      "kanji": "时ᴷ计ᴹᵀ",
+      "root": "kronometri",
+      "prefixes": [
+        "kronometri"
+      ],
+      "insertText": "kronometri",
+      "detail": "kronometri → 时ᴷ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: kronometri\n入力: kronometri\n最終形: 时ᴷ计ᴹᵀ\n漢字: 时ᴷ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9531",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9531
     },
     {
       "body": "时ᴷ记ᴳ",
@@ -79757,8 +79997,8 @@
         "aerometri"
       ],
       "insertText": "aerometri",
-      "detail": "aerometri → 气测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: aerometri\n入力: aerometri\n最終形: 气测ᴹᵀ\n漢字: 气测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8729",
+      "detail": "aerometri → 气测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 气测ᴹᵀ を aerometri に復元するための互換キー。現在の漢字割り当ては气计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -80004,6 +80244,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8726
+    },
+    {
+      "body": "气计ᴹᵀ",
+      "kanji": "气计ᴹᵀ",
+      "root": "aerometri",
+      "prefixes": [
+        "aerometri"
+      ],
+      "insertText": "aerometri",
+      "detail": "aerometri → 气计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: aerometri\n入力: aerometri\n最終形: 气计ᴹᵀ\n漢字: 气计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8729",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8729
     },
     {
       "body": "气质",
@@ -80701,8 +80957,8 @@
         "hidrometri"
       ],
       "insertText": "hidrometri",
-      "detail": "hidrometri → 水ᴴ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: hidrometri\n入力: hidrometri\n最終形: 水ᴴ测ᴹᵀ\n漢字: 水ᴴ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9321",
+      "detail": "hidrometri → 水ᴴ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 水ᴴ测ᴹᵀ を hidrometri に復元するための互換キー。現在の漢字割り当ては水ᴴ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -80884,6 +81140,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9320
+    },
+    {
+      "body": "水ᴴ计ᴹᵀ",
+      "kanji": "水ᴴ计ᴹᵀ",
+      "root": "hidrometri",
+      "prefixes": [
+        "hidrometri"
+      ],
+      "insertText": "hidrometri",
+      "detail": "hidrometri → 水ᴴ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: hidrometri\n入力: hidrometri\n最終形: 水ᴴ计ᴹᵀ\n漢字: 水ᴴ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9321",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9321
     },
     {
       "body": "水ᴴ记ᴳ",
@@ -83630,7 +83902,7 @@
       ],
       "insertText": "mezur",
       "detail": "mezur → 测 (basic, F=57, 基本形)",
-      "documentation": "語根: mezur\n入力: mezur\n最終形: 测\n漢字: 测\n識別子: なし\n型: basic\nF(汎用性): 57\nグループ数: 5\n基本形: yes\n出典: _identifier_sidecar.tsv:2029",
+      "documentation": "語根: mezur\n入力: mezur\n最終形: 测\n漢字: 测\n識別子: なし\n型: basic\nF(汎用性): 57\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:2029",
       "priority": 0,
       "frequency": 57,
       "base": true,
@@ -83646,7 +83918,7 @@
       ],
       "insertText": "bir",
       "detail": "bir → 测ᴮ (pejvo, F=6)",
-      "documentation": "語根: bir\n入力: bir\n最終形: 测ᴮ\n漢字: 测\n識別子: b\n型: pejvo\nF(汎用性): 6\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:2031",
+      "documentation": "語根: bir\n入力: bir\n最終形: 测ᴮ\n漢字: 测\n識別子: b\n型: pejvo\nF(汎用性): 6\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:2031",
       "priority": 0,
       "frequency": 6,
       "base": false,
@@ -83662,7 +83934,7 @@
       ],
       "insertText": "gauxgx",
       "detail": "gau^g^ → 测ᴳ (pejvo, F=5)",
-      "documentation": "語根: gau^g^\n入力: gauxgx\n最終形: 测ᴳ\n漢字: 测\n識別子: g\n型: pejvo\nF(汎用性): 5\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:2032",
+      "documentation": "語根: gau^g^\n入力: gauxgx\n最終形: 测ᴳ\n漢字: 测\n識別子: g\n型: pejvo\nF(汎用性): 5\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:2032",
       "priority": 0,
       "frequency": 5,
       "base": false,
@@ -83671,14 +83943,14 @@
     },
     {
       "body": "测ᴹᴱ",
-      "kanji": "测",
+      "kanji": "测ᴹᴱ",
       "root": "metr",
       "prefixes": [
         "metr"
       ],
       "insertText": "metr",
-      "detail": "metr → 测ᴹᴱ (語限定 -metr-(抽象measure=直径/半径/周径/幾何): dia/metr/o, dia/metr/a 他4語)",
-      "documentation": "語根: metr\n入力: metr\n最終形: 测ᴹᴱ\n漢字: 测\n識別子: ᴹᴱ\n型: sep(語限定)\n語義: -metr-(抽象measure=直径/半径/周径/幾何)\n適用語: dia/metr/o, dia/metr/a, du/on/dia/metr/o, peri/metr/o, geo/metr/o, geo/metr/ed/oj\n注記: -metr-(抽象measure=直径/半径/周径/幾何)→测。测の基底mezur(測る)・metri(测ᴹᵀ)と同family。dia/metr=通ᴰ/测「横切って測る」=diameter語源。2026-07-15ユーザー裁定: 幾何geo/metr(=土地を測る)を米→测に移管(地测。シャクガ科geo/metr/edも土地を測る虫で整合)。※pir/geo/metr(pyrgeometer=地表放射を測る計器)は計器ゆえ comb metr→计(火/地/计)に戻す(2026-07-15 監査是正)。長さ単位centi/kilo·詩脚heks/pentaは米sep維持\n基本形: no\n出典: homonym-alt.tsv:109",
+      "detail": "metr → 测ᴹᴱ (旧表記・逆変換専用)",
+      "documentation": "旧表記 测ᴹᴱ を metr に復元するための互換キー。現在の漢字割り当ては计ᴹ。",
       "priority": 1,
       "frequency": 0,
       "base": false,
@@ -83687,14 +83959,14 @@
     },
     {
       "body": "测ᴹᵀ",
-      "kanji": "测",
+      "kanji": "测ᴹᵀ",
       "root": "metri",
       "prefixes": [
         "metri"
       ],
       "insertText": "metri",
-      "detail": "metri → 测ᴹᵀ (sci, F=60)",
-      "documentation": "語根: metri\n入力: metri\n最終形: 测ᴹᵀ\n漢字: 测\n識別子: mt\n型: sci\nF(汎用性): 60\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:2030",
+      "detail": "metri → 测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 测ᴹᵀ を metri に復元するための互換キー。現在の漢字割り当ては计ᴹᵀ。",
       "priority": 0,
       "frequency": 60,
       "base": false,
@@ -83710,7 +83982,7 @@
       ],
       "insertText": "test",
       "detail": "test → 测ᵀ (pejvo, F=4)",
-      "documentation": "語根: test\n入力: test\n最終形: 测ᵀ\n漢字: 测\n識別子: t\n型: pejvo\nF(汎用性): 4\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:2033",
+      "documentation": "語根: test\n入力: test\n最終形: 测ᵀ\n漢字: 测\n識別子: t\n型: pejvo\nF(汎用性): 4\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:2033",
       "priority": 0,
       "frequency": 4,
       "base": false,
@@ -84509,8 +84781,8 @@
         "interferometri"
       ],
       "insertText": "interferometri",
-      "detail": "interferometri → 涉ᴵ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: interferometri\n入力: interferometri\n最終形: 涉ᴵ测ᴹᵀ\n漢字: 涉ᴵ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9399",
+      "detail": "interferometri → 涉ᴵ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 涉ᴵ测ᴹᵀ を interferometri に復元するための互換キー。現在の漢字割り当ては涉ᴵ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -84532,6 +84804,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9398
+    },
+    {
+      "body": "涉ᴵ计ᴹᵀ",
+      "kanji": "涉ᴵ计ᴹᵀ",
+      "root": "interferometri",
+      "prefixes": [
+        "interferometri"
+      ],
+      "insertText": "interferometri",
+      "detail": "interferometri → 涉ᴵ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: interferometri\n入力: interferometri\n最終形: 涉ᴵ计ᴹᵀ\n漢字: 涉ᴵ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9399",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9399
     },
     {
       "body": "涉ᴷ",
@@ -85053,8 +85341,8 @@
         "batometri"
       ],
       "insertText": "batometri",
-      "detail": "batometri → 深ᴮ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: batometri\n入力: batometri\n最終形: 深ᴮ测ᴹᵀ\n漢字: 深ᴮ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8887",
+      "detail": "batometri → 深ᴮ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 深ᴮ测ᴹᵀ を batometri に復元するための互換キー。現在の漢字割り当ては深ᴮ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -85076,6 +85364,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8886
+    },
+    {
+      "body": "深ᴮ计ᴹᵀ",
+      "kanji": "深ᴮ计ᴹᵀ",
+      "root": "batometri",
+      "prefixes": [
+        "batometri"
+      ],
+      "insertText": "batometri",
+      "detail": "batometri → 深ᴮ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: batometri\n入力: batometri\n最終形: 深ᴮ计ᴹᵀ\n漢字: 深ᴮ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8887",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8887
     },
     {
       "body": "深红",
@@ -85885,8 +86189,8 @@
         "higrometri"
       ],
       "insertText": "higrometri",
-      "detail": "higrometri → 湿ᴴᴳ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: higrometri\n入力: higrometri\n最終形: 湿ᴴᴳ测ᴹᵀ\n漢字: 湿ᴴᴳ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9329",
+      "detail": "higrometri → 湿ᴴᴳ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 湿ᴴᴳ测ᴹᵀ を higrometri に復元するための互換キー。現在の漢字割り当ては湿ᴴᴳ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -85908,6 +86212,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9328
+    },
+    {
+      "body": "湿ᴴᴳ计ᴹᵀ",
+      "kanji": "湿ᴴᴳ计ᴹᵀ",
+      "root": "higrometri",
+      "prefixes": [
+        "higrometri"
+      ],
+      "insertText": "higrometri",
+      "detail": "higrometri → 湿ᴴᴳ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: higrometri\n入力: higrometri\n最終形: 湿ᴴᴳ计ᴹᵀ\n漢字: 湿ᴴᴳ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9329",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9329
     },
     {
       "body": "湿ᴴᴳ记ᴳ",
@@ -88941,8 +89261,8 @@
         "termometri"
       ],
       "insertText": "termometri",
-      "detail": "termometri → 热ᵀ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: termometri\n入力: termometri\n最終形: 热ᵀ测ᴹᵀ\n漢字: 热ᵀ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10119",
+      "detail": "termometri → 热ᵀ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 热ᵀ测ᴹᵀ を termometri に復元するための互換キー。現在の漢字割り当ては热ᵀ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -89156,6 +89476,22 @@
       "base": true,
       "type": "basic",
       "sourceLine": 5219
+    },
+    {
+      "body": "热ᵀ计ᴹᵀ",
+      "kanji": "热ᵀ计ᴹᵀ",
+      "root": "termometri",
+      "prefixes": [
+        "termometri"
+      ],
+      "insertText": "termometri",
+      "detail": "termometri → 热ᵀ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: termometri\n入力: termometri\n最終形: 热ᵀ计ᴹᵀ\n漢字: 热ᵀ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10119",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10119
     },
     {
       "body": "热ᵀ记ᴳ",
@@ -93197,8 +93533,8 @@
         "ciklometri"
       ],
       "insertText": "ciklometri",
-      "detail": "ciklometri → 环ᶜ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: ciklometri\n入力: ciklometri\n最終形: 环ᶜ测ᴹᵀ\n漢字: 环ᶜ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8954",
+      "detail": "ciklometri → 环ᶜ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 环ᶜ测ᴹᵀ を ciklometri に復元するための互換キー。現在の漢字割り当ては环ᶜ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -93220,6 +93556,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8953
+    },
+    {
+      "body": "环ᶜ计ᴹᵀ",
+      "kanji": "环ᶜ计ᴹᵀ",
+      "root": "ciklometri",
+      "prefixes": [
+        "ciklometri"
+      ],
+      "insertText": "ciklometri",
+      "detail": "ciklometri → 环ᶜ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: ciklometri\n入力: ciklometri\n最終形: 环ᶜ计ᴹᵀ\n漢字: 环ᶜ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8954",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8954
     },
     {
       "body": "环ᵀ",
@@ -94957,8 +95309,8 @@
         "biometri"
       ],
       "insertText": "biometri",
-      "detail": "biometri → 生ᴮᴼ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: biometri\n入力: biometri\n最終形: 生ᴮᴼ测ᴹᵀ\n漢字: 生ᴮᴼ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8909",
+      "detail": "biometri → 生ᴮᴼ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 生ᴮᴼ测ᴹᵀ を biometri に復元するための互換キー。現在の漢字割り当ては生ᴮᴼ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -95028,6 +95380,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8913
+    },
+    {
+      "body": "生ᴮᴼ计ᴹᵀ",
+      "kanji": "生ᴮᴼ计ᴹᵀ",
+      "root": "biometri",
+      "prefixes": [
+        "biometri"
+      ],
+      "insertText": "biometri",
+      "detail": "biometri → 生ᴮᴼ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: biometri\n入力: biometri\n最終形: 生ᴮᴼ计ᴹᵀ\n漢字: 生ᴮᴼ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8909",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8909
     },
     {
       "body": "生ᴮᴼ记ᴳ",
@@ -98973,8 +99341,24 @@
         "pelvometri"
       ],
       "insertText": "pelvometri",
-      "detail": "pelvometri → 盆测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: pelvometri\n入力: pelvometri\n最終形: 盆测ᴹᵀ\n漢字: 盆测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9822",
+      "detail": "pelvometri → 盆测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 盆测ᴹᵀ を pelvometri に復元するための互換キー。現在の漢字割り当ては盆计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9822
+    },
+    {
+      "body": "盆计ᴹᵀ",
+      "kanji": "盆计ᴹᵀ",
+      "root": "pelvometri",
+      "prefixes": [
+        "pelvometri"
+      ],
+      "insertText": "pelvometri",
+      "detail": "pelvometri → 盆计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: pelvometri\n入力: pelvometri\n最終形: 盆计ᴹᵀ\n漢字: 盆计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9822",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -102765,8 +103149,8 @@
         "jodometri"
       ],
       "insertText": "jodometri",
-      "detail": "jodometri → 碘测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: jodometri\n入力: jodometri\n最終形: 碘测ᴹᵀ\n漢字: 碘测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9429",
+      "detail": "jodometri → 碘测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 碘测ᴹᵀ を jodometri に復元するための互換キー。現在の漢字割り当ては碘计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -102788,6 +103172,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9425
+    },
+    {
+      "body": "碘计ᴹᵀ",
+      "kanji": "碘计ᴹᵀ",
+      "root": "jodometri",
+      "prefixes": [
+        "jodometri"
+      ],
+      "insertText": "jodometri",
+      "detail": "jodometri → 碘计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: jodometri\n入力: jodometri\n最終形: 碘计ᴹᵀ\n漢字: 碘计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9429",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9429
     },
     {
       "body": "碧",
@@ -102861,8 +103261,24 @@
         "alkalometri"
       ],
       "insertText": "alkalometri",
-      "detail": "alkalometri → 碱ᴬ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: alkalometri\n入力: alkalometri\n最終形: 碱ᴬ测ᴹᵀ\n漢字: 碱ᴬ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8760",
+      "detail": "alkalometri → 碱ᴬ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 碱ᴬ测ᴹᵀ を alkalometri に復元するための互換キー。現在の漢字割り当ては碱ᴬ计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8760
+    },
+    {
+      "body": "碱ᴬ计ᴹᵀ",
+      "kanji": "碱ᴬ计ᴹᵀ",
+      "root": "alkalometri",
+      "prefixes": [
+        "alkalometri"
+      ],
+      "insertText": "alkalometri",
+      "detail": "alkalometri → 碱ᴬ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: alkalometri\n入力: alkalometri\n最終形: 碱ᴬ计ᴹᵀ\n漢字: 碱ᴬ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8760",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -103757,8 +104173,8 @@
         "optometri"
       ],
       "insertText": "optometri",
-      "detail": "optometri → 视ᴼ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: optometri\n入力: optometri\n最終形: 视ᴼ测ᴹᵀ\n漢字: 视ᴼ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9748",
+      "detail": "optometri → 视ᴼ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 视ᴼ测ᴹᵀ を optometri に復元するための互換キー。現在の漢字割り当ては视ᴼ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -103780,6 +104196,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9747
+    },
+    {
+      "body": "视ᴼ计ᴹᵀ",
+      "kanji": "视ᴼ计ᴹᵀ",
+      "root": "optometri",
+      "prefixes": [
+        "optometri"
+      ],
+      "insertText": "optometri",
+      "detail": "optometri → 视ᴼ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: optometri\n入力: optometri\n最終形: 视ᴼ计ᴹᵀ\n漢字: 视ᴼ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9748",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9748
     },
     {
       "body": "视ᵀᶻ",
@@ -106541,8 +106973,24 @@
         "stereometri"
       ],
       "insertText": "stereometri",
-      "detail": "stereometri → 立体测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: stereometri\n入力: stereometri\n最終形: 立体测ᴹᵀ\n漢字: 立体测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10050",
+      "detail": "stereometri → 立体测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 立体测ᴹᵀ を stereometri に復元するための互換キー。現在の漢字割り当ては立体计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10050
+    },
+    {
+      "body": "立体计ᴹᵀ",
+      "kanji": "立体计ᴹᵀ",
+      "root": "stereometri",
+      "prefixes": [
+        "stereometri"
+      ],
+      "insertText": "stereometri",
+      "detail": "stereometri → 立体计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: stereometri\n入力: stereometri\n最終形: 立体计ᴹᵀ\n漢字: 立体计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10050",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -107293,8 +107741,8 @@
         "izometri"
       ],
       "insertText": "izometri",
-      "detail": "izometri → 等ᴵ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: izometri\n入力: izometri\n最終形: 等ᴵ测ᴹᵀ\n漢字: 等ᴵ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9416",
+      "detail": "izometri → 等ᴵ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 等ᴵ测ᴹᵀ を izometri に復元するための互換キー。現在の漢字割り当ては等ᴵ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -107357,8 +107805,8 @@
         "izometr"
       ],
       "insertText": "izometr",
-      "detail": "izometr → 等ᴵ米 (piv, F=1, 基本形)",
-      "documentation": "語根: izometr\n入力: izometr\n最終形: 等ᴵ米\n漢字: 等ᴵ米\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9415",
+      "detail": "izometr → 等ᴵ米 (旧表記・逆変換専用)",
+      "documentation": "旧表記 等ᴵ米 を izometr に復元するための互換キー。現在の漢字割り当ては等ᴵ计ᴹ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -107380,6 +107828,38 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9420
+    },
+    {
+      "body": "等ᴵ计ᴹ",
+      "kanji": "等ᴵ计ᴹ",
+      "root": "izometr",
+      "prefixes": [
+        "izometr"
+      ],
+      "insertText": "izometr",
+      "detail": "izometr → 等ᴵ计ᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: izometr\n入力: izometr\n最終形: 等ᴵ计ᴹ\n漢字: 等ᴵ计ᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9415",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9415
+    },
+    {
+      "body": "等ᴵ计ᴹᵀ",
+      "kanji": "等ᴵ计ᴹᵀ",
+      "root": "izometri",
+      "prefixes": [
+        "izometri"
+      ],
+      "insertText": "izometri",
+      "detail": "izometri → 等ᴵ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: izometri\n入力: izometri\n最終形: 等ᴵ计ᴹᵀ\n漢字: 等ᴵ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9416",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9416
     },
     {
       "body": "等ᴵ语ᴳ",
@@ -108301,8 +108781,8 @@
         "metrologi"
       ],
       "insertText": "metrologi",
-      "detail": "metrologi → 米学ᴸᴳ (piv, F=1, 基本形)",
-      "documentation": "語根: metrologi\n入力: metrologi\n最終形: 米学ᴸᴳ\n漢字: 米学ᴸᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9625",
+      "detail": "metrologi → 米学ᴸᴳ (旧表記・逆変換専用)",
+      "documentation": "旧表記 米学ᴸᴳ を metrologi に復元するための互換キー。現在の漢字割り当ては计ᴹ学ᴸᴳ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -122013,8 +122493,8 @@
         "kolormetri"
       ],
       "insertText": "kolormetri",
-      "detail": "kolormetri → 色测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: kolormetri\n入力: kolormetri\n最終形: 色测ᴹᵀ\n漢字: 色测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9486",
+      "detail": "kolormetri → 色测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 色测ᴹᵀ を kolormetri に復元するための互換キー。現在の漢字割り当ては色计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -122023,14 +122503,14 @@
     },
     {
       "body": "色测ᴹᵀᴷᴼ",
-      "kanji": "色测ᴹᵀ",
+      "kanji": "色测ᴹᵀᴷᴼ",
       "root": "kolorometri",
       "prefixes": [
         "kolorometri"
       ],
       "insertText": "kolorometri",
-      "detail": "kolorometri → 色测ᴹᵀᴷᴼ (piv, F=1)",
-      "documentation": "語根: kolorometri\n入力: kolorometri\n最終形: 色测ᴹᵀᴷᴼ\n漢字: 色测ᴹᵀ\n識別子: ko\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9487",
+      "detail": "kolorometri → 色测ᴹᵀᴷᴼ (旧表記・逆変換専用)",
+      "documentation": "旧表記 色测ᴹᵀᴷᴼ を kolorometri に復元するための互換キー。現在の漢字割り当ては色计ᴹᵀᴷᴼ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -122084,6 +122564,38 @@
       "base": false,
       "type": "piv",
       "sourceLine": 9485
+    },
+    {
+      "body": "色计ᴹᵀ",
+      "kanji": "色计ᴹᵀ",
+      "root": "kolormetri",
+      "prefixes": [
+        "kolormetri"
+      ],
+      "insertText": "kolormetri",
+      "detail": "kolormetri → 色计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: kolormetri\n入力: kolormetri\n最終形: 色计ᴹᵀ\n漢字: 色计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9486",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9486
+    },
+    {
+      "body": "色计ᴹᵀᴷᴼ",
+      "kanji": "色计ᴹᵀ",
+      "root": "kolorometri",
+      "prefixes": [
+        "kolorometri"
+      ],
+      "insertText": "kolorometri",
+      "detail": "kolorometri → 色计ᴹᵀᴷᴼ (piv, F=1)",
+      "documentation": "語根: kolorometri\n入力: kolorometri\n最終形: 色计ᴹᵀᴷᴼ\n漢字: 色计ᴹᵀ\n識別子: ko\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9487",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 9487
     },
     {
       "body": "艺",
@@ -135917,8 +136429,8 @@
         "sakarometri"
       ],
       "insertText": "sakarometri",
-      "detail": "sakarometri → 蔗测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: sakarometri\n入力: sakarometri\n最終形: 蔗测ᴹᵀ\n漢字: 蔗测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9973",
+      "detail": "sakarometri → 蔗测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 蔗测ᴹᵀ を sakarometri に復元するための互換キー。現在の漢字割り当ては蔗计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -135988,6 +136500,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9972
+    },
+    {
+      "body": "蔗计ᴹᵀ",
+      "kanji": "蔗计ᴹᵀ",
+      "root": "sakarometri",
+      "prefixes": [
+        "sakarometri"
+      ],
+      "insertText": "sakarometri",
+      "detail": "sakarometri → 蔗计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: sakarometri\n入力: sakarometri\n最終形: 蔗计ᴹᵀ\n漢字: 蔗计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9973",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9973
     },
     {
       "body": "蕉",
@@ -143677,8 +144205,8 @@
         "goniometri"
       ],
       "insertText": "goniometri",
-      "detail": "goniometri → 角ᴳ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: goniometri\n入力: goniometri\n最終形: 角ᴳ测ᴹᵀ\n漢字: 角ᴳ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9250",
+      "detail": "goniometri → 角ᴳ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 角ᴳ测ᴹᵀ を goniometri に復元するための互換キー。現在の漢字割り当ては角ᴳ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -143700,6 +144228,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10266
+    },
+    {
+      "body": "角ᴳ计ᴹᵀ",
+      "kanji": "角ᴳ计ᴹᵀ",
+      "root": "goniometri",
+      "prefixes": [
+        "goniometri"
+      ],
+      "insertText": "goniometri",
+      "detail": "goniometri → 角ᴳ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: goniometri\n入力: goniometri\n最終形: 角ᴳ计ᴹᵀ\n漢字: 角ᴳ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9250",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9250
     },
     {
       "body": "角ᴷ",
@@ -144062,7 +144606,7 @@
       ],
       "insertText": "statistik",
       "detail": "statistik → 计 (basic, F=9, 基本形)",
-      "documentation": "語根: statistik\n入力: statistik\n最終形: 计\n漢字: 计\n識別子: なし\n型: basic\nF(汎用性): 9\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5218",
+      "documentation": "語根: statistik\n入力: statistik\n最終形: 计\n漢字: 计\n識別子: なし\n型: basic\nF(汎用性): 9\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:5218",
       "priority": 0,
       "frequency": 9,
       "base": true,
@@ -144077,13 +144621,45 @@
         "metr"
       ],
       "insertText": "metr",
-      "detail": "metr → 计ᴹ (語限定 メトロノームmetr(計器·measure): metr/o/nom/o)",
-      "documentation": "語根: metr\n入力: metr\n最終形: 计ᴹ\n漢字: 计\n識別子: ᴹ\n型: sep(語限定)\n語義: メトロノームmetr(計器·measure)\n適用語: metr/o/nom/o\n注記: メトロノームmetr(計器·measure)→计。idx0でcomb metr→计 非適用のためsep明示。長さ単位等の非計器metrは上の米sepで処理\n基本形: no\n出典: homonym-alt.tsv:114",
-      "priority": 2,
+      "detail": "metr → 计ᴹ (語限定 計測・計器（直径、周長、幾何、計測学、温度計など）: dia/metr/o, dia/metr/a 他8語)",
+      "documentation": "語根: metr\n入力: metr\n最終形: 计ᴹ\n漢字: 计\n識別子: ᴹ\n型: sep(語限定)\n語義: 計測・計器（直径、周長、幾何、計測学、温度計など）\n適用語: dia/metr/o, dia/metr/a, du/on/dia/metr/o, peri/metr/o, geo/metr/o, geo/metr/ed/oj, izo/metr/o, izo/metr/a, metr/o/logi/o, metr/o/nom/o\n注記: 計測・計器（直径、周長、幾何、計測学、温度計など）→计ᴹ。長さの単位は米、測定法の metri は计ᴹᵀ。旧表記の测ᴹᴱは逆変換で読めます。\n基本形: no\n出典: homonym-alt.tsv:109",
+      "priority": 1,
       "frequency": 0,
       "base": false,
       "type": "sep",
-      "sourceLine": 114
+      "sourceLine": 109
+    },
+    {
+      "body": "计ᴹᵀ",
+      "kanji": "计",
+      "root": "metri",
+      "prefixes": [
+        "metri"
+      ],
+      "insertText": "metri",
+      "detail": "metri → 计ᴹᵀ (sci, F=60)",
+      "documentation": "語根: metri\n入力: metri\n最終形: 计ᴹᵀ\n漢字: 计\n識別子: mt\n型: sci\nF(汎用性): 60\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:2030",
+      "priority": 0,
+      "frequency": 60,
+      "base": false,
+      "type": "sci",
+      "sourceLine": 2030
+    },
+    {
+      "body": "计ᴹ学ᴸᴳ",
+      "kanji": "计ᴹ学ᴸᴳ",
+      "root": "metrologi",
+      "prefixes": [
+        "metrologi"
+      ],
+      "insertText": "metrologi",
+      "detail": "metrologi → 计ᴹ学ᴸᴳ (piv, F=1, 基本形)",
+      "documentation": "語根: metrologi\n入力: metrologi\n最終形: 计ᴹ学ᴸᴳ\n漢字: 计ᴹ学ᴸᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9625",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9625
     },
     {
       "body": "计ᴹ律ᴺᴼ",
@@ -146813,8 +147389,8 @@
         "spektrometri"
       ],
       "insertText": "spektrometri",
-      "detail": "spektrometri → 谱测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: spektrometri\n入力: spektrometri\n最終形: 谱测ᴹᵀ\n漢字: 谱测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10028",
+      "detail": "spektrometri → 谱测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 谱测ᴹᵀ を spektrometri に復元するための互換キー。現在の漢字割り当ては谱计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -146836,6 +147412,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10027
+    },
+    {
+      "body": "谱计ᴹᵀ",
+      "kanji": "谱计ᴹᵀ",
+      "root": "spektrometri",
+      "prefixes": [
+        "spektrometri"
+      ],
+      "insertText": "spektrometri",
+      "detail": "spektrometri → 谱计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: spektrometri\n入力: spektrometri\n最終形: 谱计ᴹᵀ\n漢字: 谱计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10028",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10028
     },
     {
       "body": "谱记ᴳ",
@@ -152765,8 +153357,8 @@
         "telemetri"
       ],
       "insertText": "telemetri",
-      "detail": "telemetri → 远测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: telemetri\n入力: telemetri\n最終形: 远测ᴹᵀ\n漢字: 远测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10092",
+      "detail": "telemetri → 远测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 远测ᴹᵀ を telemetri に復元するための互換キー。現在の漢字割り当ては远计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -152820,6 +153412,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10091
+    },
+    {
+      "body": "远计ᴹᵀ",
+      "kanji": "远计ᴹᵀ",
+      "root": "telemetri",
+      "prefixes": [
+        "telemetri"
+      ],
+      "insertText": "telemetri",
+      "detail": "telemetri → 远计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: telemetri\n入力: telemetri\n最終形: 远计ᴹᵀ\n漢字: 远计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10092",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10092
     },
     {
       "body": "远记ᴳ",
@@ -153373,8 +153981,24 @@
         "adaptometri"
       ],
       "insertText": "adaptometri",
-      "detail": "adaptometri → 适ᴬ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: adaptometri\n入力: adaptometri\n最終形: 适ᴬ测ᴹᵀ\n漢字: 适ᴬ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8707",
+      "detail": "adaptometri → 适ᴬ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 适ᴬ测ᴹᵀ を adaptometri に復元するための互換キー。現在の漢字割り当ては适ᴬ计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8707
+    },
+    {
+      "body": "适ᴬ计ᴹᵀ",
+      "kanji": "适ᴬ计ᴹᵀ",
+      "root": "adaptometri",
+      "prefixes": [
+        "adaptometri"
+      ],
+      "insertText": "adaptometri",
+      "detail": "adaptometri → 适ᴬ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: adaptometri\n入力: adaptometri\n最終形: 适ᴬ计ᴹᵀ\n漢字: 适ᴬ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8707",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -153885,8 +154509,8 @@
         "diametr"
       ],
       "insertText": "diametr",
-      "detail": "diametr → 通ᴰ测ᴹᴱ (piv, F=1, 基本形)",
-      "documentation": "語根: diametr\n入力: diametr\n最終形: 通ᴰ测ᴹᴱ\n漢字: 通ᴰ测ᴹᴱ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10241",
+      "detail": "diametr → 通ᴰ测ᴹᴱ (旧表記・逆変換専用)",
+      "documentation": "旧表記 通ᴰ测ᴹᴱ を diametr に復元するための互換キー。現在の漢字割り当ては通ᴰ计ᴹ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -153940,6 +154564,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8999
+    },
+    {
+      "body": "通ᴰ计ᴹ",
+      "kanji": "通ᴰ计ᴹ",
+      "root": "diametr",
+      "prefixes": [
+        "diametr"
+      ],
+      "insertText": "diametr",
+      "detail": "diametr → 通ᴰ计ᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: diametr\n入力: diametr\n最終形: 通ᴰ计ᴹ\n漢字: 通ᴰ计ᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10241",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10241
     },
     {
       "body": "通ᴰ镜ˢᴷ",
@@ -154893,8 +155533,24 @@
         "stekiometri"
       ],
       "insertText": "stekiometri",
-      "detail": "stekiometri → 配比测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: stekiometri\n入力: stekiometri\n最終形: 配比测ᴹᵀ\n漢字: 配比测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10046",
+      "detail": "stekiometri → 配比测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 配比测ᴹᵀ を stekiometri に復元するための互換キー。現在の漢字割り当ては配比计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10046
+    },
+    {
+      "body": "配比计ᴹᵀ",
+      "kanji": "配比计ᴹᵀ",
+      "root": "stekiometri",
+      "prefixes": [
+        "stekiometri"
+      ],
+      "insertText": "stekiometri",
+      "detail": "stekiometri → 配比计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: stekiometri\n入力: stekiometri\n最終形: 配比计ᴹᵀ\n漢字: 配比计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10046",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -155805,8 +156461,24 @@
         "gravimetri"
       ],
       "insertText": "gravimetri",
-      "detail": "gravimetri → 重ᴳ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: gravimetri\n入力: gravimetri\n最終形: 重ᴳ测ᴹᵀ\n漢字: 重ᴳ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9257",
+      "detail": "gravimetri → 重ᴳ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 重ᴳ测ᴹᵀ を gravimetri に復元するための互換キー。現在の漢字割り当ては重ᴳ计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9257
+    },
+    {
+      "body": "重ᴳ计ᴹᵀ",
+      "kanji": "重ᴳ计ᴹᵀ",
+      "root": "gravimetri",
+      "prefixes": [
+        "gravimetri"
+      ],
+      "insertText": "gravimetri",
+      "detail": "gravimetri → 重ᴳ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: gravimetri\n入力: gravimetri\n最終形: 重ᴳ计ᴹᵀ\n漢字: 重ᴳ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9257",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -164269,8 +164941,24 @@
         "kraniometri"
       ],
       "insertText": "kraniometri",
-      "detail": "kraniometri → 颅测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: kraniometri\n入力: kraniometri\n最終形: 颅测ᴹᵀ\n漢字: 颅测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9512",
+      "detail": "kraniometri → 颅测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 颅测ᴹᵀ を kraniometri に復元するための互換キー。現在の漢字割り当ては颅计ᴹᵀ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9512
+    },
+    {
+      "body": "颅计ᴹᵀ",
+      "kanji": "颅计ᴹᵀ",
+      "root": "kraniometri",
+      "prefixes": [
+        "kraniometri"
+      ],
+      "insertText": "kraniometri",
+      "detail": "kraniometri → 颅计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: kraniometri\n入力: kraniometri\n最終形: 颅计ᴹᵀ\n漢字: 颅计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9512",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -164829,8 +165517,8 @@
         "anemometri"
       ],
       "insertText": "anemometri",
-      "detail": "anemometri → 风ᴬ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: anemometri\n入力: anemometri\n最終形: 风ᴬ测ᴹᵀ\n漢字: 风ᴬ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8784",
+      "detail": "anemometri → 风ᴬ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 风ᴬ测ᴹᵀ を anemometri に復元するための互換キー。現在の漢字割り当ては风ᴬ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -164852,6 +165540,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8783
+    },
+    {
+      "body": "风ᴬ计ᴹᵀ",
+      "kanji": "风ᴬ计ᴹᵀ",
+      "root": "anemometri",
+      "prefixes": [
+        "anemometri"
+      ],
+      "insertText": "anemometri",
+      "detail": "anemometri → 风ᴬ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: anemometri\n入力: anemometri\n最終形: 风ᴬ计ᴹᵀ\n漢字: 风ᴬ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8784",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8784
     },
     {
       "body": "风ᴱ",
@@ -167501,8 +168205,8 @@
         "hipsometri"
       ],
       "insertText": "hipsometri",
-      "detail": "hipsometri → 高ᴴ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: hipsometri\n入力: hipsometri\n最終形: 高ᴴ测ᴹᵀ\n漢字: 高ᴴ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8772",
+      "detail": "hipsometri → 高ᴴ测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 高ᴴ测ᴹᵀ を hipsometri に復元するための互換キー。現在の漢字割り当ては高ᴴ计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -167524,6 +168228,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8770
+    },
+    {
+      "body": "高ᴴ计ᴹᵀ",
+      "kanji": "高ᴴ计ᴹᵀ",
+      "root": "hipsometri",
+      "prefixes": [
+        "hipsometri"
+      ],
+      "insertText": "hipsometri",
+      "detail": "hipsometri → 高ᴴ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: hipsometri\n入力: hipsometri\n最終形: 高ᴴ计ᴹᵀ\n漢字: 高ᴴ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8772",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8772
     },
     {
       "body": "高利",
@@ -167581,8 +168301,8 @@
         "altometri"
       ],
       "insertText": "altometri",
-      "detail": "altometri → 高测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: altometri\n入力: altometri\n最終形: 高测ᴹᵀ\n漢字: 高测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8771",
+      "detail": "altometri → 高测ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 高测ᴹᵀ を altometri に復元するための互換キー。現在の漢字割り当ては高计ᴹᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -167652,6 +168372,22 @@
       "base": false,
       "type": "piv",
       "sourceLine": 8769
+    },
+    {
+      "body": "高计ᴹᵀ",
+      "kanji": "高计ᴹᵀ",
+      "root": "altometri",
+      "prefixes": [
+        "altometri"
+      ],
+      "insertText": "altometri",
+      "detail": "altometri → 高计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: altometri\n入力: altometri\n最終形: 高计ᴹᵀ\n漢字: 高计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8771",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8771
     },
     {
       "body": "魂",
