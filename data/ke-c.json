@@ -5,12 +5,12 @@
     "prefixNotation": "x-system",
     "itemCount": 265,
     "skippedCount": 2,
-    "homonymSourceName": "homonym-alt.tsv",
-    "homonymAltCount": 167,
     "inlineSourceName": "inline-tokens.tsv",
     "inlineTokenCount": 6,
+    "homonymSourceName": "homonym-alt.tsv",
+    "homonymAltCount": 166,
     "bucket": "c",
-    "dictionaryItemCount": 10641
+    "dictionaryItemCount": 10640
   },
   "items": [
     {
@@ -1471,10 +1471,10 @@
     },
     {
       "prefix": "ciklometri",
-      "body": "环ᶜ测ᴹᵀ",
-      "kanji": "环ᶜ测ᴹᵀ",
-      "detail": "ciklometri → 环ᶜ测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: ciklometri\n入力: ciklometri\n最終形: 环ᶜ测ᴹᵀ\n漢字: 环ᶜ测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8954",
+      "body": "环ᶜ计ᴹᵀ",
+      "kanji": "环ᶜ计ᴹᵀ",
+      "detail": "ciklometri → 环ᶜ计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: ciklometri\n入力: ciklometri\n最終形: 环ᶜ计ᴹᵀ\n漢字: 环ᶜ计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8954",
       "priority": 0,
       "sourceRoot": "ciklometri",
       "type": "piv",

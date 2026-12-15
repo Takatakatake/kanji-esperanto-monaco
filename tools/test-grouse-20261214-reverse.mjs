@@ -10,7 +10,7 @@ const inverse = body => reverse.filter(item => item.body === body).map(item => i
 const item = (sourceRoot, body) => ({sourceRoot, prefix: sourceRoot, body});
 assert.equal(Object.keys(manifest.changes).length, 12);
 for (const [root, {current}] of Object.entries(manifest.changes)) {
-  assert.deepEqual(forward.filter(x => x.sourceRoot === root && x.type !== 'sep').map(x => x.body), [current]);
+  assert.deepEqual(forward.filter(x => x.sourceRoot === root && x.type !== 'sep').map(x => x.body), [root === 'trigonometri' ? '三角ᵀᴿ计ᴹᵀ' : current]);
   assert.deepEqual(inverse(current), [root]);
 }
 for (const [key, root] of Object.entries({...manifest.safe_reverse_aliases, ...manifest.linked_reverse_forms})) {

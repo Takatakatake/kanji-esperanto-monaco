@@ -5,12 +5,12 @@
     "prefixNotation": "x-system",
     "itemCount": 88,
     "skippedCount": 2,
-    "homonymSourceName": "homonym-alt.tsv",
-    "homonymAltCount": 167,
     "inlineSourceName": "inline-tokens.tsv",
     "inlineTokenCount": 6,
+    "homonymSourceName": "homonym-alt.tsv",
+    "homonymAltCount": 166,
     "bucket": "j",
-    "dictionaryItemCount": 10641
+    "dictionaryItemCount": 10640
   },
   "items": [
     {
@@ -496,10 +496,10 @@
     },
     {
       "prefix": "jodometri",
-      "body": "碘测ᴹᵀ",
-      "kanji": "碘测ᴹᵀ",
-      "detail": "jodometri → 碘测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: jodometri\n入力: jodometri\n最終形: 碘测ᴹᵀ\n漢字: 碘测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9429",
+      "body": "碘计ᴹᵀ",
+      "kanji": "碘计ᴹᵀ",
+      "detail": "jodometri → 碘计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: jodometri\n入力: jodometri\n最終形: 碘计ᴹᵀ\n漢字: 碘计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9429",
       "priority": 0,
       "sourceRoot": "jodometri",
       "type": "piv",

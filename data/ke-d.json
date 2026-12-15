@@ -5,12 +5,12 @@
     "prefixNotation": "x-system",
     "itemCount": 459,
     "skippedCount": 2,
-    "homonymSourceName": "homonym-alt.tsv",
-    "homonymAltCount": 167,
     "inlineSourceName": "inline-tokens.tsv",
     "inlineTokenCount": 6,
+    "homonymSourceName": "homonym-alt.tsv",
+    "homonymAltCount": 166,
     "bucket": "d",
-    "dictionaryItemCount": 10641
+    "dictionaryItemCount": 10640
   },
   "items": [
     {
@@ -1679,10 +1679,10 @@
     },
     {
       "prefix": "densometri",
-      "body": "密测ᴹᵀ",
-      "kanji": "密测ᴹᵀ",
-      "detail": "densometri → 密测ᴹᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: densometri\n入力: densometri\n最終形: 密测ᴹᵀ\n漢字: 密测ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8983",
+      "body": "密计ᴹᵀ",
+      "kanji": "密计ᴹᵀ",
+      "detail": "densometri → 密计ᴹᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: densometri\n入力: densometri\n最終形: 密计ᴹᵀ\n漢字: 密计ᴹᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8983",
       "priority": 0,
       "sourceRoot": "densometri",
       "type": "piv",
@@ -2745,10 +2745,10 @@
     },
     {
       "prefix": "diametr",
-      "body": "通ᴰ测ᴹᴱ",
-      "kanji": "通ᴰ测ᴹᴱ",
-      "detail": "diametr → 通ᴰ测ᴹᴱ (piv, F=1, 基本形)",
-      "documentation": "語根: diametr\n入力: diametr\n最終形: 通ᴰ测ᴹᴱ\n漢字: 通ᴰ测ᴹᴱ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10241",
+      "body": "通ᴰ计ᴹ",
+      "kanji": "通ᴰ计ᴹ",
+      "detail": "diametr → 通ᴰ计ᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: diametr\n入力: diametr\n最終形: 通ᴰ计ᴹ\n漢字: 通ᴰ计ᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10241",
       "priority": 0,
       "sourceRoot": "diametr",
       "type": "piv",
