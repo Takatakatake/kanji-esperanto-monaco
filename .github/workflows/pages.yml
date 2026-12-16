@@ -131,6 +131,8 @@ jobs:
         run: node tools/test-grouse-20261214-reverse.mjs
       - name: Verify meter units, measurements and earlier spellings
         run: node tools/test-meter-20261216-reverse.mjs
+      - name: Verify ephedrine forms, pteraspid and earlier spellings
+        run: node tools/test-ephedra-20261216-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
