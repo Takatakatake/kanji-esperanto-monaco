@@ -8,7 +8,7 @@ const reverse = (await load('../data/reverse.json')).items;
 const manifest = await load('../data/ephedra-20261216.json');
 const inverse = body => reverse.filter(item => item.body === body).map(item => item.root);
 const item = (sourceRoot, body) => ({sourceRoot, prefix: sourceRoot, body});
-assert.equal(Object.keys(manifest.changes).length, 3);
+assert.equal(Object.keys(manifest.changes).length, 13);
 for (const [root, {current}] of Object.entries(manifest.changes)) {
   assert.deepEqual(forward.filter(x => x.sourceRoot === root && x.type !== 'sep').map(x => x.body), [current]);
   assert.deepEqual(inverse(current), [root]);
