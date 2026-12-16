@@ -1,7 +1,7 @@
 segment	type	disc	overrideKanji	overrideDisp	note
 graf	sep	graf/o,graf/in/o,graf/land/o,graf/a,graf/ej/o,graf/ec/o,graf/uj/o,land/graf/o,vic/graf/o,burg/o/graf/o,kastel/graf/o	伯	伯	伯爵(count/earl)→伯。-graf-(graphy記録)=记と別。爵位複合も伯: graf/ej/o領地・graf/ec/o伯爵位・graf/uj/o伯爵領・land/graf/o方伯(landgrave)・vic/graf/o子爵(viscount)・burg/o/graf/o,kastel/graf/o城伯(burgrave)(2026-06-23 sep派生形網羅)
 epi	sep	epi/log/o,epi/taf/o,epi/gon/o,epi/paleo/lit/ik/o	后	后ᴱ	epi-=後(after)。epi=表(upon上)と別。epi/paleo/lit/ik/o=epipaleolithic(旧石器の後・中石器の前の文化)もepi=后(2026-06-23ユーザー裁定。lit=石は維持)
-ant	sep	ant/onim/o	反	反ᴬ	anti-(反対against)→反。反意語antonym(ant/onim=反/名)の anti のみ。現在分詞-ant-(在。abon/ant等30語以上)は在維持(word-scoped)。反はmal/opon/kontra等と同グリフ(新字ゼロ)。2026-07-18 偽友スイープR2
+ant	sep	ant/onim/o,ant/heli/o	反	反ᴬ	ant/heli/o は対日像、ant/onim/o は反意語。二つの見出しで反対の意味に反ᴬを使い、分詞の ant は在に残す。
 krom	sep	krom/o,krom/at/o,krom/at/a	金	金ᴷᴹ	クロム(金属元素)→金。前置詞krom=外と別。krom/at=クロム酸塩→金/盐
 krom	sep	krom/o/fotografi/o,krom/o/litografi/o,krom/o/sfer/o,krom/o/fot/o/grafi/o,krom/o/lit/o/grafi/o,kvantum/krom/o/dinamik/o	色	色ᴷᴹ	chromo-(色=color)→色。量子色力学QCD kvantum/krom/o/dinamik(量子/色/o/力=color charge色荷)。chromosphere彩層(太陽)・chromolithography彩色石版・chromophotography彩色写真。金属クロムkrom/o=金・前置詞krom=外と別綴り同根。2026-07-18偽友スイープR2: 正本再分節(fotografi→fot/o/grafi・litografi→lit/o/grafi)で外に化けた天然色写真krom/o/fot/o/grafi・着色石版krom/o/lit/o/grafiを現行綴りで追加
 titan	sep	titan/o,titan/at/o,titan/at/a	金	金ᵀᵀ	チタン(金属元素)→金。巨人titan/a=巨と別。titan/at=チタン酸塩→金/盐(krom/borと平行)
@@ -74,7 +74,7 @@ an	sep	frid/an/estez/o	无	无ᴬ	否定接頭an-(=a-,無-)→无。frid/an/este
 riz	sep	riz/o/morf/o,riz/o/pod/oj	根	根ᴿᶻ	rhizo-(根)→根。米riz/o(米)·稲riz/kamp/riz/o/spik等は維持。rizom=根茎
 akant	sep	akant/o/cefal/oj,akant/o/pterig/oj	刺	刺ᴬ	akanto-(希ἄκανθα=棘·刺)→刺。棘頭虫Acanthocephala(akant/o/cefal=刺/头)・棘鰭類Acanthopterygii(akant/o/pterig=刺/翅)の thorn 義のみ。植物アカンサスakant/o(草=Acanthus属は棘葉だが植物として草維持)・トゲザメakantias(鱼)は不変。刺はdorn/pik/spron等と同じ棘グリフ(新字ゼロ)。2026-07-18 偽友スイープ
 heli	sep	peri/heli/o,pir/heli/o/metr/o,ant/heli/o	日	日ᴴᴱ	helios(希ἥλιος=太陽)→日。近日点perihelio(peri/heli=围/日)・日射計pirheliometr。ヘリウム気体heli/o=气ᴴᴹは別。標準helio=日ᴴと整合。2026-07-18 偽友スイープR3。2026-07-26 正本ドリフトで antheli/o→ant/heli/o が露出し heli が气ᴴ(ヘリウム)で描画→disc追加
-ant	sep	ant/heli/o	抗	抗ᴬᴺ	ant-(希 anti-=反対)→抗: antheli/o 対日像。分詞接尾 -ant-=在 は disc外で維持
+ant	sep	ant/heli/o	反	反ᴬ	行番号を保つために残す。4行目に統合。旧・抗ᴬᴺ は復元専用。
 rib	sep	rib/oz/o,de/oksi/rib/oz/o,rib/o/flav/in/o,rib/o/flavin/o,rib/o/enzim/o,rib/o/som/o,rib/o/som/a,plur/rib/o/som/o,poli/rib/o/som/o	核	核ᴿ	rib(化学 ribo- = PIV の ribo II)→核: 核糖/脱氧核糖/核黄素/核酶 と中国語標準名に一致。果実 Ribes(醋栗)は同綴別語で disc外維持
 karp	sep	meta/karp/o,meta/karp/a	腕	腕ᴷ	karp(解剖 karpo=手根)→腕: 正本が metakarp→meta/karp へ分解した際に【魚】コイ 鲤 を拾う偽の友を是正。中手=手根を超えた部位。コイ義 karp/o・karp/id/o は disc外で鲤維持
 glos	sep	glos/o/faring/a	舌	舌ᴳ	glos(希 glossa=舌)→舌: 正本が glosofaringa→glos/o/faring/a へ分解した際に【言】注釈 注ᴳ を拾う偽の友を是正。既存 glosektomi舌除/glosit舌炎/hipoglos亚舌 と一致。注釈義 glos/o・glos/ar/o は disc外で注ᴳ維持
