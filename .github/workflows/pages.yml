@@ -143,6 +143,8 @@ jobs:
         run: node tools/test-logi-eight-20261217-reverse.mjs
       - name: Verify antelopes, beetles, dietetics and historical readings
         run: node tools/test-gazelle-seven-20261217-reverse.mjs
+      - name: Verify indikator and nautics, including former identifiers
+        run: node tools/test-indication-nautics-20261217-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
