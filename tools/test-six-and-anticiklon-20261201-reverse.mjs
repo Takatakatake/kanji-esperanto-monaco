@@ -37,7 +37,7 @@ const changes = [
   ],
   [
     "anticiklon",
-    "抗ᴬ气旋",
+    "反ᴬ气旋",
     "抗ᴬ旋ᶜ"
   ]
 ];
