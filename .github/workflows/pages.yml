@@ -147,6 +147,8 @@ jobs:
         run: node tools/test-indication-nautics-20261217-reverse.mjs
       - name: Verify eleven assignments and previous reverse entries
         run: node tools/test-eleven-roots-20261217-reverse.mjs
+      - name: Verify eight assignments and previous reverse entries
+        run: node tools/test-wings-eight-20261218-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 

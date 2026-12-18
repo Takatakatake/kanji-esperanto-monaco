@@ -1,6 +1,6 @@
-const CACHE = 'ke-site-v183';
-const APP_VERSION = '20261217-dictionary-refresh-171';
-const DICTIONARY_VERSION = 'pejvo-piv-20260620-r165';
+const CACHE = 'ke-site-v184';
+const APP_VERSION = '20261218-dictionary-refresh-172';
+const DICTIONARY_VERSION = 'pejvo-piv-20260620-r166';
 const DICTIONARY_BUCKETS = ['a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','r','s','t','u','v','z'];
 const versioned = (url, version) => `${url}?v=${encodeURIComponent(version)}`;
 const ASSETS = [
