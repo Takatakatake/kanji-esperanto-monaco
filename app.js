@@ -45,7 +45,7 @@ try {
   const STRICT = params.get('strict') === '1';
   const APP_VERSION = window.KE_APP_VERSION || 'dev';
   const DEFAULT_DICTIONARY_ID = 'pejvo-piv-20260620';
-  const DEFAULT_DICTIONARY_ASSET_VERSION = 'pejvo-piv-20260620-r172';
+  const DEFAULT_DICTIONARY_ASSET_VERSION = 'pejvo-piv-20260620-r173';
   const DICTIONARY_SET_KEY = `ke-dictionary-set-v1:${location.pathname}`;
   const DICTIONARY_SETS = {
     [DEFAULT_DICTIONARY_ID]: {
@@ -105,6 +105,29 @@ try {
     showStatus(message, 'error', 4000);
   }
 
+  // These prefixes are chemical senses only. Keep ordinary suggestions first,
+  // and never add them to a user-supplied dictionary.
+  const chemicalItems = [
+    ['met', '甲ᴹᴱ', 'metano'], ['et', '乙ᴱᵀ', 'etano'],
+    ['prop', '丙ᴾᴿ', 'propano'], ['heks', '己ᴴ', 'heksano']
+  ].map(([root, body, example]) => ({
+    root, prefix: root, prefixes: [root], sourceRoot: root, body, kanji: body[0],
+    insertText: root, priority: 999999, type: 'sep',
+    detail: root + ' → ' + body + ' (' + example + ')',
+    documentation: example + ' → ' + body + 'ano'
+  }));
+
+  function withChemicalPrefixes(dictionary, items, letter) {
+    if (dictionary.id !== DEFAULT_DICTIONARY_ID) return items;
+    const result = items.slice();
+    for (const entry of chemicalItems) {
+      if (letter && entry.prefix[0] !== letter) continue;
+      // met already has a more specific methoxy entry with the same identifier.
+      if (!result.some(x => x.body === entry.body)) result.push(entry);
+    }
+    return result;
+  }
+
   async function loadBucket(ch) {
     const letter = (ch || '').toLowerCase();
     if (!letter || letter.length !== 1) return [];
@@ -126,7 +149,7 @@ try {
         }
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = await res.json();
-        const arr = Array.isArray(json.items) ? json.items : [];
+        const arr = withChemicalPrefixes(dictionary, Array.isArray(json.items) ? json.items : [], letter);
         cache.set(key, arr);
         return arr;
       } catch (error) {
@@ -154,7 +177,7 @@ try {
         if (!res.ok) res = await fetch(url, { cache: 'reload' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = await res.json();
-        const arr = Array.isArray(json.items) ? json.items : [];
+        const arr = withChemicalPrefixes(dictionary, Array.isArray(json.items) ? json.items : [], null);
         reverseCache.set(key, arr);
         return arr;
       } catch (error) {
