@@ -161,6 +161,8 @@ jobs:
         run: node tools/test-anaerobi-nine-20261219-reverse.mjs
       - name: Verify bonvol, kakofoni and three birds with older readings
         run: node tools/test-bonvol-five-20261219-reverse.mjs
+      - name: Verify medical roots, chemical prefixes and ikneumon with older readings
+        run: node tools/test-chemistry-ten-20261219-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
