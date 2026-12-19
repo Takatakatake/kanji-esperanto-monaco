@@ -155,6 +155,8 @@ jobs:
         run: node tools/test-grass-nine-20261219-reverse.mjs
       - name: Verify anti, ant, antiparticles and historic readings
         run: node tools/test-anti-series-20261219-reverse.mjs
+      - name: Verify particles, grasses, idiotism, krek and previous readings
+        run: node tools/test-particles-poaceae-20261219-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
