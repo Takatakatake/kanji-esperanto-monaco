@@ -9,20 +9,27 @@ const manifest = await load('../data/pod-optics-20261220.json');
 const inverse = body => reverse.filter(item => item.body === body).map(item => item.root);
 const item = (sourceRoot, body) => ({sourceRoot, prefix: sourceRoot, body});
 assert.equal(Object.keys(manifest.changes).length, 14);
-for (const [root, {current}] of Object.entries(manifest.changes)) {
-  assert.deepEqual(forward.filter(x => x.sourceRoot === root && x.type !== 'sep').map(x => x.body), [current]);
+// The later seed review restored three original 木 forms. Keep the
+// intermediate 豆 forms available only in the reverse index.
+const restored = new Set(['cercid', 'kolute', 'sparti']);
+for (const [root, {current, old}] of Object.entries(manifest.changes)) {
+  const active = restored.has(root) ? old : current;
+  assert.deepEqual(forward.filter(x => x.sourceRoot === root && x.type !== 'sep').map(x => x.body), [active]);
   assert.deepEqual(inverse(current), [root]);
 }
 for (const [key, root] of Object.entries({...manifest.safe_reverse_aliases, ...manifest.previous_aliases})) {
   assert.deepEqual(inverse(key), [root]);
+  const active = restored.has(root) ? key : manifest.changes[root].current;
+  const alias = restored.has(root) ? manifest.changes[root].current : key;
   const custom = buildReverseItems([item(root, 'custom')]);
   assert.deepEqual(custom.map(row => row.body), ['custom']);
-  assert.throws(() => buildReverseItems([item(root, manifest.changes[root].current), item('another', key)]), /conflicts/);
+  assert.throws(() => buildReverseItems([item(root, active), item('another', alias)]), /conflicts/);
 }
 for (const [root, body] of Object.entries(manifest.retained)) {
   assert.deepEqual(inverse(body), [root]);
 }
-for (const body of Object.keys(manifest.safe_reverse_aliases)) {
+for (const [root, {old, current}] of Object.entries(manifest.changes)) {
+  const body = restored.has(root) ? current : old;
   assert.ok(!forward.some(x => x.body === body));
 }
 
