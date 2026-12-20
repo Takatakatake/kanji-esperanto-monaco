@@ -175,6 +175,8 @@ jobs:
         run: node tools/test-trap-basho-20261220-reverse.mjs
       - name: Verify copaiba and spam including legacy spellings
         run: node tools/test-resin-iz-20261220-reverse.mjs
+      - name: Verify 14 fruit, gum and optics assignments with previous spellings
+        run: node tools/test-pod-optics-20261220-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
