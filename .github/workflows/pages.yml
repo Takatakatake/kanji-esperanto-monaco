@@ -167,6 +167,8 @@ jobs:
         run: node tools/test-ortografi-seven-20261220-reverse.mjs
       - name: Verify antlion, Goliath beetle and two plants with their earlier spellings
         run: node tools/test-antlion-four-20261220-reverse.mjs
+      - name: Verify corvids, cypress, gastronomy and earlier rhino spelling
+        run: node tools/test-rhino-six-20261220-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
