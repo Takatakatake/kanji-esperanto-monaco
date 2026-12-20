@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11236,
+    "itemCount": 11237,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -5038,7 +5038,7 @@
       ],
       "insertText": "kar",
       "detail": "kar → 亲 (basic, F=16, 基本形)",
-      "documentation": "語根: kar\n入力: kar\n最終形: 亲\n漢字: 亲\n識別子: なし\n型: basic\nF(汎用性): 16\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:1732",
+      "documentation": "語根: kar\n入力: kar\n最終形: 亲\n漢字: 亲\n識別子: なし\n型: basic\nF(汎用性): 16\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:1732",
       "priority": 0,
       "frequency": 16,
       "base": true,
@@ -5054,7 +5054,7 @@
       ],
       "insertText": "intim",
       "detail": "intim → 亲ᴵ (basic, F=12)",
-      "documentation": "語根: intim\n入力: intim\n最終形: 亲ᴵ\n漢字: 亲\n識別子: i\n型: basic\nF(汎用性): 12\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1733",
+      "documentation": "語根: intim\n入力: intim\n最終形: 亲ᴵ\n漢字: 亲\n識別子: i\n型: basic\nF(汎用性): 12\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1733",
       "priority": 0,
       "frequency": 12,
       "base": false,
@@ -5070,7 +5070,7 @@
       ],
       "insertText": "parenc",
       "detail": "parenc → 亲ᴾ (basic, F=10)",
-      "documentation": "語根: parenc\n入力: parenc\n最終形: 亲ᴾ\n漢字: 亲\n識別子: p\n型: basic\nF(汎用性): 10\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1734",
+      "documentation": "語根: parenc\n入力: parenc\n最終形: 亲ᴾ\n漢字: 亲\n識別子: p\n型: basic\nF(汎用性): 10\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1734",
       "priority": 0,
       "frequency": 10,
       "base": false,
@@ -5079,17 +5079,17 @@
     },
     {
       "body": "亲ˢ",
-      "kanji": "亲",
+      "kanji": "亲ˢ",
       "root": "simpati",
       "prefixes": [
         "simpati"
       ],
       "insertText": "simpati",
-      "detail": "simpati → 亲ˢ (basic, F=8)",
-      "documentation": "語根: simpati\n入力: simpati\n最終形: 亲ˢ\n漢字: 亲\n識別子: s\n型: basic\nF(汎用性): 8\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1735",
+      "detail": "simpati → 亲ˢ (旧表記・逆変換専用)",
+      "documentation": "旧表記 亲ˢ を simpati に復元するための互換キー。現在の漢字割り当ては共ˢ情。",
       "priority": 0,
       "frequency": 8,
-      "base": false,
+      "base": true,
       "type": "basic",
       "sourceLine": 1735
     },
@@ -12692,6 +12692,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10013
+    },
+    {
+      "body": "共ˢ情",
+      "kanji": "共ˢ情",
+      "root": "simpati",
+      "prefixes": [
+        "simpati"
+      ],
+      "insertText": "simpati",
+      "detail": "simpati → 共ˢ情 (basic, F=8, 基本形)",
+      "documentation": "語根: simpati\n入力: simpati\n最終形: 共ˢ情\n漢字: 共ˢ情\n識別子: なし\n型: basic\nF(汎用性): 8\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:1735",
+      "priority": 0,
+      "frequency": 8,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 1735
     },
     {
       "body": "共ˢ时ᴷ",
