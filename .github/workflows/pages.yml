@@ -185,6 +185,8 @@ jobs:
         run: node tools/test-formi-nine-20261221-reverse.mjs
       - name: Verify kondor and katart identifiers and earlier bird spellings
         run: node tools/test-condor-20261221-reverse.mjs
+      - name: Verify five plant and animal roots with previous spellings
+        run: node tools/test-raflezi-five-20261224-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
