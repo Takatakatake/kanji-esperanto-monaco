@@ -193,6 +193,8 @@ jobs:
         run: node tools/test-nine-20261226-reverse.mjs
       - name: Verify dafn, retained identifiers and old readings
         run: node tools/test-dafn-20261227-reverse.mjs
+      - name: Verify logi, six related changes and retained readings
+        run: node tools/test-logi-20261227-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
