@@ -3,7 +3,7 @@
     "sourceName": "_identifier_sidecar.tsv",
     "sourceSchema": "identifier-sidecar",
     "prefixNotation": "x-system",
-    "itemCount": 949,
+    "itemCount": 948,
     "skippedCount": 2,
     "inlineSourceName": "inline-tokens.tsv",
     "inlineTokenCount": 6,
@@ -1546,19 +1546,6 @@
       "frequency": 2,
       "base": false,
       "sourceLine": 2641
-    },
-    {
-      "prefix": "afrodit",
-      "body": "性ᴬᶠ",
-      "kanji": "性",
-      "detail": "afrodit → 性ᴬᶠ (語限定 afrodit-(Aphrodite): herm/afrodit/a, herm/afrodit/ec/o 他3語)",
-      "documentation": "語根: afrodit\n入力: afrodit\n最終形: 性ᴬᶠ\n漢字: 性\n識別子: ᴬᶠ\n型: sep(語限定)\n語義: afrodit-(Aphrodite)\n適用語: herm/afrodit/a, herm/afrodit/ec/o, herm/afrodit/o, herm/afrodit/flor/a, pseu^do/herm/afrodit/ec/o\n注記: afrodit-(Aphrodite)→性: 上記 herm=两 と対で 两性。同綴の【動】Aphrodita(ウロコムシ属)=虫ᴬᴰ は disc外で維持\n基本形: no\n出典: homonym-alt.tsv:22",
-      "priority": 1,
-      "sourceRoot": "afrodit",
-      "type": "sep",
-      "frequency": 0,
-      "base": false,
-      "sourceLine": 22
     },
     {
       "prefix": "afrodizi",

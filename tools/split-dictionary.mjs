@@ -1,12 +1,13 @@
 // tools/split-dictionary.mjs
 // Usage: node tools/split-dictionary.mjs ./all.json ./data
 import fs from 'node:fs/promises';
+import {forwardEntries} from './forward-entries.mjs';
 import path from 'node:path';
 
 const [,, srcPath = './all.json', outDir = './data'] = process.argv;
 const src = JSON.parse(await fs.readFile(srcPath, 'utf8')); // { meta?, items: [{prefix, body, detail?}, ...] }
 const buckets = {};
-for (const it of (src.items || [])) {
+for (const it of forwardEntries(src.items || [])) {
   const k = (it.prefix?.[0] || '#').toLowerCase();
   (buckets[k] ||= []).push(it);
 }

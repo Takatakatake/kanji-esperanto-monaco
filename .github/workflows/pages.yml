@@ -195,6 +195,8 @@ jobs:
         run: node tools/test-dafn-20261227-reverse.mjs
       - name: Verify logi, six related changes and retained readings
         run: node tools/test-logi-20261227-reverse.mjs
+      - name: Verify inherited identifiers and complete-word readings
+        run: node tools/test-heir-20261227-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 

@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11285,
+    "itemCount": 11291,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -1549,8 +1549,24 @@
         "hermafrodit"
       ],
       "insertText": "hermafrodit",
-      "detail": "hermafrodit → 两ᴴ性ᴬᶠ (pejvo, F=5, 基本形)",
-      "documentation": "語根: hermafrodit\n入力: hermafrodit\n最終形: 两ᴴ性ᴬᶠ\n漢字: 两ᴴ性ᴬᶠ\n識別子: なし\n型: pejvo\nF(汎用性): 5\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6777",
+      "detail": "hermafrodit → 两ᴴ性ᴬᶠ (旧表記・逆変換専用)",
+      "documentation": "旧表記 两ᴴ性ᴬᶠ を hermafrodit に復元するための互換キー。現在の漢字割り当ては两性。",
+      "priority": 0,
+      "frequency": 5,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 6777
+    },
+    {
+      "body": "两性",
+      "kanji": "两性",
+      "root": "hermafrodit",
+      "prefixes": [
+        "hermafrodit"
+      ],
+      "insertText": "hermafrodit",
+      "detail": "hermafrodit → 两性 (pejvo, F=5, 基本形)",
+      "documentation": "語根: hermafrodit\n入力: hermafrodit\n最終形: 两性\n漢字: 两性\n識別子: なし\n型: pejvo\nF(汎用性): 5\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6777",
       "priority": 0,
       "frequency": 5,
       "base": true,
@@ -2886,6 +2902,22 @@
       "sourceLine": 8255
     },
     {
+      "body": "乙ᴱᵀ氧",
+      "kanji": "乙ᴱᵀ氧",
+      "root": "etoksi",
+      "prefixes": [
+        "etoksi"
+      ],
+      "insertText": "etoksi",
+      "detail": "etoksi → 乙ᴱᵀ氧 (piv, F=1, 基本形)",
+      "documentation": "語根: etoksi\n入力: etoksi\n最終形: 乙ᴱᵀ氧\n漢字: 乙ᴱᵀ氧\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9120",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9120
+    },
+    {
       "body": "乙氧",
       "kanji": "乙氧",
       "root": "etoksi",
@@ -2893,8 +2925,8 @@
         "etoksi"
       ],
       "insertText": "etoksi",
-      "detail": "etoksi → 乙氧 (piv, F=1, 基本形)",
-      "documentation": "語根: etoksi\n入力: etoksi\n最終形: 乙氧\n漢字: 乙氧\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9120",
+      "detail": "etoksi → 乙氧 (旧表記・逆変換専用)",
+      "documentation": "旧表記 乙氧 を etoksi に復元するための互換キー。現在の漢字割り当ては乙ᴱᵀ氧。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -84142,7 +84174,7 @@
       ],
       "insertText": "jur",
       "detail": "jur → 法 (basic, F=19, 基本形)",
-      "documentation": "語根: jur\n入力: jur\n最終形: 法\n漢字: 法\n識別子: なし\n型: basic\nF(汎用性): 19\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:1987",
+      "documentation": "語根: jur\n入力: jur\n最終形: 法\n漢字: 法\n識別子: なし\n型: basic\nF(汎用性): 19\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:1987",
       "priority": 0,
       "frequency": 19,
       "base": true,
@@ -84158,7 +84190,7 @@
       ],
       "insertText": "metod",
       "detail": "metod → 法ᴹ (basic, F=17)",
-      "documentation": "語根: metod\n入力: metod\n最終形: 法ᴹ\n漢字: 法\n識別子: m\n型: basic\nF(汎用性): 17\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1988",
+      "documentation": "語根: metod\n入力: metod\n最終形: 法ᴹ\n漢字: 法\n識別子: m\n型: basic\nF(汎用性): 17\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1988",
       "priority": 0,
       "frequency": 17,
       "base": false,
@@ -84167,17 +84199,33 @@
     },
     {
       "body": "法ᴹᴷ",
-      "kanji": "法",
+      "kanji": "法ᴹᴷ",
       "root": "metodik",
       "prefixes": [
         "metodik"
       ],
       "insertText": "metodik",
-      "detail": "metodik → 法ᴹᴷ (pejvo, F=2)",
-      "documentation": "語根: metodik\n入力: metodik\n最終形: 法ᴹᴷ\n漢字: 法\n識別子: mk\n型: pejvo\nF(汎用性): 2\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1990",
+      "detail": "metodik → 法ᴹᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 法ᴹᴷ を metodik に復元するための互換キー。現在の漢字割り当ては法ᴹ学ᴵ。",
       "priority": 0,
       "frequency": 2,
-      "base": false,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 1990
+    },
+    {
+      "body": "法ᴹ学ᴵ",
+      "kanji": "法ᴹ学ᴵ",
+      "root": "metodik",
+      "prefixes": [
+        "metodik"
+      ],
+      "insertText": "metodik",
+      "detail": "metodik → 法ᴹ学ᴵ (pejvo, F=2, 基本形)",
+      "documentation": "語根: metodik\n入力: metodik\n最終形: 法ᴹ学ᴵ\n漢字: 法ᴹ学ᴵ\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:1990",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
       "type": "pejvo",
       "sourceLine": 1990
     },
@@ -84206,7 +84254,7 @@
       ],
       "insertText": "rimed",
       "detail": "rimed → 法ᴿ (basic, F=14)",
-      "documentation": "語根: rimed\n入力: rimed\n最終形: 法ᴿ\n漢字: 法\n識別子: r\n型: basic\nF(汎用性): 14\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1989",
+      "documentation": "語根: rimed\n入力: rimed\n最終形: 法ᴿ\n漢字: 法\n識別子: r\n型: basic\nF(汎用性): 14\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1989",
       "priority": 0,
       "frequency": 14,
       "base": false,
@@ -97878,6 +97926,22 @@
       "sourceLine": 57
     },
     {
+      "body": "甲ᴹᴱ氧",
+      "kanji": "甲ᴹᴱ氧",
+      "root": "metoksi",
+      "prefixes": [
+        "metoksi"
+      ],
+      "insertText": "metoksi",
+      "detail": "metoksi → 甲ᴹᴱ氧 (piv, F=2, 基本形)",
+      "documentation": "語根: metoksi\n入力: metoksi\n最終形: 甲ᴹᴱ氧\n漢字: 甲ᴹᴱ氧\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8484",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8484
+    },
+    {
       "body": "甲ᴹᴸ",
       "kanji": "甲",
       "root": "melolont",
@@ -97981,8 +98045,8 @@
         "metoksi"
       ],
       "insertText": "metoksi",
-      "detail": "metoksi → 甲氧 (piv, F=2, 基本形)",
-      "documentation": "語根: metoksi\n入力: metoksi\n最終形: 甲氧\n漢字: 甲氧\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8484",
+      "detail": "metoksi → 甲氧 (旧表記・逆変換専用)",
+      "documentation": "旧表記 甲氧 を metoksi に復元するための互換キー。現在の漢字割り当ては甲ᴹᴱ氧。",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -104525,8 +104589,24 @@
         "vulkaniz"
       ],
       "insertText": "vulkaniz",
-      "detail": "vulkaniz → 硫ⱽ化 (piv, F=1, 基本形)",
-      "documentation": "語根: vulkaniz\n入力: vulkaniz\n最終形: 硫ⱽ化\n漢字: 硫ⱽ化\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10416",
+      "detail": "vulkaniz → 硫ⱽ化 (旧表記・逆変換専用)",
+      "documentation": "旧表記 硫ⱽ化 を vulkaniz に復元するための互換キー。現在の漢字割り当ては硫化。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10416
+    },
+    {
+      "body": "硫化",
+      "kanji": "硫化",
+      "root": "vulkaniz",
+      "prefixes": [
+        "vulkaniz"
+      ],
+      "insertText": "vulkaniz",
+      "detail": "vulkaniz → 硫化 (piv, F=1, 基本形)",
+      "documentation": "語根: vulkaniz\n入力: vulkaniz\n最終形: 硫化\n漢字: 硫化\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10416",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -112966,6 +113046,22 @@
       "sourceLine": 9104
     },
     {
+      "body": "红ᴱ生ᴾ素",
+      "kanji": "红ᴱ生ᴾ素",
+      "root": "eritropoezin",
+      "prefixes": [
+        "eritropoezin"
+      ],
+      "insertText": "eritropoezin",
+      "detail": "eritropoezin → 红ᴱ生ᴾ素 (piv, F=1, 基本形)",
+      "documentation": "語根: eritropoezin\n入力: eritropoezin\n最終形: 红ᴱ生ᴾ素\n漢字: 红ᴱ生ᴾ素\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9105",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9105
+    },
+    {
       "body": "红ᴱ胚ᴮ",
       "kanji": "红ᴱ胚ᴮ",
       "root": "eritroblast",
@@ -113149,8 +113245,8 @@
         "eritropoezin"
       ],
       "insertText": "eritropoezin",
-      "detail": "eritropoezin → 红生素 (piv, F=1, 基本形)",
-      "documentation": "語根: eritropoezin\n入力: eritropoezin\n最終形: 红生素\n漢字: 红生素\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9105",
+      "detail": "eritropoezin → 红生素 (旧表記・逆変換専用)",
+      "documentation": "旧表記 红生素 を eritropoezin に復元するための互換キー。現在の漢字割り当ては红ᴱ生ᴾ素。",
       "priority": 0,
       "frequency": 1,
       "base": true,
