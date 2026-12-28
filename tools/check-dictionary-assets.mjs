@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Verify that split dictionary assets match all.json.
 import fs from 'node:fs/promises';
+import {forwardEntries} from './forward-entries.mjs';
 import path from 'node:path';
 import { buildReverseItems, buildBundledReverseItems, parseBundledSenseOption } from './generate-reverse-index.mjs';
 import { ALT_TYPES, INLINE_TYPE } from './candidate-types.mjs';
@@ -31,7 +32,7 @@ if (src.meta && Number(src.meta.itemCount) !== items.length) {
 }
 const buckets = new Map();
 
-for (const item of items) {
+for (const item of forwardEntries(items)) {
   const key = String(item.prefix?.[0] || '#').toLowerCase();
   if (!buckets.has(key)) buckets.set(key, []);
   buckets.get(key).push(item);
