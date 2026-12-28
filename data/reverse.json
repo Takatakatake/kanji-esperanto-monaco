@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11300,
+    "itemCount": 11316,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -3990,6 +3990,22 @@
       "sourceLine": 614
     },
     {
+      "body": "二ᴰᴵ色",
+      "kanji": "二ᴰᴵ色",
+      "root": "dikro",
+      "prefixes": [
+        "dikro"
+      ],
+      "insertText": "dikro",
+      "detail": "dikro → 二ᴰᴵ色 (piv, F=3, 基本形)",
+      "documentation": "語根: dikro\n入力: dikro\n最終形: 二ᴰᴵ色\n漢字: 二ᴰᴵ色\n識別子: なし\n型: piv\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7468",
+      "priority": 0,
+      "frequency": 3,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 7468
+    },
+    {
       "body": "二ᴰᴵ蔗子",
       "kanji": "二ᴰᴵ蔗子",
       "root": "disakarid",
@@ -4189,8 +4205,8 @@
         "dikro"
       ],
       "insertText": "dikro",
-      "detail": "dikro → 二色 (piv, F=3, 基本形)",
-      "documentation": "語根: dikro\n入力: dikro\n最終形: 二色\n漢字: 二色\n識別子: なし\n型: piv\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7468",
+      "detail": "dikro → 二色 (旧表記・逆変換専用)",
+      "documentation": "旧表記 二色 を dikro に復元するための互換キー。現在の漢字割り当ては二ᴰᴵ色。",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -21158,6 +21174,22 @@
       "sourceLine": 8973
     },
     {
+      "body": "十ᴰᴬ戒",
+      "kanji": "十ᴰᴬ戒",
+      "root": "dekalog",
+      "prefixes": [
+        "dekalog"
+      ],
+      "insertText": "dekalog",
+      "detail": "dekalog → 十ᴰᴬ戒 (piv, F=1, 基本形)",
+      "documentation": "語根: dekalog\n入力: dekalog\n最終形: 十ᴰᴬ戒\n漢字: 十ᴰᴬ戒\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8974",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8974
+    },
+    {
       "body": "十ᴰᴬ戒ᴸ",
       "kanji": "十ᴰᴬ戒ᴸ",
       "root": "dekalog",
@@ -21165,8 +21197,8 @@
         "dekalog"
       ],
       "insertText": "dekalog",
-      "detail": "dekalog → 十ᴰᴬ戒ᴸ (piv, F=1, 基本形)",
-      "documentation": "語根: dekalog\n入力: dekalog\n最終形: 十ᴰᴬ戒ᴸ\n漢字: 十ᴰᴬ戒ᴸ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8974",
+      "detail": "dekalog → 十ᴰᴬ戒ᴸ (旧表記・逆変換専用)",
+      "documentation": "旧表記 十ᴰᴬ戒ᴸ を dekalog に復元するための互換キー。現在の漢字割り当ては十ᴰᴬ戒。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -21261,8 +21293,8 @@
         "dodekafoni"
       ],
       "insertText": "dodekafoni",
-      "detail": "dodekafoni → 十二声 (piv, F=1, 基本形)",
-      "documentation": "語根: dodekafoni\n入力: dodekafoni\n最終形: 十二声\n漢字: 十二声\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9028",
+      "detail": "dodekafoni → 十二声 (旧表記・逆変換専用)",
+      "documentation": "旧表記 十二声 を dodekafoni に復元するための互換キー。現在の漢字割り当ては十二声ᶠᴼi。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -21284,6 +21316,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9027
+    },
+    {
+      "body": "十二声ᶠᴼi",
+      "kanji": "十二声ᶠᴼi",
+      "root": "dodekafoni",
+      "prefixes": [
+        "dodekafoni"
+      ],
+      "insertText": "dodekafoni",
+      "detail": "dodekafoni → 十二声ᶠᴼi (piv, F=1, 基本形)",
+      "documentation": "語根: dodekafoni\n入力: dodekafoni\n最終形: 十二声ᶠᴼi\n漢字: 十二声ᶠᴼi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9028",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9028
     },
     {
       "body": "十二指肠",
@@ -31878,6 +31926,22 @@
       "sourceLine": 9749
     },
     {
+      "body": "器ᴼ化",
+      "kanji": "器ᴼ化",
+      "root": "organizaci",
+      "prefixes": [
+        "organizaci"
+      ],
+      "insertText": "organizaci",
+      "detail": "organizaci → 器ᴼ化 (piv, F=1, 基本形)",
+      "documentation": "語根: organizaci\n入力: organizaci\n最終形: 器ᴼ化\n漢字: 器ᴼ化\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8702",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8702
+    },
+    {
       "body": "器ⱽ",
       "kanji": "器",
       "root": "vaz",
@@ -31901,8 +31965,8 @@
         "organizaci"
       ],
       "insertText": "organizaci",
-      "detail": "organizaci → 器化 (piv, F=1, 基本形)",
-      "documentation": "語根: organizaci\n入力: organizaci\n最終形: 器化\n漢字: 器化\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8702",
+      "detail": "organizaci → 器化 (旧表記・逆変換専用)",
+      "documentation": "旧表記 器化 を organizaci に復元するための互換キー。現在の漢字割り当ては器ᴼ化。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -37990,6 +38054,22 @@
       "sourceLine": 10328
     },
     {
+      "body": "多ᴾ色",
+      "kanji": "多ᴾ色",
+      "root": "polikro",
+      "prefixes": [
+        "polikro"
+      ],
+      "insertText": "polikro",
+      "detail": "polikro → 多ᴾ色 (piv, F=1, 基本形)",
+      "documentation": "語根: polikro\n入力: polikro\n最終形: 多ᴾ色\n漢字: 多ᴾ色\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7541",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 7541
+    },
+    {
       "body": "多ᴾ色ᴷᴵ",
       "kanji": "多ᴾ色ᴷᴵ",
       "root": "polikromi",
@@ -38158,7 +38238,7 @@
       ],
       "insertText": "pleokro",
       "detail": "pleokro → 多色 (piv, F=3, 基本形)",
-      "documentation": "語根: pleokro\n入力: pleokro\n最終形: 多色\n漢字: 多色\n識別子: なし\n型: piv\nF(汎用性): 3\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:7540",
+      "documentation": "語根: pleokro\n入力: pleokro\n最終形: 多色\n漢字: 多色\n識別子: なし\n型: piv\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7540",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -38167,17 +38247,17 @@
     },
     {
       "body": "多色ᴾᴼ",
-      "kanji": "多色",
+      "kanji": "多色ᴾᴼ",
       "root": "polikro",
       "prefixes": [
         "polikro"
       ],
       "insertText": "polikro",
-      "detail": "polikro → 多色ᴾᴼ (piv, F=1)",
-      "documentation": "語根: polikro\n入力: polikro\n最終形: 多色ᴾᴼ\n漢字: 多色\n識別子: po\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:7541",
+      "detail": "polikro → 多色ᴾᴼ (旧表記・逆変換専用)",
+      "documentation": "旧表記 多色ᴾᴼ を polikro に復元するための互換キー。現在の漢字割り当ては多ᴾ色。",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
       "type": "piv",
       "sourceLine": 7541
     },
@@ -52294,6 +52374,38 @@
       "sourceLine": 834
     },
     {
+      "body": "心ᴾˢ医",
+      "kanji": "心ᴾˢ医",
+      "root": "psikiatr",
+      "prefixes": [
+        "psikiatr"
+      ],
+      "insertText": "psikiatr",
+      "detail": "psikiatr → 心ᴾˢ医 (pejvo, F=1, 基本形)",
+      "documentation": "語根: psikiatr\n入力: psikiatr\n最終形: 心ᴾˢ医\n漢字: 心ᴾˢ医\n識別子: なし\n型: pejvo\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7430",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7430
+    },
+    {
+      "body": "心ᴾˢ医i",
+      "kanji": "心ᴾˢ医i",
+      "root": "psikiatri",
+      "prefixes": [
+        "psikiatri"
+      ],
+      "insertText": "psikiatri",
+      "detail": "psikiatri → 心ᴾˢ医i (pejvo, F=3, 基本形)",
+      "documentation": "語根: psikiatri\n入力: psikiatri\n最終形: 心ᴾˢ医i\n漢字: 心ᴾˢ医i\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7431",
+      "priority": 0,
+      "frequency": 3,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7431
+    },
+    {
       "body": "心ᴾˢ学ᴸᴳ",
       "kanji": "心ᴾˢ学ᴸᴳ",
       "root": "psikologi",
@@ -52381,8 +52493,8 @@
         "psikiatr"
       ],
       "insertText": "psikiatr",
-      "detail": "psikiatr → 心医 (pejvo, F=1, 基本形)",
-      "documentation": "語根: psikiatr\n入力: psikiatr\n最終形: 心医\n漢字: 心医\n識別子: なし\n型: pejvo\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:7430",
+      "detail": "psikiatr → 心医 (旧表記・逆変換専用)",
+      "documentation": "旧表記 心医 を psikiatr に復元するための互換キー。現在の漢字割り当ては心ᴾˢ医。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -52391,17 +52503,17 @@
     },
     {
       "body": "心医ᴾᴵ",
-      "kanji": "心医",
+      "kanji": "心医ᴾᴵ",
       "root": "psikiatri",
       "prefixes": [
         "psikiatri"
       ],
       "insertText": "psikiatri",
-      "detail": "psikiatri → 心医ᴾᴵ (pejvo, F=3)",
-      "documentation": "語根: psikiatri\n入力: psikiatri\n最終形: 心医ᴾᴵ\n漢字: 心医\n識別子: pi\n型: pejvo\nF(汎用性): 3\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:7431",
+      "detail": "psikiatri → 心医ᴾᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 心医ᴾᴵ を psikiatri に復元するための互換キー。現在の漢字割り当ては心ᴾˢ医i。",
       "priority": 0,
       "frequency": 3,
-      "base": false,
+      "base": true,
       "type": "pejvo",
       "sourceLine": 7431
     },
@@ -63862,6 +63974,22 @@
       "sourceLine": 10223
     },
     {
+      "body": "无ᴬ散光",
+      "kanji": "无ᴬ散光",
+      "root": "anastigmat",
+      "prefixes": [
+        "anastigmat"
+      ],
+      "insertText": "anastigmat",
+      "detail": "anastigmat → 无ᴬ散光 (pejvo, F=2, 基本形)",
+      "documentation": "語根: anastigmat\n入力: anastigmat\n最終形: 无ᴬ散光\n漢字: 无ᴬ散光\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8449",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 8449
+    },
+    {
       "body": "无ᴬ气生ᴮᴵ",
       "kanji": "无ᴬ气生ᴮᴵ",
       "root": "anaerobi",
@@ -64397,8 +64525,8 @@
         "anastigmat"
       ],
       "insertText": "anastigmat",
-      "detail": "anastigmat → 无散光 (pejvo, F=2, 基本形)",
-      "documentation": "語根: anastigmat\n入力: anastigmat\n最終形: 无散光\n漢字: 无散光\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8449",
+      "detail": "anastigmat → 无散光 (旧表記・逆変換専用)",
+      "documentation": "旧表記 无散光 を anastigmat に復元するための互換キー。現在の漢字割り当ては无ᴬ散光。",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -84733,13 +84861,45 @@
         "dakriocist"
       ],
       "insertText": "dakriocist",
-      "detail": "dakriocist → 泪囊 (piv, F=2, 基本形)",
-      "documentation": "語根: dakriocist\n入力: dakriocist\n最終形: 泪囊\n漢字: 泪囊\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8106",
+      "detail": "dakriocist → 泪囊 (旧表記・逆変換専用)",
+      "documentation": "旧表記 泪囊 を dakriocist に復元するための互換キー。現在の漢字割り当ては泪囊ᶜ。",
       "priority": 0,
       "frequency": 2,
       "base": true,
       "type": "piv",
       "sourceLine": 8106
+    },
+    {
+      "body": "泪囊ᶜ",
+      "kanji": "泪囊ᶜ",
+      "root": "dakriocist",
+      "prefixes": [
+        "dakriocist"
+      ],
+      "insertText": "dakriocist",
+      "detail": "dakriocist → 泪囊ᶜ (piv, F=2, 基本形)",
+      "documentation": "語根: dakriocist\n入力: dakriocist\n最終形: 泪囊ᶜ\n漢字: 泪囊ᶜ\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8106",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8106
+    },
+    {
+      "body": "泪囊ᶜ炎ᵀ",
+      "kanji": "泪囊ᶜ炎ᵀ",
+      "root": "dakriocistit",
+      "prefixes": [
+        "dakriocistit"
+      ],
+      "insertText": "dakriocistit",
+      "detail": "dakriocistit → 泪囊ᶜ炎ᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: dakriocistit\n入力: dakriocistit\n最終形: 泪囊ᶜ炎ᵀ\n漢字: 泪囊ᶜ炎ᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8961",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8961
     },
     {
       "body": "泪囊炎ᵀ",
@@ -84749,8 +84909,8 @@
         "dakriocistit"
       ],
       "insertText": "dakriocistit",
-      "detail": "dakriocistit → 泪囊炎ᵀ (piv, F=1, 基本形)",
-      "documentation": "語根: dakriocistit\n入力: dakriocistit\n最終形: 泪囊炎ᵀ\n漢字: 泪囊炎ᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8961",
+      "detail": "dakriocistit → 泪囊炎ᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 泪囊炎ᵀ を dakriocistit に復元するための互換キー。現在の漢字割り当ては泪囊ᶜ炎ᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -106534,6 +106694,22 @@
       "sourceLine": 8970
     },
     {
+      "body": "神ᵀ智",
+      "kanji": "神ᵀ智",
+      "root": "teozof",
+      "prefixes": [
+        "teozof"
+      ],
+      "insertText": "teozof",
+      "detail": "teozof → 神ᵀ智 (pejvo, F=1, 基本形)",
+      "documentation": "語根: teozof\n入力: teozof\n最終形: 神ᵀ智\n漢字: 神ᵀ智\n識別子: なし\n型: pejvo\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8607",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 8607
+    },
+    {
       "body": "神ᵀ治ᴷ",
       "kanji": "神ᵀ治ᴷ",
       "root": "teokrat",
@@ -106669,8 +106845,8 @@
         "teozof"
       ],
       "insertText": "teozof",
-      "detail": "teozof → 神智 (pejvo, F=1, 基本形)",
-      "documentation": "語根: teozof\n入力: teozof\n最終形: 神智\n漢字: 神智\n識別子: なし\n型: pejvo\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8607",
+      "detail": "teozof → 神智 (旧表記・逆変換専用)",
+      "documentation": "旧表記 神智 を teozof に復元するための互換キー。現在の漢字割り当ては神ᵀ智。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -114829,8 +115005,8 @@
         "bibliofili"
       ],
       "insertText": "bibliofili",
-      "detail": "bibliofili → 经爱 (piv, F=1, 基本形)",
-      "documentation": "語根: bibliofili\n入力: bibliofili\n最終形: 经爱\n漢字: 经爱\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8895",
+      "detail": "bibliofili → 经爱 (旧表記・逆変換専用)",
+      "documentation": "旧表記 经爱 を bibliofili に復元するための互換キー。現在の漢字割り当ては经爱ᶠi。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -114852,6 +115028,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8894
+    },
+    {
+      "body": "经爱ᶠi",
+      "kanji": "经爱ᶠi",
+      "root": "bibliofili",
+      "prefixes": [
+        "bibliofili"
+      ],
+      "insertText": "bibliofili",
+      "detail": "bibliofili → 经爱ᶠi (piv, F=1, 基本形)",
+      "documentation": "語根: bibliofili\n入力: bibliofili\n最終形: 经爱ᶠi\n漢字: 经爱ᶠi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8895",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8895
     },
     {
       "body": "经狂",
@@ -137614,7 +137806,7 @@
       ],
       "insertText": "mikoriz",
       "detail": "mikoriz → 菌ᴹᶻ (旧表記・逆変換専用)",
-      "documentation": "旧表記 菌ᴹᶻ を mikoriz に復元するための互換キー。現在の漢字割り当ては菌根。",
+      "documentation": "旧表記 菌ᴹᶻ を mikoriz に復元するための互換キー。現在の漢字割り当ては菌ᴹ根ᴿᶻ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -137652,6 +137844,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8875
+    },
+    {
+      "body": "菌ᴹ根ᴿᶻ",
+      "kanji": "菌ᴹ根ᴿᶻ",
+      "root": "mikoriz",
+      "prefixes": [
+        "mikoriz"
+      ],
+      "insertText": "mikoriz",
+      "detail": "mikoriz → 菌ᴹ根ᴿᶻ (piv, F=1, 基本形)",
+      "documentation": "語根: mikoriz\n入力: mikoriz\n最終形: 菌ᴹ根ᴿᶻ\n漢字: 菌ᴹ根ᴿᶻ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5539",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 5539
     },
     {
       "body": "菌ᴹ浆",
@@ -138269,8 +138477,8 @@
         "mikoriz"
       ],
       "insertText": "mikoriz",
-      "detail": "mikoriz → 菌根 (piv, F=1, 基本形)",
-      "documentation": "語根: mikoriz\n入力: mikoriz\n最終形: 菌根\n漢字: 菌根\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5539",
+      "detail": "mikoriz → 菌根 (旧表記・逆変換専用)",
+      "documentation": "旧表記 菌根 を mikoriz に復元するための互換キー。現在の漢字割り当ては菌ᴹ根ᴿᶻ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -156845,8 +157053,8 @@
         "telefoni"
       ],
       "insertText": "telefoni",
-      "detail": "telefoni → 远声 (piv, F=1, 基本形)",
-      "documentation": "語根: telefoni\n入力: telefoni\n最終形: 远声\n漢字: 远声\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10355",
+      "detail": "telefoni → 远声 (旧表記・逆変換専用)",
+      "documentation": "旧表記 远声 を telefoni に復元するための互換キー。現在の漢字割り当ては远声ᶠᴼi。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -156868,6 +157076,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10354
+    },
+    {
+      "body": "远声ᶠᴼi",
+      "kanji": "远声ᶠᴼi",
+      "root": "telefoni",
+      "prefixes": [
+        "telefoni"
+      ],
+      "insertText": "telefoni",
+      "detail": "telefoni → 远声ᶠᴼi (piv, F=1, 基本形)",
+      "documentation": "語根: telefoni\n入力: telefoni\n最終形: 远声ᶠᴼi\n漢字: 远声ᶠᴼi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10355",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10355
     },
     {
       "body": "远复",
@@ -172966,6 +173190,22 @@
       "sourceLine": 10434
     },
     {
+      "body": "鱼ᴵᴴ̂龙",
+      "kanji": "鱼ᴵᴴ̂龙",
+      "root": "ih^tiosau^r",
+      "prefixes": [
+        "ihxtiosauxr"
+      ],
+      "insertText": "ihxtiosauxr",
+      "detail": "ih^tiosau^r → 鱼ᴵᴴ̂龙 (pejvo, F=1, 基本形)",
+      "documentation": "語根: ih^tiosau^r\n入力: ihxtiosauxr\n最終形: 鱼ᴵᴴ̂龙\n漢字: 鱼ᴵᴴ̂龙\n識別子: なし\n型: pejvo\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7806",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7806
+    },
+    {
       "body": "鱼ᴵᴷ",
       "kanji": "鱼",
       "root": "iktio",
@@ -173028,6 +173268,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 10435
+    },
+    {
+      "body": "鱼ᴵᴷ龙",
+      "kanji": "鱼ᴵᴷ龙",
+      "root": "iktiosau^r",
+      "prefixes": [
+        "iktiosauxr"
+      ],
+      "insertText": "iktiosauxr",
+      "detail": "iktiosau^r → 鱼ᴵᴷ龙 (pejvo, F=2, 基本形)",
+      "documentation": "語根: iktiosau^r\n入力: iktiosauxr\n最終形: 鱼ᴵᴷ龙\n漢字: 鱼ᴵᴷ龙\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7805",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7805
     },
     {
       "body": "鱼ᴷ",
@@ -174253,8 +174509,8 @@
         "iktiosauxr"
       ],
       "insertText": "iktiosauxr",
-      "detail": "iktiosau^r → 鱼龙 (pejvo, F=2, 基本形)",
-      "documentation": "語根: iktiosau^r\n入力: iktiosauxr\n最終形: 鱼龙\n漢字: 鱼龙\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:7805",
+      "detail": "iktiosau^r → 鱼龙 (旧表記・逆変換専用)",
+      "documentation": "旧表記 鱼龙 を iktiosau^r に復元するための互換キー。現在の漢字割り当ては鱼ᴵᴷ龙。",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -174263,17 +174519,17 @@
     },
     {
       "body": "鱼龙ᴵᴴ̂",
-      "kanji": "鱼龙",
+      "kanji": "鱼龙ᴵᴴ̂",
       "root": "ih^tiosau^r",
       "prefixes": [
         "ihxtiosauxr"
       ],
       "insertText": "ihxtiosauxr",
-      "detail": "ih^tiosau^r → 鱼龙ᴵᴴ̂ (pejvo, F=1)",
-      "documentation": "語根: ih^tiosau^r\n入力: ihxtiosauxr\n最終形: 鱼龙ᴵᴴ̂\n漢字: 鱼龙\n識別子: iĥ\n型: pejvo\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:7806",
+      "detail": "ih^tiosau^r → 鱼龙ᴵᴴ̂ (旧表記・逆変換専用)",
+      "documentation": "旧表記 鱼龙ᴵᴴ̂ を ih^tiosau^r に復元するための互換キー。現在の漢字割り当ては鱼ᴵᴴ̂龙。",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
       "type": "pejvo",
       "sourceLine": 7806
     },
