@@ -10,7 +10,7 @@ assert.deepEqual(buildReverseItems([item('智ᴵᴳ')]).map(x=>x.body).sort(),['
 assert.equal(buildReverseItems([item('智ᴵᴳ'),item('聪')]).length,2);
 assert.throws(()=>buildReverseItems([item('智ᴵᴳ'),item('聪','other')]),/conflicts/);
 assert.throws(()=>buildReverseItems([item('智ᴵᴳ'),item(' 智ᴵᴳ ',' inteligent ')]),/Expected one/);
-for(const [root,body] of [['inteligent','智ᴵᴳ'],['intelekt','智ᴵ'],['sprit','智ˢᴾ'],['teozof','神智'],['inund','洪'],['diluv','洪ᴰ'],['admir','赏'],['aprez','赏ᴬᴾ'],['pivot','轴ᴾ'],['piruet','旋ᴾ']]){
+for(const [root,body] of [['inteligent','智ᴵᴳ'],['intelekt','智ᴵ'],['sprit','智ˢᴾ'],['teozof','神ᵀ智'],['inund','洪'],['diluv','洪ᴰ'],['admir','赏'],['aprez','赏ᴬᴾ'],['pivot','轴ᴾ'],['piruet','旋ᴾ']]){
  assert.deepEqual(all.items.filter(x=>x.sourceRoot===root).map(x=>x.body),[body]);
  assert.deepEqual(reverse.items.filter(x=>x.body===body).map(x=>x.root),[root]);
 }
@@ -18,3 +18,4 @@ assert.deepEqual(reverse.items.filter(x=>x.body==='聪').map(x=>x.root),['inteli
 assert.deepEqual(all.items.filter(x=>x.sourceRoot==='nefrit').map(x=>x.body),['肾ᴺ炎ᵀ']);
 assert.deepEqual(reverse.items.filter(x=>x.body==='软玉ᴺ').map(x=>x.root),['nefrit']);
 console.log('PASS: inteligent shared identifier, safe old alias, current unchanged owners, mineral sense.');
+assert.deepEqual(reverse.items.filter(x=>x.body==='神智').map(x=>x.root),['teozof']);

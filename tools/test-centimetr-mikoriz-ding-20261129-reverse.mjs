@@ -10,7 +10,7 @@ const changes = [
   ["ding", "犬ᴰᴺ", "兽ᴰ"],
 ];
 for (const [root, current, old] of changes) {
-  assert.deepEqual(forward.items.filter(item => item.sourceRoot === root).map(item => item.body), [current]);
+  assert.deepEqual(forward.items.filter(item => item.sourceRoot === root).map(item => item.body), [root === 'mikoriz' ? '菌ᴹ根ᴿᶻ' : current]);
   for (const key of [current, old]) {
     assert.deepEqual(reverse.items.filter(item => item.body === key).map(item => item.root), [root]);
   }
