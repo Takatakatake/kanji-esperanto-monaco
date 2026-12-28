@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11316,
+    "itemCount": 11333,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -14846,7 +14846,7 @@
       ],
       "insertText": "endoskop",
       "detail": "endoskop → 内ᴱᴰ镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: endoskop\n入力: endoskop\n最終形: 内ᴱᴰ镜ˢᴷ\n漢字: 内ᴱᴰ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9080",
+      "documentation": "語根: endoskop\n入力: endoskop\n最終形: 内ᴱᴰ镜ˢᴷ\n漢字: 内ᴱᴰ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9080",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -14855,17 +14855,33 @@
     },
     {
       "body": "内ᴱᴰ镜ˢᴷᴱᴵ",
-      "kanji": "内ᴱᴰ镜ˢᴷ",
+      "kanji": "内ᴱᴰ镜ˢᴷᴱᴵ",
       "root": "endoskopi",
       "prefixes": [
         "endoskopi"
       ],
       "insertText": "endoskopi",
-      "detail": "endoskopi → 内ᴱᴰ镜ˢᴷᴱᴵ (piv, F=1)",
-      "documentation": "語根: endoskopi\n入力: endoskopi\n最終形: 内ᴱᴰ镜ˢᴷᴱᴵ\n漢字: 内ᴱᴰ镜ˢᴷ\n識別子: ei\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:6056",
+      "detail": "endoskopi → 内ᴱᴰ镜ˢᴷᴱᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 内ᴱᴰ镜ˢᴷᴱᴵ を endoskopi に復元するための互換キー。現在の漢字割り当ては内ᴱᴰ镜ˢᴷi。",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 6056
+    },
+    {
+      "body": "内ᴱᴰ镜ˢᴷi",
+      "kanji": "内ᴱᴰ镜ˢᴷi",
+      "root": "endoskopi",
+      "prefixes": [
+        "endoskopi"
+      ],
+      "insertText": "endoskopi",
+      "detail": "endoskopi → 内ᴱᴰ镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: endoskopi\n入力: endoskopi\n最終形: 内ᴱᴰ镜ˢᴷi\n漢字: 内ᴱᴰ镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6056",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 6056
     },
@@ -26702,7 +26718,7 @@
       ],
       "insertText": "stomatoskop",
       "detail": "stomatoskop → 口ˢ镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: stomatoskop\n入力: stomatoskop\n最終形: 口ˢ镜ˢᴷ\n漢字: 口ˢ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:10060",
+      "documentation": "語根: stomatoskop\n入力: stomatoskop\n最終形: 口ˢ镜ˢᴷ\n漢字: 口ˢ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10060",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -26710,18 +26726,34 @@
       "sourceLine": 10060
     },
     {
-      "body": "口ˢ镜ˢᴷˢᴵ",
-      "kanji": "口ˢ镜ˢᴷ",
+      "body": "口ˢ镜ˢᴷi",
+      "kanji": "口ˢ镜ˢᴷi",
       "root": "stomatoskopi",
       "prefixes": [
         "stomatoskopi"
       ],
       "insertText": "stomatoskopi",
-      "detail": "stomatoskopi → 口ˢ镜ˢᴷˢᴵ (piv, F=1)",
-      "documentation": "語根: stomatoskopi\n入力: stomatoskopi\n最終形: 口ˢ镜ˢᴷˢᴵ\n漢字: 口ˢ镜ˢᴷ\n識別子: si\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:10061",
+      "detail": "stomatoskopi → 口ˢ镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: stomatoskopi\n入力: stomatoskopi\n最終形: 口ˢ镜ˢᴷi\n漢字: 口ˢ镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10061",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10061
+    },
+    {
+      "body": "口ˢ镜ˢᴷˢᴵ",
+      "kanji": "口ˢ镜ˢᴷˢᴵ",
+      "root": "stomatoskopi",
+      "prefixes": [
+        "stomatoskopi"
+      ],
+      "insertText": "stomatoskopi",
+      "detail": "stomatoskopi → 口ˢ镜ˢᴷˢᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 口ˢ镜ˢᴷˢᴵ を stomatoskopi に復元するための互換キー。現在の漢字割り当ては口ˢ镜ˢᴷi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 10061
     },
@@ -30462,7 +30494,7 @@
       ],
       "insertText": "faringoskop",
       "detail": "faringoskop → 咽镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: faringoskop\n入力: faringoskop\n最終形: 咽镜ˢᴷ\n漢字: 咽镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9126",
+      "documentation": "語根: faringoskop\n入力: faringoskop\n最終形: 咽镜ˢᴷ\n漢字: 咽镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9126",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -30471,17 +30503,33 @@
     },
     {
       "body": "咽镜ˢᴷᶠᴵ",
-      "kanji": "咽镜ˢᴷ",
+      "kanji": "咽镜ˢᴷᶠᴵ",
       "root": "faringoskopi",
       "prefixes": [
         "faringoskopi"
       ],
       "insertText": "faringoskopi",
-      "detail": "faringoskopi → 咽镜ˢᴷᶠᴵ (piv, F=1)",
-      "documentation": "語根: faringoskopi\n入力: faringoskopi\n最終形: 咽镜ˢᴷᶠᴵ\n漢字: 咽镜ˢᴷ\n識別子: fi\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9127",
+      "detail": "faringoskopi → 咽镜ˢᴷᶠᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 咽镜ˢᴷᶠᴵ を faringoskopi に復元するための互換キー。現在の漢字割り当ては咽镜ˢᴷi。",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9127
+    },
+    {
+      "body": "咽镜ˢᴷi",
+      "kanji": "咽镜ˢᴷi",
+      "root": "faringoskopi",
+      "prefixes": [
+        "faringoskopi"
+      ],
+      "insertText": "faringoskopi",
+      "detail": "faringoskopi → 咽镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: faringoskopi\n入力: faringoskopi\n最終形: 咽镜ˢᴷi\n漢字: 咽镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9127",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 9127
     },
@@ -44206,7 +44254,7 @@
       ],
       "insertText": "radiofon",
       "detail": "radiofon → 射ᴿ声ᶠᴼ (piv, F=1, 基本形)",
-      "documentation": "語根: radiofon\n入力: radiofon\n最終形: 射ᴿ声ᶠᴼ\n漢字: 射ᴿ声ᶠᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9936",
+      "documentation": "語根: radiofon\n入力: radiofon\n最終形: 射ᴿ声ᶠᴼ\n漢字: 射ᴿ声ᶠᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9936",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -44214,18 +44262,34 @@
       "sourceLine": 9936
     },
     {
-      "body": "射ᴿ声ᶠᴼᴿᴵ",
-      "kanji": "射ᴿ声ᶠᴼ",
+      "body": "射ᴿ声ᶠᴼi",
+      "kanji": "射ᴿ声ᶠᴼi",
       "root": "radiofoni",
       "prefixes": [
         "radiofoni"
       ],
       "insertText": "radiofoni",
-      "detail": "radiofoni → 射ᴿ声ᶠᴼᴿᴵ (piv, F=1)",
-      "documentation": "語根: radiofoni\n入力: radiofoni\n最終形: 射ᴿ声ᶠᴼᴿᴵ\n漢字: 射ᴿ声ᶠᴼ\n識別子: ri\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9937",
+      "detail": "radiofoni → 射ᴿ声ᶠᴼi (piv, F=1, 基本形)",
+      "documentation": "語根: radiofoni\n入力: radiofoni\n最終形: 射ᴿ声ᶠᴼi\n漢字: 射ᴿ声ᶠᴼi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9937",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9937
+    },
+    {
+      "body": "射ᴿ声ᶠᴼᴿᴵ",
+      "kanji": "射ᴿ声ᶠᴼᴿᴵ",
+      "root": "radiofoni",
+      "prefixes": [
+        "radiofoni"
+      ],
+      "insertText": "radiofoni",
+      "detail": "radiofoni → 射ᴿ声ᶠᴼᴿᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 射ᴿ声ᶠᴼᴿᴵ を radiofoni に復元するための互換キー。現在の漢字割り当ては射ᴿ声ᶠᴼi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 9937
     },
@@ -51966,7 +52030,7 @@
       ],
       "insertText": "mikroskop",
       "detail": "mikroskop → 微镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: mikroskop\n入力: mikroskop\n最終形: 微镜ˢᴷ\n漢字: 微镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:10305",
+      "documentation": "語根: mikroskop\n入力: mikroskop\n最終形: 微镜ˢᴷ\n漢字: 微镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10305",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -51974,18 +52038,34 @@
       "sourceLine": 10305
     },
     {
-      "body": "微镜ˢᴷᴹᴵ",
-      "kanji": "微镜ˢᴷ",
+      "body": "微镜ˢᴷi",
+      "kanji": "微镜ˢᴷi",
       "root": "mikroskopi",
       "prefixes": [
         "mikroskopi"
       ],
       "insertText": "mikroskopi",
-      "detail": "mikroskopi → 微镜ˢᴷᴹᴵ (piv, F=1)",
-      "documentation": "語根: mikroskopi\n入力: mikroskopi\n最終形: 微镜ˢᴷᴹᴵ\n漢字: 微镜ˢᴷ\n識別子: mi\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:6129",
+      "detail": "mikroskopi → 微镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: mikroskopi\n入力: mikroskopi\n最終形: 微镜ˢᴷi\n漢字: 微镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6129",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 6129
+    },
+    {
+      "body": "微镜ˢᴷᴹᴵ",
+      "kanji": "微镜ˢᴷᴹᴵ",
+      "root": "mikroskopi",
+      "prefixes": [
+        "mikroskopi"
+      ],
+      "insertText": "mikroskopi",
+      "detail": "mikroskopi → 微镜ˢᴷᴹᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 微镜ˢᴷᴹᴵ を mikroskopi に復元するための互換キー。現在の漢字割り当ては微镜ˢᴷi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 6129
     },
@@ -60734,7 +60814,7 @@
       ],
       "insertText": "bronkoskop",
       "detail": "bronkoskop → 支ᴮ镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: bronkoskop\n入力: bronkoskop\n最終形: 支ᴮ镜ˢᴷ\n漢字: 支ᴮ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:8928",
+      "documentation": "語根: bronkoskop\n入力: bronkoskop\n最終形: 支ᴮ镜ˢᴷ\n漢字: 支ᴮ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8928",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -60743,17 +60823,33 @@
     },
     {
       "body": "支ᴮ镜ˢᴷᴮᴵ",
-      "kanji": "支ᴮ镜ˢᴷ",
+      "kanji": "支ᴮ镜ˢᴷᴮᴵ",
       "root": "bronkoskopi",
       "prefixes": [
         "bronkoskopi"
       ],
       "insertText": "bronkoskopi",
-      "detail": "bronkoskopi → 支ᴮ镜ˢᴷᴮᴵ (piv, F=1)",
-      "documentation": "語根: bronkoskopi\n入力: bronkoskopi\n最終形: 支ᴮ镜ˢᴷᴮᴵ\n漢字: 支ᴮ镜ˢᴷ\n識別子: bi\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:8929",
+      "detail": "bronkoskopi → 支ᴮ镜ˢᴷᴮᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 支ᴮ镜ˢᴷᴮᴵ を bronkoskopi に復元するための互換キー。現在の漢字割り当ては支ᴮ镜ˢᴷi。",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8929
+    },
+    {
+      "body": "支ᴮ镜ˢᴷi",
+      "kanji": "支ᴮ镜ˢᴷi",
+      "root": "bronkoskopi",
+      "prefixes": [
+        "bronkoskopi"
+      ],
+      "insertText": "bronkoskopi",
+      "detail": "bronkoskopi → 支ᴮ镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: bronkoskopi\n入力: bronkoskopi\n最終形: 支ᴮ镜ˢᴷi\n漢字: 支ᴮ镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8929",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 8929
     },
@@ -102094,7 +102190,7 @@
       ],
       "insertText": "oftalmoskop",
       "detail": "oftalmoskop → 目ᴼᶠ镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: oftalmoskop\n入力: oftalmoskop\n最終形: 目ᴼᶠ镜ˢᴷ\n漢字: 目ᴼᶠ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9734",
+      "documentation": "語根: oftalmoskop\n入力: oftalmoskop\n最終形: 目ᴼᶠ镜ˢᴷ\n漢字: 目ᴼᶠ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9734",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -102102,18 +102198,34 @@
       "sourceLine": 9734
     },
     {
-      "body": "目ᴼᶠ镜ˢᴷᴼᴵ",
-      "kanji": "目ᴼᶠ镜ˢᴷ",
+      "body": "目ᴼᶠ镜ˢᴷi",
+      "kanji": "目ᴼᶠ镜ˢᴷi",
       "root": "oftalmoskopi",
       "prefixes": [
         "oftalmoskopi"
       ],
       "insertText": "oftalmoskopi",
-      "detail": "oftalmoskopi → 目ᴼᶠ镜ˢᴷᴼᴵ (piv, F=1)",
-      "documentation": "語根: oftalmoskopi\n入力: oftalmoskopi\n最終形: 目ᴼᶠ镜ˢᴷᴼᴵ\n漢字: 目ᴼᶠ镜ˢᴷ\n識別子: oi\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9735",
+      "detail": "oftalmoskopi → 目ᴼᶠ镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: oftalmoskopi\n入力: oftalmoskopi\n最終形: 目ᴼᶠ镜ˢᴷi\n漢字: 目ᴼᶠ镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9735",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9735
+    },
+    {
+      "body": "目ᴼᶠ镜ˢᴷᴼᴵ",
+      "kanji": "目ᴼᶠ镜ˢᴷᴼᴵ",
+      "root": "oftalmoskopi",
+      "prefixes": [
+        "oftalmoskopi"
+      ],
+      "insertText": "oftalmoskopi",
+      "detail": "oftalmoskopi → 目ᴼᶠ镜ˢᴷᴼᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 目ᴼᶠ镜ˢᴷᴼᴵ を oftalmoskopi に復元するための互換キー。現在の漢字割り当ては目ᴼᶠ镜ˢᴷi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 9735
     },
@@ -102414,7 +102526,7 @@
       ],
       "insertText": "rektumoskop",
       "detail": "rektumoskop → 直肠镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: rektumoskop\n入力: rektumoskop\n最終形: 直肠镜ˢᴷ\n漢字: 直肠镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9951",
+      "documentation": "語根: rektumoskop\n入力: rektumoskop\n最終形: 直肠镜ˢᴷ\n漢字: 直肠镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9951",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -102422,18 +102534,34 @@
       "sourceLine": 9951
     },
     {
-      "body": "直肠镜ˢᴷᴿᴵ",
-      "kanji": "直肠镜ˢᴷ",
+      "body": "直肠镜ˢᴷi",
+      "kanji": "直肠镜ˢᴷi",
       "root": "rektumoskopi",
       "prefixes": [
         "rektumoskopi"
       ],
       "insertText": "rektumoskopi",
-      "detail": "rektumoskopi → 直肠镜ˢᴷᴿᴵ (piv, F=1)",
-      "documentation": "語根: rektumoskopi\n入力: rektumoskopi\n最終形: 直肠镜ˢᴷᴿᴵ\n漢字: 直肠镜ˢᴷ\n識別子: ri\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9952",
+      "detail": "rektumoskopi → 直肠镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: rektumoskopi\n入力: rektumoskopi\n最終形: 直肠镜ˢᴷi\n漢字: 直肠镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9952",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9952
+    },
+    {
+      "body": "直肠镜ˢᴷᴿᴵ",
+      "kanji": "直肠镜ˢᴷᴿᴵ",
+      "root": "rektumoskopi",
+      "prefixes": [
+        "rektumoskopi"
+      ],
+      "insertText": "rektumoskopi",
+      "detail": "rektumoskopi → 直肠镜ˢᴷᴿᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 直肠镜ˢᴷᴿᴵ を rektumoskopi に復元するための互換キー。現在の漢字割り当ては直肠镜ˢᴷi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 9952
     },
@@ -109678,7 +109806,7 @@
       ],
       "insertText": "stereofon",
       "detail": "stereofon → 立体声ᶠᴼ (piv, F=1, 基本形)",
-      "documentation": "語根: stereofon\n入力: stereofon\n最終形: 立体声ᶠᴼ\n漢字: 立体声ᶠᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:10047",
+      "documentation": "語根: stereofon\n入力: stereofon\n最終形: 立体声ᶠᴼ\n漢字: 立体声ᶠᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10047",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -109686,18 +109814,34 @@
       "sourceLine": 10047
     },
     {
-      "body": "立体声ᶠᴼˢᴵ",
-      "kanji": "立体声ᶠᴼ",
+      "body": "立体声ᶠᴼi",
+      "kanji": "立体声ᶠᴼi",
       "root": "stereofoni",
       "prefixes": [
         "stereofoni"
       ],
       "insertText": "stereofoni",
-      "detail": "stereofoni → 立体声ᶠᴼˢᴵ (piv, F=1)",
-      "documentation": "語根: stereofoni\n入力: stereofoni\n最終形: 立体声ᶠᴼˢᴵ\n漢字: 立体声ᶠᴼ\n識別子: si\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:10048",
+      "detail": "stereofoni → 立体声ᶠᴼi (piv, F=1, 基本形)",
+      "documentation": "語根: stereofoni\n入力: stereofoni\n最終形: 立体声ᶠᴼi\n漢字: 立体声ᶠᴼi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10048",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10048
+    },
+    {
+      "body": "立体声ᶠᴼˢᴵ",
+      "kanji": "立体声ᶠᴼˢᴵ",
+      "root": "stereofoni",
+      "prefixes": [
+        "stereofoni"
+      ],
+      "insertText": "stereofoni",
+      "detail": "stereofoni → 立体声ᶠᴼˢᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 立体声ᶠᴼˢᴵ を stereofoni に復元するための互換キー。現在の漢字割り当ては立体声ᶠᴼi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 10048
     },
@@ -109758,7 +109902,7 @@
       ],
       "insertText": "stereoskop",
       "detail": "stereoskop → 立体镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: stereoskop\n入力: stereoskop\n最終形: 立体镜ˢᴷ\n漢字: 立体镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:10052",
+      "documentation": "語根: stereoskop\n入力: stereoskop\n最終形: 立体镜ˢᴷ\n漢字: 立体镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10052",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -109766,18 +109910,34 @@
       "sourceLine": 10052
     },
     {
-      "body": "立体镜ˢᴷˢᴵ",
-      "kanji": "立体镜ˢᴷ",
+      "body": "立体镜ˢᴷi",
+      "kanji": "立体镜ˢᴷi",
       "root": "stereoskopi",
       "prefixes": [
         "stereoskopi"
       ],
       "insertText": "stereoskopi",
-      "detail": "stereoskopi → 立体镜ˢᴷˢᴵ (piv, F=1)",
-      "documentation": "語根: stereoskopi\n入力: stereoskopi\n最終形: 立体镜ˢᴷˢᴵ\n漢字: 立体镜ˢᴷ\n識別子: si\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:10053",
+      "detail": "stereoskopi → 立体镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: stereoskopi\n入力: stereoskopi\n最終形: 立体镜ˢᴷi\n漢字: 立体镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10053",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10053
+    },
+    {
+      "body": "立体镜ˢᴷˢᴵ",
+      "kanji": "立体镜ˢᴷˢᴵ",
+      "root": "stereoskopi",
+      "prefixes": [
+        "stereoskopi"
+      ],
+      "insertText": "stereoskopi",
+      "detail": "stereoskopi → 立体镜ˢᴷˢᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 立体镜ˢᴷˢᴵ を stereoskopi に復元するための互換キー。現在の漢字割り当ては立体镜ˢᴷi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 10053
     },
@@ -118478,7 +118638,7 @@
       ],
       "insertText": "otoskop",
       "detail": "otoskop → 耳ᴼᵀ镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: otoskop\n入力: otoskop\n最終形: 耳ᴼᵀ镜ˢᴷ\n漢字: 耳ᴼᵀ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9787",
+      "documentation": "語根: otoskop\n入力: otoskop\n最終形: 耳ᴼᵀ镜ˢᴷ\n漢字: 耳ᴼᵀ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9787",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -118486,18 +118646,34 @@
       "sourceLine": 9787
     },
     {
-      "body": "耳ᴼᵀ镜ˢᴷᴼᴵ",
-      "kanji": "耳ᴼᵀ镜ˢᴷ",
+      "body": "耳ᴼᵀ镜ˢᴷi",
+      "kanji": "耳ᴼᵀ镜ˢᴷi",
       "root": "otoskopi",
       "prefixes": [
         "otoskopi"
       ],
       "insertText": "otoskopi",
-      "detail": "otoskopi → 耳ᴼᵀ镜ˢᴷᴼᴵ (piv, F=1)",
-      "documentation": "語根: otoskopi\n入力: otoskopi\n最終形: 耳ᴼᵀ镜ˢᴷᴼᴵ\n漢字: 耳ᴼᵀ镜ˢᴷ\n識別子: oi\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9788",
+      "detail": "otoskopi → 耳ᴼᵀ镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: otoskopi\n入力: otoskopi\n最終形: 耳ᴼᵀ镜ˢᴷi\n漢字: 耳ᴼᵀ镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9788",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9788
+    },
+    {
+      "body": "耳ᴼᵀ镜ˢᴷᴼᴵ",
+      "kanji": "耳ᴼᵀ镜ˢᴷᴼᴵ",
+      "root": "otoskopi",
+      "prefixes": [
+        "otoskopi"
+      ],
+      "insertText": "otoskopi",
+      "detail": "otoskopi → 耳ᴼᵀ镜ˢᴷᴼᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 耳ᴼᵀ镜ˢᴷᴼᴵ を otoskopi に復元するための互換キー。現在の漢字割り当ては耳ᴼᵀ镜ˢᴷi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 9788
     },
@@ -120238,7 +120414,7 @@
       ],
       "insertText": "gastroskop",
       "detail": "gastroskop → 胃ᴳ镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: gastroskop\n入力: gastroskop\n最終形: 胃ᴳ镜ˢᴷ\n漢字: 胃ᴳ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9204",
+      "documentation": "語根: gastroskop\n入力: gastroskop\n最終形: 胃ᴳ镜ˢᴷ\n漢字: 胃ᴳ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9204",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -120247,17 +120423,33 @@
     },
     {
       "body": "胃ᴳ镜ˢᴷᴳᴵ",
-      "kanji": "胃ᴳ镜ˢᴷ",
+      "kanji": "胃ᴳ镜ˢᴷᴳᴵ",
       "root": "gastroskopi",
       "prefixes": [
         "gastroskopi"
       ],
       "insertText": "gastroskopi",
-      "detail": "gastroskopi → 胃ᴳ镜ˢᴷᴳᴵ (piv, F=1)",
-      "documentation": "語根: gastroskopi\n入力: gastroskopi\n最終形: 胃ᴳ镜ˢᴷᴳᴵ\n漢字: 胃ᴳ镜ˢᴷ\n識別子: gi\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9205",
+      "detail": "gastroskopi → 胃ᴳ镜ˢᴷᴳᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 胃ᴳ镜ˢᴷᴳᴵ を gastroskopi に復元するための互換キー。現在の漢字割り当ては胃ᴳ镜ˢᴷi。",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9205
+    },
+    {
+      "body": "胃ᴳ镜ˢᴷi",
+      "kanji": "胃ᴳ镜ˢᴷi",
+      "root": "gastroskopi",
+      "prefixes": [
+        "gastroskopi"
+      ],
+      "insertText": "gastroskopi",
+      "detail": "gastroskopi → 胃ᴳ镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: gastroskopi\n入力: gastroskopi\n最終形: 胃ᴳ镜ˢᴷi\n漢字: 胃ᴳ镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9205",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 9205
     },
@@ -151006,7 +151198,7 @@
       ],
       "insertText": "spektroskop",
       "detail": "spektroskop → 谱镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: spektroskop\n入力: spektroskop\n最終形: 谱镜ˢᴷ\n漢字: 谱镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:10029",
+      "documentation": "語根: spektroskop\n入力: spektroskop\n最終形: 谱镜ˢᴷ\n漢字: 谱镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10029",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -151014,18 +151206,34 @@
       "sourceLine": 10029
     },
     {
-      "body": "谱镜ˢᴷˢᴵ",
-      "kanji": "谱镜ˢᴷ",
+      "body": "谱镜ˢᴷi",
+      "kanji": "谱镜ˢᴷi",
       "root": "spektroskopi",
       "prefixes": [
         "spektroskopi"
       ],
       "insertText": "spektroskopi",
-      "detail": "spektroskopi → 谱镜ˢᴷˢᴵ (piv, F=1)",
-      "documentation": "語根: spektroskopi\n入力: spektroskopi\n最終形: 谱镜ˢᴷˢᴵ\n漢字: 谱镜ˢᴷ\n識別子: si\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:10030",
+      "detail": "spektroskopi → 谱镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: spektroskopi\n入力: spektroskopi\n最終形: 谱镜ˢᴷi\n漢字: 谱镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10030",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10030
+    },
+    {
+      "body": "谱镜ˢᴷˢᴵ",
+      "kanji": "谱镜ˢᴷˢᴵ",
+      "root": "spektroskopi",
+      "prefixes": [
+        "spektroskopi"
+      ],
+      "insertText": "spektroskopi",
+      "detail": "spektroskopi → 谱镜ˢᴷˢᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 谱镜ˢᴷˢᴵ を spektroskopi に復元するための互換キー。現在の漢字割り当ては谱镜ˢᴷi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 10030
     },
@@ -154254,7 +154462,7 @@
       ],
       "insertText": "hiperestez",
       "detail": "hiperestez → 超感ᴱ (piv, F=1, 基本形)",
-      "documentation": "語根: hiperestez\n入力: hiperestez\n最終形: 超感ᴱ\n漢字: 超感ᴱ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9334",
+      "documentation": "語根: hiperestez\n入力: hiperestez\n最終形: 超感ᴱ\n漢字: 超感ᴱ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9334",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -154263,17 +154471,33 @@
     },
     {
       "body": "超感ᴱᴴᴵ",
-      "kanji": "超感ᴱ",
+      "kanji": "超感ᴱᴴᴵ",
       "root": "hiperestezi",
       "prefixes": [
         "hiperestezi"
       ],
       "insertText": "hiperestezi",
-      "detail": "hiperestezi → 超感ᴱᴴᴵ (piv, F=1)",
-      "documentation": "語根: hiperestezi\n入力: hiperestezi\n最終形: 超感ᴱᴴᴵ\n漢字: 超感ᴱ\n識別子: hi\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9335",
+      "detail": "hiperestezi → 超感ᴱᴴᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 超感ᴱᴴᴵ を hiperestezi に復元するための互換キー。現在の漢字割り当ては超感ᴱi。",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9335
+    },
+    {
+      "body": "超感ᴱi",
+      "kanji": "超感ᴱi",
+      "root": "hiperestezi",
+      "prefixes": [
+        "hiperestezi"
+      ],
+      "insertText": "hiperestezi",
+      "detail": "hiperestezi → 超感ᴱi (piv, F=1, 基本形)",
+      "documentation": "語根: hiperestezi\n入力: hiperestezi\n最終形: 超感ᴱi\n漢字: 超感ᴱi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9335",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 9335
     },
@@ -164462,7 +164686,7 @@
       ],
       "insertText": "stroboskop",
       "detail": "stroboskop → 闪ˢ镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: stroboskop\n入力: stroboskop\n最終形: 闪ˢ镜ˢᴷ\n漢字: 闪ˢ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:10065",
+      "documentation": "語根: stroboskop\n入力: stroboskop\n最終形: 闪ˢ镜ˢᴷ\n漢字: 闪ˢ镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10065",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -164470,18 +164694,34 @@
       "sourceLine": 10065
     },
     {
-      "body": "闪ˢ镜ˢᴷˢᴵ",
-      "kanji": "闪ˢ镜ˢᴷ",
+      "body": "闪ˢ镜ˢᴷi",
+      "kanji": "闪ˢ镜ˢᴷi",
       "root": "stroboskopi",
       "prefixes": [
         "stroboskopi"
       ],
       "insertText": "stroboskopi",
-      "detail": "stroboskopi → 闪ˢ镜ˢᴷˢᴵ (piv, F=1)",
-      "documentation": "語根: stroboskopi\n入力: stroboskopi\n最終形: 闪ˢ镜ˢᴷˢᴵ\n漢字: 闪ˢ镜ˢᴷ\n識別子: si\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:10066",
+      "detail": "stroboskopi → 闪ˢ镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: stroboskopi\n入力: stroboskopi\n最終形: 闪ˢ镜ˢᴷi\n漢字: 闪ˢ镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10066",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10066
+    },
+    {
+      "body": "闪ˢ镜ˢᴷˢᴵ",
+      "kanji": "闪ˢ镜ˢᴷˢᴵ",
+      "root": "stroboskopi",
+      "prefixes": [
+        "stroboskopi"
+      ],
+      "insertText": "stroboskopi",
+      "detail": "stroboskopi → 闪ˢ镜ˢᴷˢᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 闪ˢ镜ˢᴷˢᴵ を stroboskopi に復元するための互換キー。現在の漢字割り当ては闪ˢ镜ˢᴷi。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 10066
     },
@@ -164557,8 +164797,8 @@
         "ekvizet"
       ],
       "insertText": "ekvizet",
-      "detail": "ekvizet → 问荆 (pejvo, F=3, 基本形)",
-      "documentation": "語根: ekvizet\n入力: ekvizet\n最終形: 问荆\n漢字: 问荆\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7610",
+      "detail": "ekvizet → 问荆 (旧表記・逆変換専用)",
+      "documentation": "旧表記 问荆 を ekvizet に復元するための互換キー。現在の漢字割り当ては马ᴱ尾。",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -169902,7 +170142,7 @@
       ],
       "insertText": "ezofagoskop",
       "detail": "ezofagoskop → 食管镜ˢᴷ (piv, F=1, 基本形)",
-      "documentation": "語根: ezofagoskop\n入力: ezofagoskop\n最終形: 食管镜ˢᴷ\n漢字: 食管镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:9123",
+      "documentation": "語根: ezofagoskop\n入力: ezofagoskop\n最終形: 食管镜ˢᴷ\n漢字: 食管镜ˢᴷ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9123",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -169911,17 +170151,33 @@
     },
     {
       "body": "食管镜ˢᴷᴱᴵ",
-      "kanji": "食管镜ˢᴷ",
+      "kanji": "食管镜ˢᴷᴱᴵ",
       "root": "ezofagoskopi",
       "prefixes": [
         "ezofagoskopi"
       ],
       "insertText": "ezofagoskopi",
-      "detail": "ezofagoskopi → 食管镜ˢᴷᴱᴵ (piv, F=1)",
-      "documentation": "語根: ezofagoskopi\n入力: ezofagoskopi\n最終形: 食管镜ˢᴷᴱᴵ\n漢字: 食管镜ˢᴷ\n識別子: ei\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:9124",
+      "detail": "ezofagoskopi → 食管镜ˢᴷᴱᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 食管镜ˢᴷᴱᴵ を ezofagoskopi に復元するための互換キー。現在の漢字割り当ては食管镜ˢᴷi。",
       "priority": 0,
       "frequency": 1,
-      "base": false,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9124
+    },
+    {
+      "body": "食管镜ˢᴷi",
+      "kanji": "食管镜ˢᴷi",
+      "root": "ezofagoskopi",
+      "prefixes": [
+        "ezofagoskopi"
+      ],
+      "insertText": "ezofagoskopi",
+      "detail": "ezofagoskopi → 食管镜ˢᴷi (piv, F=1, 基本形)",
+      "documentation": "語根: ezofagoskopi\n入力: ezofagoskopi\n最終形: 食管镜ˢᴷi\n漢字: 食管镜ˢᴷi\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9124",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
       "type": "piv",
       "sourceLine": 9124
     },
@@ -170852,6 +171108,22 @@
       "base": false,
       "type": "piv",
       "sourceLine": 1454
+    },
+    {
+      "body": "马ᴱ尾",
+      "kanji": "马ᴱ尾",
+      "root": "ekvizet",
+      "prefixes": [
+        "ekvizet"
+      ],
+      "insertText": "ekvizet",
+      "detail": "ekvizet → 马ᴱ尾 (pejvo, F=3, 基本形)",
+      "documentation": "語根: ekvizet\n入力: ekvizet\n最終形: 马ᴱ尾\n漢字: 马ᴱ尾\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7610",
+      "priority": 0,
+      "frequency": 3,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7610
     },
     {
       "body": "马ᴴ",
