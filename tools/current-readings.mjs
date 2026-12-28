@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+const {changes, reassigned} = JSON.parse(readFileSync(new URL('../data/free114-20261229.json', import.meta.url), 'utf8'));
+// Only translate the previous bundled spelling or owner. Unrelated fixtures stay exact.
+export function currentBody(root, old) {
+  return changes[root]?.old === old ? changes[root].current : old;
+}
+export function currentOwner(body, root) {
+  return reassigned[body]?.previous === root ? reassigned[body].current : root;
+}
+export const restoredOwner = body => reassigned[body]?.current;
