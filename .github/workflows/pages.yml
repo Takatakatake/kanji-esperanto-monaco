@@ -197,6 +197,8 @@ jobs:
         run: node tools/test-logi-20261227-reverse.mjs
       - name: Verify inherited identifiers and complete-word readings
         run: node tools/test-heir-20261227-reverse.mjs
+      - name: Verify nine inherited component readings and prior labels
+        run: node tools/test-inherit9-20261228-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
