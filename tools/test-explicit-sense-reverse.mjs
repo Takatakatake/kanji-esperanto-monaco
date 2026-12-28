@@ -17,7 +17,7 @@ const byBody = rows => new Map(rows.map(row => [row.body, row]));
 const oldMap = byBody(plain), newMap = byBody(bundled);
 assert.equal(oldMap.size, plain.length);
 assert.equal(newMap.size, bundled.length);
-const bundledOnly = new Set(['软玉ᴺ', '异ᴵ丙基', '等ᴵ丙基', '异丙基', '等丙基', '反ᴬ中ᴺᴱ子ᴼ', '反ᴬ中子ᴺ', '反ᴬ质ᴹ', '反ᴬᴺ质ᴹ', '反ᴬᴺ中ᴺᴱ子ᴼ', '麻黄碱ᴵ', '伪ᴾ麻黄碱ᴵ', '无ᴬn气o生ᴮᴵ', '压ᴹᴺo计ᴹ', '鼻ᴿo角', 'a气候化', '蚁i盐ᴬ', '蚁i基ᴵ']);
+const bundledOnly = new Set(['软玉', '软玉ᴺ', '异ᴵ丙基', '等ᴵ丙基', '异丙基', '等丙基', '反ᴬ中ᴺᴱ子ᴼ', '反ᴬ中子ᴺ', '反ᴬ质ᴹ', '反ᴬᴺ质ᴹ', '反ᴬᴺ中ᴺᴱ子ᴼ', '麻黄碱ᴵ', '伪ᴾ麻黄碱ᴵ', '无ᴬn气o生ᴮᴵ', '压ᴹᴺo计ᴹ', '鼻ᴿo角', 'a气候化', '蚁i盐ᴬ', '蚁i基ᴵ']);
 assert.equal(bundled.length, plain.length + bundledOnly.size);
 assert.deepEqual(bundled.filter(row => !bundledOnly.has(row.body)), plain);
 for (const body of bundledOnly) {
@@ -31,7 +31,7 @@ assert.deepEqual(newMap.get('肾ᴺ炎ᵀ'), oldMap.get('肾ᴺ炎ᵀ'));
 assert.equal(newMap.get('肾ᴺ炎ᵀ').root, 'nefrit');
 assert.equal(newMap.get('招').root, 'invit');
 assert.equal(newMap.get('邀').root, 'invit');
-assert.equal(newMap.has('软玉'), false);
+assert.equal(newMap.get('软玉').root, 'nefrit');
 assert.equal(oldMap.has('软玉ᴺ'), false);
 assert.equal(JSON.stringify(source), before);
 assert.equal(source.items.some(row => row.body === '软玉ᴺ'), false);
@@ -51,7 +51,7 @@ assert.throws(() => parseBundledSenseOption(['--other']), /Unknown option/);
 for (const edit of [
   row => { row.edition = 'legacy'; },
   row => { row.selection = 'automatic'; },
-  row => { row.display = '软玉'; },
+  row => { row.display = '软玉ᴺ'; },
   row => { row.root = 'molgem'; },
   row => { row.default_display = '软玉ᴺ'; },
   row => { row.reserved_bare = '玉'; }

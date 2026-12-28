@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11333,
+    "itemCount": 11368,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -5991,30 +5991,30 @@
     },
     {
       "body": "代ᴾ",
-      "kanji": "代ᴾ",
-      "root": "pronom",
-      "prefixes": [
-        "pronom"
-      ],
-      "insertText": "pronom",
-      "detail": "pronom → 代ᴾ (旧表記・逆変換専用)",
-      "documentation": "旧表記 代ᴾ を pronom に復元するための互換キー。現在の漢字割り当ては代名。",
-      "priority": 0,
-      "frequency": 6,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 105
-    },
-    {
-      "body": "代ᴾᴷ",
       "kanji": "代",
       "root": "prokur",
       "prefixes": [
         "prokur"
       ],
       "insertText": "prokur",
-      "detail": "prokur → 代ᴾᴷ (pejvo, F=3)",
-      "documentation": "語根: prokur\n入力: prokur\n最終形: 代ᴾᴷ\n漢字: 代\n識別子: pk\n型: pejvo\nF(汎用性): 3\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:108",
+      "detail": "prokur → 代ᴾ (pejvo, F=3)",
+      "documentation": "語根: prokur\n入力: prokur\n最終形: 代ᴾ\n漢字: 代\n識別子: p\n型: pejvo\nF(汎用性): 3\nグループ数: 6\n基本形: no\n出典: _identifier_sidecar.tsv:108",
+      "priority": 0,
+      "frequency": 3,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 108
+    },
+    {
+      "body": "代ᴾᴷ",
+      "kanji": "代ᴾᴷ",
+      "root": "prokur",
+      "prefixes": [
+        "prokur"
+      ],
+      "insertText": "prokur",
+      "detail": "prokur → 代ᴾᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 代ᴾᴷ を prokur に復元するための互換キー。現在の漢字割り当ては代ᴾ。",
       "priority": 0,
       "frequency": 3,
       "base": false,
@@ -13438,7 +13438,7 @@
       ],
       "insertText": "blastocer",
       "detail": "blastocer → 兽ᴮˢ (旧表記・逆変換専用)",
-      "documentation": "旧表記 兽ᴮˢ を blastocer に復元するための互換キー。現在の漢字割り当ては鹿ᴮᴸ。",
+      "documentation": "旧表記 兽ᴮˢ を blastocer に復元するための互換キー。現在の漢字割り当ては鹿ᴮ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -13479,19 +13479,19 @@
     },
     {
       "body": "兽ᴰ",
-      "kanji": "兽ᴰ",
-      "root": "ding",
+      "kanji": "兽",
+      "root": "dazipod",
       "prefixes": [
-        "ding"
+        "dazipod"
       ],
-      "insertText": "ding",
-      "detail": "ding → 兽ᴰ (旧表記・逆変換専用)",
-      "documentation": "旧表記 兽ᴰ を ding に復元するための互換キー。現在の漢字割り当ては犬ᴰᴺ。",
+      "insertText": "dazipod",
+      "detail": "dazipod → 兽ᴰ (piv, F=1)",
+      "documentation": "語根: dazipod\n入力: dazipod\n最終形: 兽ᴰ\n漢字: 兽\n識別子: d\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1490",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 1457
+      "sourceLine": 1490
     },
     {
       "body": "兽ᴰᴬ",
@@ -13559,14 +13559,14 @@
     },
     {
       "body": "兽ᴰᶻ",
-      "kanji": "兽",
+      "kanji": "兽ᴰᶻ",
       "root": "dazipod",
       "prefixes": [
         "dazipod"
       ],
       "insertText": "dazipod",
-      "detail": "dazipod → 兽ᴰᶻ (piv, F=1)",
-      "documentation": "語根: dazipod\n入力: dazipod\n最終形: 兽ᴰᶻ\n漢字: 兽\n識別子: dz\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1490",
+      "detail": "dazipod → 兽ᴰᶻ (旧表記・逆変換専用)",
+      "documentation": "旧表記 兽ᴰᶻ を dazipod に復元するための互換キー。現在の漢字割り当ては兽ᴰ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -13575,30 +13575,30 @@
     },
     {
       "body": "兽ᴱ",
-      "kanji": "兽ᴱ",
-      "root": "ekv",
-      "prefixes": [
-        "ekv"
-      ],
-      "insertText": "ekv",
-      "detail": "ekv → 兽ᴱ (旧表記・逆変換専用)",
-      "documentation": "旧表記 兽ᴱ を ekv に復元するための互換キー。現在の漢字割り当ては马ᴱ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 1454
-    },
-    {
-      "body": "兽ᴱᴰ",
       "kanji": "兽",
       "root": "ekidn",
       "prefixes": [
         "ekidn"
       ],
       "insertText": "ekidn",
-      "detail": "ekidn → 兽ᴱᴰ (piv, F=1)",
-      "documentation": "語根: ekidn\n入力: ekidn\n最終形: 兽ᴱᴰ\n漢字: 兽\n識別子: ed\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1466",
+      "detail": "ekidn → 兽ᴱ (piv, F=1)",
+      "documentation": "語根: ekidn\n入力: ekidn\n最終形: 兽ᴱ\n漢字: 兽\n識別子: e\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1466",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1466
+    },
+    {
+      "body": "兽ᴱᴰ",
+      "kanji": "兽ᴱᴰ",
+      "root": "ekidn",
+      "prefixes": [
+        "ekidn"
+      ],
+      "insertText": "ekidn",
+      "detail": "ekidn → 兽ᴱᴰ (旧表記・逆変換専用)",
+      "documentation": "旧表記 兽ᴱᴰ を ekidn に復元するための互換キー。現在の漢字割り当ては兽ᴱ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -13655,19 +13655,19 @@
     },
     {
       "body": "兽ᴳ",
-      "kanji": "兽ᴳ",
-      "root": "gau^r",
+      "kanji": "兽",
+      "root": "genot",
       "prefixes": [
-        "gauxr"
+        "genot"
       ],
-      "insertText": "gauxr",
-      "detail": "gau^r → 兽ᴳ (旧表記・逆変換専用)",
-      "documentation": "旧表記 兽ᴳ を gau^r に復元するための互換キー。現在の漢字割り当ては牛ᴳ。",
+      "insertText": "genot",
+      "detail": "genot → 兽ᴳ (pejvo, F=1)",
+      "documentation": "語根: genot\n入力: genot\n最終形: 兽ᴳ\n漢字: 兽\n識別子: g\n型: pejvo\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1448",
       "priority": 0,
       "frequency": 1,
       "base": false,
-      "type": "piv",
-      "sourceLine": 1458
+      "type": "pejvo",
+      "sourceLine": 1448
     },
     {
       "body": "兽ᴳᴸ",
@@ -13703,14 +13703,14 @@
     },
     {
       "body": "兽ᴳᴺ",
-      "kanji": "兽",
+      "kanji": "兽ᴳᴺ",
       "root": "genot",
       "prefixes": [
         "genot"
       ],
       "insertText": "genot",
-      "detail": "genot → 兽ᴳᴺ (pejvo, F=1)",
-      "documentation": "語根: genot\n入力: genot\n最終形: 兽ᴳᴺ\n漢字: 兽\n識別子: gn\n型: pejvo\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1448",
+      "detail": "genot → 兽ᴳᴺ (旧表記・逆変換専用)",
+      "documentation": "旧表記 兽ᴳᴺ を genot に復元するための互換キー。現在の漢字割り当ては兽ᴳ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -13847,30 +13847,30 @@
     },
     {
       "body": "兽ᴷ",
-      "kanji": "兽ᴷ",
-      "root": "kiang",
-      "prefixes": [
-        "kiang"
-      ],
-      "insertText": "kiang",
-      "detail": "kiang → 兽ᴷ (旧表記・逆変換専用)",
-      "documentation": "旧表記 兽ᴷ を kiang に復元するための互換キー。現在の漢字割り当ては驴ᴷ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 1468
-    },
-    {
-      "body": "兽ᴷᴰ",
       "kanji": "兽",
       "root": "koendu",
       "prefixes": [
         "koendu"
       ],
       "insertText": "koendu",
-      "detail": "koendu → 兽ᴷᴰ (piv, F=1)",
-      "documentation": "語根: koendu\n入力: koendu\n最終形: 兽ᴷᴰ\n漢字: 兽\n識別子: kd\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1481",
+      "detail": "koendu → 兽ᴷ (piv, F=1)",
+      "documentation": "語根: koendu\n入力: koendu\n最終形: 兽ᴷ\n漢字: 兽\n識別子: k\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1481",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1481
+    },
+    {
+      "body": "兽ᴷᴰ",
+      "kanji": "兽ᴷᴰ",
+      "root": "koendu",
+      "prefixes": [
+        "koendu"
+      ],
+      "insertText": "koendu",
+      "detail": "koendu → 兽ᴷᴰ (旧表記・逆変換専用)",
+      "documentation": "旧表記 兽ᴷᴰ を koendu に復元するための互換キー。現在の漢字割り当ては兽ᴷ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -14007,19 +14007,19 @@
     },
     {
       "body": "兽ᴹ",
-      "kanji": "兽ᴹ",
-      "root": "mirmekofag",
+      "kanji": "兽",
+      "root": "marmoz",
       "prefixes": [
-        "mirmekofag"
+        "marmoz"
       ],
-      "insertText": "mirmekofag",
-      "detail": "mirmekofag → 兽ᴹ (旧表記・逆変換専用)",
-      "documentation": "旧表記 兽ᴹ を mirmekofag に復元するための互換キー。現在の漢字割り当ては蚁吞。",
+      "insertText": "marmoz",
+      "detail": "marmoz → 兽ᴹ (piv, F=1)",
+      "documentation": "語根: marmoz\n入力: marmoz\n最終形: 兽ᴹ\n漢字: 兽\n識別子: m\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1483",
       "priority": 0,
       "frequency": 1,
-      "base": true,
-      "type": "pejvo",
-      "sourceLine": 1444
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1483
     },
     {
       "body": "兽ᴹᴬ",
@@ -14071,14 +14071,14 @@
     },
     {
       "body": "兽ᴹᴿ",
-      "kanji": "兽",
+      "kanji": "兽ᴹᴿ",
       "root": "marmoz",
       "prefixes": [
         "marmoz"
       ],
       "insertText": "marmoz",
-      "detail": "marmoz → 兽ᴹᴿ (piv, F=1)",
-      "documentation": "語根: marmoz\n入力: marmoz\n最終形: 兽ᴹᴿ\n漢字: 兽\n識別子: mr\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1483",
+      "detail": "marmoz → 兽ᴹᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 兽ᴹᴿ を marmoz に復元するための互換キー。現在の漢字割り当ては兽ᴹ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -14167,19 +14167,19 @@
     },
     {
       "body": "兽ᴼ",
-      "kanji": "兽ᴼ",
-      "root": "otari",
+      "kanji": "兽",
+      "root": "okapi",
       "prefixes": [
-        "otari"
+        "okapi"
       ],
-      "insertText": "otari",
-      "detail": "otari → 兽ᴼ (旧表記・逆変換専用)",
-      "documentation": "旧表記 兽ᴼ を otari に復元するための互換キー。現在の漢字割り当ては海狮。",
+      "insertText": "okapi",
+      "detail": "okapi → 兽ᴼ (piv, F=1)",
+      "documentation": "語根: okapi\n入力: okapi\n最終形: 兽ᴼ\n漢字: 兽\n識別子: o\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1470",
       "priority": 0,
       "frequency": 1,
-      "base": true,
-      "type": "pejvo",
-      "sourceLine": 1443
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1470
     },
     {
       "body": "兽ᴼᶜ",
@@ -14215,14 +14215,14 @@
     },
     {
       "body": "兽ᴼᴷ",
-      "kanji": "兽",
+      "kanji": "兽ᴼᴷ",
       "root": "okapi",
       "prefixes": [
         "okapi"
       ],
       "insertText": "okapi",
-      "detail": "okapi → 兽ᴼᴷ (piv, F=1)",
-      "documentation": "語根: okapi\n入力: okapi\n最終形: 兽ᴼᴷ\n漢字: 兽\n識別子: ok\n型: piv\nF(汎用性): 1\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1470",
+      "detail": "okapi → 兽ᴼᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 兽ᴼᴷ を okapi に復元するための互換キー。現在の漢字割り当ては兽ᴼ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -14263,19 +14263,19 @@
     },
     {
       "body": "兽ᴾ",
-      "kanji": "兽ᴾ",
-      "root": "pudu",
+      "kanji": "兽",
+      "root": "procion",
       "prefixes": [
-        "pudu"
+        "procion"
       ],
-      "insertText": "pudu",
-      "detail": "pudu → 兽ᴾ (旧表記・逆変換専用)",
-      "documentation": "旧表記 兽ᴾ を pudu に復元するための互換キー。現在の漢字割り当ては鹿ᴾ。",
+      "insertText": "procion",
+      "detail": "procion → 兽ᴾ (piv, F=2)",
+      "documentation": "語根: procion\n入力: procion\n最終形: 兽ᴾ\n漢字: 兽\n識別子: p\n型: piv\nF(汎用性): 2\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1489",
       "priority": 0,
-      "frequency": 1,
+      "frequency": 2,
       "base": false,
       "type": "piv",
-      "sourceLine": 1461
+      "sourceLine": 1489
     },
     {
       "body": "兽ᴾᴷ",
@@ -14286,7 +14286,7 @@
       ],
       "insertText": "pakiderm",
       "detail": "pakiderm → 兽ᴾᴷ (旧表記・逆変換専用)",
-      "documentation": "旧表記 兽ᴾᴷ を pakiderm に復元するための互換キー。現在の漢字割り当ては厚皮。",
+      "documentation": "旧表記 兽ᴾᴷ を pakiderm に復元するための互換キー。現在の漢字割り当ては厚皮ᴰ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -14311,14 +14311,14 @@
     },
     {
       "body": "兽ᴾᴿ",
-      "kanji": "兽",
+      "kanji": "兽ᴾᴿ",
       "root": "procion",
       "prefixes": [
         "procion"
       ],
       "insertText": "procion",
-      "detail": "procion → 兽ᴾᴿ (piv, F=2)",
-      "documentation": "語根: procion\n入力: procion\n最終形: 兽ᴾᴿ\n漢字: 兽\n識別子: pr\n型: piv\nF(汎用性): 2\nグループ数: 32\n基本形: no\n出典: _identifier_sidecar.tsv:1489",
+      "detail": "procion → 兽ᴾᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 兽ᴾᴿ を procion に復元するための互換キー。現在の漢字割り当ては兽ᴾ。",
       "priority": 0,
       "frequency": 2,
       "base": false,
@@ -14694,6 +14694,54 @@
       "sourceLine": 111
     },
     {
+      "body": "内ᴱᴰ分泌",
+      "kanji": "内ᴱᴰ分泌",
+      "root": "endokrin",
+      "prefixes": [
+        "endokrin"
+      ],
+      "insertText": "endokrin",
+      "detail": "endokrin → 内ᴱᴰ分泌 (pejvo, F=5, 基本形)",
+      "documentation": "語根: endokrin\n入力: endokrin\n最終形: 内ᴱᴰ分泌\n漢字: 内ᴱᴰ分泌\n識別子: なし\n型: pejvo\nF(汎用性): 5\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6693",
+      "priority": 0,
+      "frequency": 5,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 6693
+    },
+    {
+      "body": "内ᴱᴰ分泌学ᴸᴳ",
+      "kanji": "内ᴱᴰ分泌学ᴸᴳ",
+      "root": "endokrinologi",
+      "prefixes": [
+        "endokrinologi"
+      ],
+      "insertText": "endokrinologi",
+      "detail": "endokrinologi → 内ᴱᴰ分泌学ᴸᴳ (piv, F=1, 基本形)",
+      "documentation": "語根: endokrinologi\n入力: endokrinologi\n最終形: 内ᴱᴰ分泌学ᴸᴳ\n漢字: 内ᴱᴰ分泌学ᴸᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9077",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9077
+    },
+    {
+      "body": "内ᴱᴰ分泌学家",
+      "kanji": "内ᴱᴰ分泌学家",
+      "root": "endokrinolog",
+      "prefixes": [
+        "endokrinolog"
+      ],
+      "insertText": "endokrinolog",
+      "detail": "endokrinolog → 内ᴱᴰ分泌学家 (piv, F=1, 基本形)",
+      "documentation": "語根: endokrinolog\n入力: endokrinolog\n最終形: 内ᴱᴰ分泌学家\n漢字: 内ᴱᴰ分泌学家\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10378",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10378
+    },
+    {
       "body": "内ᴱᴰ形ᴹᴵ",
       "kanji": "内ᴱᴰ形ᴹᴵ",
       "root": "endomorfi",
@@ -14957,8 +15005,8 @@
         "endokrin"
       ],
       "insertText": "endokrin",
-      "detail": "endokrin → 内分泌 (pejvo, F=5, 基本形)",
-      "documentation": "語根: endokrin\n入力: endokrin\n最終形: 内分泌\n漢字: 内分泌\n識別子: なし\n型: pejvo\nF(汎用性): 5\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6693",
+      "detail": "endokrin → 内分泌 (旧表記・逆変換専用)",
+      "documentation": "旧表記 内分泌 を endokrin に復元するための互換キー。現在の漢字割り当ては内ᴱᴰ分泌。",
       "priority": 0,
       "frequency": 5,
       "base": true,
@@ -14973,8 +15021,8 @@
         "endokrinologi"
       ],
       "insertText": "endokrinologi",
-      "detail": "endokrinologi → 内分泌学ᴸᴳ (piv, F=1, 基本形)",
-      "documentation": "語根: endokrinologi\n入力: endokrinologi\n最終形: 内分泌学ᴸᴳ\n漢字: 内分泌学ᴸᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9077",
+      "detail": "endokrinologi → 内分泌学ᴸᴳ (旧表記・逆変換専用)",
+      "documentation": "旧表記 内分泌学ᴸᴳ を endokrinologi に復元するための互換キー。現在の漢字割り当ては内ᴱᴰ分泌学ᴸᴳ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -14989,8 +15037,8 @@
         "endokrinolog"
       ],
       "insertText": "endokrinolog",
-      "detail": "endokrinolog → 内分泌学家 (piv, F=1, 基本形)",
-      "documentation": "語根: endokrinolog\n入力: endokrinolog\n最終形: 内分泌学家\n漢字: 内分泌学家\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10378",
+      "detail": "endokrinolog → 内分泌学家 (旧表記・逆変換専用)",
+      "documentation": "旧表記 内分泌学家 を endokrinolog に復元するための互換キー。現在の漢字割り当ては内ᴱᴰ分泌学家。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -21511,30 +21559,30 @@
     },
     {
       "body": "千ᴷ",
-      "kanji": "千ᴷ",
-      "root": "kilometr",
-      "prefixes": [
-        "kilometr"
-      ],
-      "insertText": "kilometr",
-      "detail": "kilometr → 千ᴷ (旧表記・逆変換専用)",
-      "documentation": "旧表記 千ᴷ を kilometr に復元するための互換キー。現在の漢字割り当ては千ᴷᴵ米。",
-      "priority": 0,
-      "frequency": 0,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 136
-    },
-    {
-      "body": "千ᴷᴵ",
       "kanji": "千",
       "root": "kilo",
       "prefixes": [
         "kilo"
       ],
       "insertText": "kilo",
-      "detail": "kilo → 千ᴷᴵ (pejvo, F=9)",
-      "documentation": "語根: kilo\n入力: kilo\n最終形: 千ᴷᴵ\n漢字: 千\n識別子: ki\n型: pejvo\nF(汎用性): 9\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:137",
+      "detail": "kilo → 千ᴷ (pejvo, F=9)",
+      "documentation": "語根: kilo\n入力: kilo\n最終形: 千ᴷ\n漢字: 千\n識別子: k\n型: pejvo\nF(汎用性): 9\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:137",
+      "priority": 0,
+      "frequency": 9,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 137
+    },
+    {
+      "body": "千ᴷᴵ",
+      "kanji": "千ᴷᴵ",
+      "root": "kilo",
+      "prefixes": [
+        "kilo"
+      ],
+      "insertText": "kilo",
+      "detail": "kilo → 千ᴷᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 千ᴷᴵ を kilo に復元するための互換キー。現在の漢字割り当ては千ᴷ。",
       "priority": 0,
       "frequency": 9,
       "base": false,
@@ -21549,8 +21597,8 @@
         "kilobit"
       ],
       "insertText": "kilobit",
-      "detail": "kilobit → 千ᴷᴵ位ᴮ (piv, F=1, 基本形)",
-      "documentation": "語根: kilobit\n入力: kilobit\n最終形: 千ᴷᴵ位ᴮ\n漢字: 千ᴷᴵ位ᴮ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9459",
+      "detail": "kilobit → 千ᴷᴵ位ᴮ (旧表記・逆変換専用)",
+      "documentation": "旧表記 千ᴷᴵ位ᴮ を kilobit に復元するための互換キー。現在の漢字割り当ては千ᴷ位ᴮ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -21565,8 +21613,8 @@
         "kilogram"
       ],
       "insertText": "kilogram",
-      "detail": "kilogram → 千ᴷᴵ克 (piv, F=1, 基本形)",
-      "documentation": "語根: kilogram\n入力: kilogram\n最終形: 千ᴷᴵ克\n漢字: 千ᴷᴵ克\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10287",
+      "detail": "kilogram → 千ᴷᴵ克 (旧表記・逆変換専用)",
+      "documentation": "旧表記 千ᴷᴵ克 を kilogram に復元するための互換キー。現在の漢字割り当ては千ᴷ克。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -21581,8 +21629,8 @@
         "kilolitr"
       ],
       "insertText": "kilolitr",
-      "detail": "kilolitr → 千ᴷᴵ升 (piv, F=1, 基本形)",
-      "documentation": "語根: kilolitr\n入力: kilolitr\n最終形: 千ᴷᴵ升\n漢字: 千ᴷᴵ升\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9461",
+      "detail": "kilolitr → 千ᴷᴵ升 (旧表記・逆変換専用)",
+      "documentation": "旧表記 千ᴷᴵ升 を kilolitr に復元するための互換キー。現在の漢字割り当ては千ᴷ升。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -21597,8 +21645,8 @@
         "kilobajt"
       ],
       "insertText": "kilobajt",
-      "detail": "kilobajt → 千ᴷᴵ字节 (piv, F=1, 基本形)",
-      "documentation": "語根: kilobajt\n入力: kilobajt\n最終形: 千ᴷᴵ字节\n漢字: 千ᴷᴵ字节\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9458",
+      "detail": "kilobajt → 千ᴷᴵ字节 (旧表記・逆変換専用)",
+      "documentation": "旧表記 千ᴷᴵ字节 を kilobajt に復元するための互換キー。現在の漢字割り当ては千ᴷ字节。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -21613,8 +21661,8 @@
         "kilocikl"
       ],
       "insertText": "kilocikl",
-      "detail": "kilocikl → 千ᴷᴵ环ᶜ (piv, F=1, 基本形)",
-      "documentation": "語根: kilocikl\n入力: kilocikl\n最終形: 千ᴷᴵ环ᶜ\n漢字: 千ᴷᴵ环ᶜ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9460",
+      "detail": "kilocikl → 千ᴷᴵ环ᶜ (旧表記・逆変換専用)",
+      "documentation": "旧表記 千ᴷᴵ环ᶜ を kilocikl に復元するための互換キー。現在の漢字割り当ては千ᴷ环ᶜ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -21629,8 +21677,8 @@
         "kilovat"
       ],
       "insertText": "kilovat",
-      "detail": "kilovat → 千ᴷᴵ瓦ⱽ (piv, F=1, 基本形)",
-      "documentation": "語根: kilovat\n入力: kilovat\n最終形: 千ᴷᴵ瓦ⱽ\n漢字: 千ᴷᴵ瓦ⱽ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10288",
+      "detail": "kilovat → 千ᴷᴵ瓦ⱽ (旧表記・逆変換専用)",
+      "documentation": "旧表記 千ᴷᴵ瓦ⱽ を kilovat に復元するための互換キー。現在の漢字割り当ては千ᴷ瓦ⱽ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -21645,8 +21693,8 @@
         "kilometr"
       ],
       "insertText": "kilometr",
-      "detail": "kilometr → 千ᴷᴵ米 (basic, F=0, 基本形)",
-      "documentation": "語根: kilometr\n入力: kilometr\n最終形: 千ᴷᴵ米\n漢字: 千ᴷᴵ米\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:136",
+      "detail": "kilometr → 千ᴷᴵ米 (旧表記・逆変換専用)",
+      "documentation": "旧表記 千ᴷᴵ米 を kilometr に復元するための互換キー。現在の漢字割り当ては千ᴷ米。",
       "priority": 0,
       "frequency": 0,
       "base": true,
@@ -21661,8 +21709,136 @@
         "kilopod"
       ],
       "insertText": "kilopod",
-      "detail": "kilopod → 千ᴷᴵ足ᴾᴼ (piv, F=1, 基本形)",
-      "documentation": "語根: kilopod\n入力: kilopod\n最終形: 千ᴷᴵ足ᴾᴼ\n漢字: 千ᴷᴵ足ᴾᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9462",
+      "detail": "kilopod → 千ᴷᴵ足ᴾᴼ (旧表記・逆変換専用)",
+      "documentation": "旧表記 千ᴷᴵ足ᴾᴼ を kilopod に復元するための互換キー。現在の漢字割り当ては千ᴷ足ᴾᴼ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9462
+    },
+    {
+      "body": "千ᴷ位ᴮ",
+      "kanji": "千ᴷ位ᴮ",
+      "root": "kilobit",
+      "prefixes": [
+        "kilobit"
+      ],
+      "insertText": "kilobit",
+      "detail": "kilobit → 千ᴷ位ᴮ (piv, F=1, 基本形)",
+      "documentation": "語根: kilobit\n入力: kilobit\n最終形: 千ᴷ位ᴮ\n漢字: 千ᴷ位ᴮ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9459",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9459
+    },
+    {
+      "body": "千ᴷ克",
+      "kanji": "千ᴷ克",
+      "root": "kilogram",
+      "prefixes": [
+        "kilogram"
+      ],
+      "insertText": "kilogram",
+      "detail": "kilogram → 千ᴷ克 (piv, F=1, 基本形)",
+      "documentation": "語根: kilogram\n入力: kilogram\n最終形: 千ᴷ克\n漢字: 千ᴷ克\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10287",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10287
+    },
+    {
+      "body": "千ᴷ升",
+      "kanji": "千ᴷ升",
+      "root": "kilolitr",
+      "prefixes": [
+        "kilolitr"
+      ],
+      "insertText": "kilolitr",
+      "detail": "kilolitr → 千ᴷ升 (piv, F=1, 基本形)",
+      "documentation": "語根: kilolitr\n入力: kilolitr\n最終形: 千ᴷ升\n漢字: 千ᴷ升\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9461",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9461
+    },
+    {
+      "body": "千ᴷ字节",
+      "kanji": "千ᴷ字节",
+      "root": "kilobajt",
+      "prefixes": [
+        "kilobajt"
+      ],
+      "insertText": "kilobajt",
+      "detail": "kilobajt → 千ᴷ字节 (piv, F=1, 基本形)",
+      "documentation": "語根: kilobajt\n入力: kilobajt\n最終形: 千ᴷ字节\n漢字: 千ᴷ字节\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9458",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9458
+    },
+    {
+      "body": "千ᴷ环ᶜ",
+      "kanji": "千ᴷ环ᶜ",
+      "root": "kilocikl",
+      "prefixes": [
+        "kilocikl"
+      ],
+      "insertText": "kilocikl",
+      "detail": "kilocikl → 千ᴷ环ᶜ (piv, F=1, 基本形)",
+      "documentation": "語根: kilocikl\n入力: kilocikl\n最終形: 千ᴷ环ᶜ\n漢字: 千ᴷ环ᶜ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9460",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9460
+    },
+    {
+      "body": "千ᴷ瓦ⱽ",
+      "kanji": "千ᴷ瓦ⱽ",
+      "root": "kilovat",
+      "prefixes": [
+        "kilovat"
+      ],
+      "insertText": "kilovat",
+      "detail": "kilovat → 千ᴷ瓦ⱽ (piv, F=1, 基本形)",
+      "documentation": "語根: kilovat\n入力: kilovat\n最終形: 千ᴷ瓦ⱽ\n漢字: 千ᴷ瓦ⱽ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10288",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10288
+    },
+    {
+      "body": "千ᴷ米",
+      "kanji": "千ᴷ米",
+      "root": "kilometr",
+      "prefixes": [
+        "kilometr"
+      ],
+      "insertText": "kilometr",
+      "detail": "kilometr → 千ᴷ米 (basic, F=0, 基本形)",
+      "documentation": "語根: kilometr\n入力: kilometr\n最終形: 千ᴷ米\n漢字: 千ᴷ米\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:136",
+      "priority": 0,
+      "frequency": 0,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 136
+    },
+    {
+      "body": "千ᴷ足ᴾᴼ",
+      "kanji": "千ᴷ足ᴾᴼ",
+      "root": "kilopod",
+      "prefixes": [
+        "kilopod"
+      ],
+      "insertText": "kilopod",
+      "detail": "kilopod → 千ᴷ足ᴾᴼ (piv, F=1, 基本形)",
+      "documentation": "語根: kilopod\n入力: kilopod\n最終形: 千ᴷ足ᴾᴼ\n漢字: 千ᴷ足ᴾᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9462",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -24461,8 +24637,24 @@
         "pakiderm"
       ],
       "insertText": "pakiderm",
-      "detail": "pakiderm → 厚皮 (pejvo, F=1, 基本形)",
-      "documentation": "語根: pakiderm\n入力: pakiderm\n最終形: 厚皮\n漢字: 厚皮\n識別子: なし\n型: pejvo\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:1451",
+      "detail": "pakiderm → 厚皮 (旧表記・逆変換専用)",
+      "documentation": "旧表記 厚皮 を pakiderm に復元するための互換キー。現在の漢字割り当ては厚皮ᴰ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 1451
+    },
+    {
+      "body": "厚皮ᴰ",
+      "kanji": "厚皮ᴰ",
+      "root": "pakiderm",
+      "prefixes": [
+        "pakiderm"
+      ],
+      "insertText": "pakiderm",
+      "detail": "pakiderm → 厚皮ᴰ (pejvo, F=1, 基本形)",
+      "documentation": "語根: pakiderm\n入力: pakiderm\n最終形: 厚皮ᴰ\n漢字: 厚皮ᴰ\n識別子: なし\n型: pejvo\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:1451",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -24478,7 +24670,7 @@
       ],
       "insertText": "pakiderm",
       "detail": "pakiderm → 厚皮ᴾᴷ (旧表記・逆変換専用)",
-      "documentation": "旧表記 厚皮ᴾᴷ を pakiderm に復元するための互換キー。現在の漢字割り当ては厚皮。",
+      "documentation": "旧表記 厚皮ᴾᴷ を pakiderm に復元するための互換キー。現在の漢字割り当ては厚皮ᴰ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -36775,30 +36967,30 @@
     },
     {
       "body": "声ᶠ",
-      "kanji": "声ᶠ",
-      "root": "fonograf",
-      "prefixes": [
-        "fonograf"
-      ],
-      "insertText": "fonograf",
-      "detail": "fonograf → 声ᶠ (旧表記・逆変換専用)",
-      "documentation": "旧表記 声ᶠ を fonograf に復元するための互換キー。現在の漢字割り当ては声ᶠᴼ记ᴳ。",
-      "priority": 0,
-      "frequency": 0,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 1354
-    },
-    {
-      "body": "声ᶠᴵ",
       "kanji": "声",
       "root": "foni",
       "prefixes": [
         "foni"
       ],
       "insertText": "foni",
-      "detail": "foni → 声ᶠᴵ (pejvo, F=2)",
-      "documentation": "語根: foni\n入力: foni\n最終形: 声ᶠᴵ\n漢字: 声\n識別子: fi\n型: pejvo\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1355",
+      "detail": "foni → 声ᶠ (pejvo, F=2)",
+      "documentation": "語根: foni\n入力: foni\n最終形: 声ᶠ\n漢字: 声\n識別子: f\n型: pejvo\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1355",
+      "priority": 0,
+      "frequency": 2,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 1355
+    },
+    {
+      "body": "声ᶠᴵ",
+      "kanji": "声ᶠᴵ",
+      "root": "foni",
+      "prefixes": [
+        "foni"
+      ],
+      "insertText": "foni",
+      "detail": "foni → 声ᶠᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 声ᶠᴵ を foni に復元するための互換キー。現在の漢字割り当ては声ᶠ。",
       "priority": 0,
       "frequency": 2,
       "base": false,
@@ -39783,30 +39975,30 @@
     },
     {
       "body": "女ᶠ",
-      "kanji": "女ᶠ",
-      "root": "feminism",
-      "prefixes": [
-        "feminism"
-      ],
-      "insertText": "feminism",
-      "detail": "feminism → 女ᶠ (旧表記・逆変換専用)",
-      "documentation": "旧表記 女ᶠ を feminism に復元するための互換キー。現在の漢字割り当ては女ᶠᴱ主义。",
-      "priority": 0,
-      "frequency": 0,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 239
-    },
-    {
-      "body": "女ᶠᴱ",
       "kanji": "女",
       "root": "femin",
       "prefixes": [
         "femin"
       ],
       "insertText": "femin",
-      "detail": "femin → 女ᶠᴱ (pejvo, F=4)",
-      "documentation": "語根: femin\n入力: femin\n最終形: 女ᶠᴱ\n漢字: 女\n識別子: fe\n型: pejvo\nF(汎用性): 4\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:241",
+      "detail": "femin → 女ᶠ (pejvo, F=4)",
+      "documentation": "語根: femin\n入力: femin\n最終形: 女ᶠ\n漢字: 女\n識別子: f\n型: pejvo\nF(汎用性): 4\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:241",
+      "priority": 0,
+      "frequency": 4,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 241
+    },
+    {
+      "body": "女ᶠᴱ",
+      "kanji": "女ᶠᴱ",
+      "root": "femin",
+      "prefixes": [
+        "femin"
+      ],
+      "insertText": "femin",
+      "detail": "femin → 女ᶠᴱ (旧表記・逆変換専用)",
+      "documentation": "旧表記 女ᶠᴱ を femin に復元するための互換キー。現在の漢字割り当ては女ᶠ。",
       "priority": 0,
       "frequency": 4,
       "base": false,
@@ -39821,8 +40013,8 @@
         "feminism"
       ],
       "insertText": "feminism",
-      "detail": "feminism → 女ᶠᴱ主义 (basic, F=0, 基本形)",
-      "documentation": "語根: feminism\n入力: feminism\n最終形: 女ᶠᴱ主义\n漢字: 女ᶠᴱ主义\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:239",
+      "detail": "feminism → 女ᶠᴱ主义 (旧表記・逆変換専用)",
+      "documentation": "旧表記 女ᶠᴱ主义 を feminism に復元するための互換キー。現在の漢字割り当ては女ᶠ主义。",
       "priority": 0,
       "frequency": 0,
       "base": true,
@@ -39837,8 +40029,40 @@
         "feminist"
       ],
       "insertText": "feminist",
-      "detail": "feminist → 女ᶠᴱ家 (piv, F=1, 基本形)",
-      "documentation": "語根: feminist\n入力: feminist\n最終形: 女ᶠᴱ家\n漢字: 女ᶠᴱ家\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9131",
+      "detail": "feminist → 女ᶠᴱ家 (旧表記・逆変換専用)",
+      "documentation": "旧表記 女ᶠᴱ家 を feminist に復元するための互換キー。現在の漢字割り当ては女ᶠ家。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9131
+    },
+    {
+      "body": "女ᶠ主义",
+      "kanji": "女ᶠ主义",
+      "root": "feminism",
+      "prefixes": [
+        "feminism"
+      ],
+      "insertText": "feminism",
+      "detail": "feminism → 女ᶠ主义 (basic, F=0, 基本形)",
+      "documentation": "語根: feminism\n入力: feminism\n最終形: 女ᶠ主义\n漢字: 女ᶠ主义\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:239",
+      "priority": 0,
+      "frequency": 0,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 239
+    },
+    {
+      "body": "女ᶠ家",
+      "kanji": "女ᶠ家",
+      "root": "feminist",
+      "prefixes": [
+        "feminist"
+      ],
+      "insertText": "feminist",
+      "detail": "feminist → 女ᶠ家 (piv, F=1, 基本形)",
+      "documentation": "語根: feminist\n入力: feminist\n最終形: 女ᶠ家\n漢字: 女ᶠ家\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9131",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -52423,30 +52647,30 @@
     },
     {
       "body": "心ᴾ",
-      "kanji": "心ᴾ",
-      "root": "psikologi",
-      "prefixes": [
-        "psikologi"
-      ],
-      "insertText": "psikologi",
-      "detail": "psikologi → 心ᴾ (旧表記・逆変換専用)",
-      "documentation": "旧表記 心ᴾ を psikologi に復元するための互換キー。現在の漢字割り当ては心ᴾˢ学ᴸᴳ。",
-      "priority": 0,
-      "frequency": 0,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 833
-    },
-    {
-      "body": "心ᴾˢ",
       "kanji": "心",
       "root": "psik",
       "prefixes": [
         "psik"
       ],
       "insertText": "psik",
-      "detail": "psik → 心ᴾˢ (sci, F=37)",
-      "documentation": "語根: psik\n入力: psik\n最終形: 心ᴾˢ\n漢字: 心\n識別子: ps\n型: sci\nF(汎用性): 37\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:834",
+      "detail": "psik → 心ᴾ (sci, F=37)",
+      "documentation": "語根: psik\n入力: psik\n最終形: 心ᴾ\n漢字: 心\n識別子: p\n型: sci\nF(汎用性): 37\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:834",
+      "priority": 0,
+      "frequency": 37,
+      "base": false,
+      "type": "sci",
+      "sourceLine": 834
+    },
+    {
+      "body": "心ᴾˢ",
+      "kanji": "心ᴾˢ",
+      "root": "psik",
+      "prefixes": [
+        "psik"
+      ],
+      "insertText": "psik",
+      "detail": "psik → 心ᴾˢ (旧表記・逆変換専用)",
+      "documentation": "旧表記 心ᴾˢ を psik に復元するための互換キー。現在の漢字割り当ては心ᴾ。",
       "priority": 0,
       "frequency": 37,
       "base": false,
@@ -52461,8 +52685,8 @@
         "psikiatr"
       ],
       "insertText": "psikiatr",
-      "detail": "psikiatr → 心ᴾˢ医 (pejvo, F=1, 基本形)",
-      "documentation": "語根: psikiatr\n入力: psikiatr\n最終形: 心ᴾˢ医\n漢字: 心ᴾˢ医\n識別子: なし\n型: pejvo\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7430",
+      "detail": "psikiatr → 心ᴾˢ医 (旧表記・逆変換専用)",
+      "documentation": "旧表記 心ᴾˢ医 を psikiatr に復元するための互換キー。現在の漢字割り当ては心ᴾ医。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -52477,8 +52701,8 @@
         "psikiatri"
       ],
       "insertText": "psikiatri",
-      "detail": "psikiatri → 心ᴾˢ医i (pejvo, F=3, 基本形)",
-      "documentation": "語根: psikiatri\n入力: psikiatri\n最終形: 心ᴾˢ医i\n漢字: 心ᴾˢ医i\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7431",
+      "detail": "psikiatri → 心ᴾˢ医i (旧表記・逆変換専用)",
+      "documentation": "旧表記 心ᴾˢ医i を psikiatri に復元するための互換キー。現在の漢字割り当ては心ᴾ医i。",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -52493,8 +52717,8 @@
         "psikologi"
       ],
       "insertText": "psikologi",
-      "detail": "psikologi → 心ᴾˢ学ᴸᴳ (basic, F=0, 基本形)",
-      "documentation": "語根: psikologi\n入力: psikologi\n最終形: 心ᴾˢ学ᴸᴳ\n漢字: 心ᴾˢ学ᴸᴳ\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:833",
+      "detail": "psikologi → 心ᴾˢ学ᴸᴳ (旧表記・逆変換専用)",
+      "documentation": "旧表記 心ᴾˢ学ᴸᴳ を psikologi に復元するための互換キー。現在の漢字割り当ては心ᴾ学ᴸᴳ。",
       "priority": 0,
       "frequency": 0,
       "base": true,
@@ -52509,8 +52733,8 @@
         "psikolog"
       ],
       "insertText": "psikolog",
-      "detail": "psikolog → 心ᴾˢ学家 (piv, F=1, 基本形)",
-      "documentation": "語根: psikolog\n入力: psikolog\n最終形: 心ᴾˢ学家\n漢字: 心ᴾˢ学家\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9444",
+      "detail": "psikolog → 心ᴾˢ学家 (旧表記・逆変換専用)",
+      "documentation": "旧表記 心ᴾˢ学家 を psikolog に復元するための互換キー。現在の漢字割り当ては心ᴾ学家。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -52525,8 +52749,8 @@
         "psikopati"
       ],
       "insertText": "psikopati",
-      "detail": "psikopati → 心ᴾˢ病ᴾ (piv, F=1, 基本形)",
-      "documentation": "語根: psikopati\n入力: psikopati\n最終形: 心ᴾˢ病ᴾ\n漢字: 心ᴾˢ病ᴾ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9448",
+      "detail": "psikopati → 心ᴾˢ病ᴾ (旧表記・逆変換専用)",
+      "documentation": "旧表記 心ᴾˢ病ᴾ を psikopati に復元するための互換キー。現在の漢字割り当ては心ᴾ病ᴾ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -52541,8 +52765,8 @@
         "psikopat"
       ],
       "insertText": "psikopat",
-      "detail": "psikopat → 心ᴾˢ病ᴾᴬ (piv, F=1, 基本形)",
-      "documentation": "語根: psikopat\n入力: psikopat\n最終形: 心ᴾˢ病ᴾᴬ\n漢字: 心ᴾˢ病ᴾᴬ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9447",
+      "detail": "psikopat → 心ᴾˢ病ᴾᴬ (旧表記・逆変換専用)",
+      "documentation": "旧表記 心ᴾˢ病ᴾᴬ を psikopat に復元するための互換キー。現在の漢字割り当ては心ᴾ病ᴾᴬ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -52557,8 +52781,120 @@
         "psikoz"
       ],
       "insertText": "psikoz",
-      "detail": "psikoz → 心ᴾˢ症ᴼ (piv, F=1, 基本形)",
-      "documentation": "語根: psikoz\n入力: psikoz\n最終形: 心ᴾˢ症ᴼ\n漢字: 心ᴾˢ症ᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9927",
+      "detail": "psikoz → 心ᴾˢ症ᴼ (旧表記・逆変換専用)",
+      "documentation": "旧表記 心ᴾˢ症ᴼ を psikoz に復元するための互換キー。現在の漢字割り当ては心ᴾ症ᴼ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9927
+    },
+    {
+      "body": "心ᴾ医",
+      "kanji": "心ᴾ医",
+      "root": "psikiatr",
+      "prefixes": [
+        "psikiatr"
+      ],
+      "insertText": "psikiatr",
+      "detail": "psikiatr → 心ᴾ医 (pejvo, F=1, 基本形)",
+      "documentation": "語根: psikiatr\n入力: psikiatr\n最終形: 心ᴾ医\n漢字: 心ᴾ医\n識別子: なし\n型: pejvo\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7430",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7430
+    },
+    {
+      "body": "心ᴾ医i",
+      "kanji": "心ᴾ医i",
+      "root": "psikiatri",
+      "prefixes": [
+        "psikiatri"
+      ],
+      "insertText": "psikiatri",
+      "detail": "psikiatri → 心ᴾ医i (pejvo, F=3, 基本形)",
+      "documentation": "語根: psikiatri\n入力: psikiatri\n最終形: 心ᴾ医i\n漢字: 心ᴾ医i\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7431",
+      "priority": 0,
+      "frequency": 3,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7431
+    },
+    {
+      "body": "心ᴾ学ᴸᴳ",
+      "kanji": "心ᴾ学ᴸᴳ",
+      "root": "psikologi",
+      "prefixes": [
+        "psikologi"
+      ],
+      "insertText": "psikologi",
+      "detail": "psikologi → 心ᴾ学ᴸᴳ (basic, F=0, 基本形)",
+      "documentation": "語根: psikologi\n入力: psikologi\n最終形: 心ᴾ学ᴸᴳ\n漢字: 心ᴾ学ᴸᴳ\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:833",
+      "priority": 0,
+      "frequency": 0,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 833
+    },
+    {
+      "body": "心ᴾ学家",
+      "kanji": "心ᴾ学家",
+      "root": "psikolog",
+      "prefixes": [
+        "psikolog"
+      ],
+      "insertText": "psikolog",
+      "detail": "psikolog → 心ᴾ学家 (piv, F=1, 基本形)",
+      "documentation": "語根: psikolog\n入力: psikolog\n最終形: 心ᴾ学家\n漢字: 心ᴾ学家\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9444",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9444
+    },
+    {
+      "body": "心ᴾ病ᴾ",
+      "kanji": "心ᴾ病ᴾ",
+      "root": "psikopati",
+      "prefixes": [
+        "psikopati"
+      ],
+      "insertText": "psikopati",
+      "detail": "psikopati → 心ᴾ病ᴾ (piv, F=1, 基本形)",
+      "documentation": "語根: psikopati\n入力: psikopati\n最終形: 心ᴾ病ᴾ\n漢字: 心ᴾ病ᴾ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9448",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9448
+    },
+    {
+      "body": "心ᴾ病ᴾᴬ",
+      "kanji": "心ᴾ病ᴾᴬ",
+      "root": "psikopat",
+      "prefixes": [
+        "psikopat"
+      ],
+      "insertText": "psikopat",
+      "detail": "psikopat → 心ᴾ病ᴾᴬ (piv, F=1, 基本形)",
+      "documentation": "語根: psikopat\n入力: psikopat\n最終形: 心ᴾ病ᴾᴬ\n漢字: 心ᴾ病ᴾᴬ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9447",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9447
+    },
+    {
+      "body": "心ᴾ症ᴼ",
+      "kanji": "心ᴾ症ᴼ",
+      "root": "psikoz",
+      "prefixes": [
+        "psikoz"
+      ],
+      "insertText": "psikoz",
+      "detail": "psikoz → 心ᴾ症ᴼ (piv, F=1, 基本形)",
+      "documentation": "語根: psikoz\n入力: psikoz\n最終形: 心ᴾ症ᴼ\n漢字: 心ᴾ症ᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9927",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -52574,7 +52910,7 @@
       ],
       "insertText": "psikiatr",
       "detail": "psikiatr → 心医 (旧表記・逆変換専用)",
-      "documentation": "旧表記 心医 を psikiatr に復元するための互換キー。現在の漢字割り当ては心ᴾˢ医。",
+      "documentation": "旧表記 心医 を psikiatr に復元するための互換キー。現在の漢字割り当ては心ᴾ医。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -52590,7 +52926,7 @@
       ],
       "insertText": "psikiatri",
       "detail": "psikiatri → 心医ᴾᴵ (旧表記・逆変換専用)",
-      "documentation": "旧表記 心医ᴾᴵ を psikiatri に復元するための互換キー。現在の漢字割り当ては心ᴾˢ医i。",
+      "documentation": "旧表記 心医ᴾᴵ を psikiatri に復元するための互換キー。現在の漢字割り当ては心ᴾ医i。",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -54199,30 +54535,30 @@
     },
     {
       "body": "悲ᵀ",
-      "kanji": "悲ᵀ",
-      "root": "tragedi",
-      "prefixes": [
-        "tragedi"
-      ],
-      "insertText": "tragedi",
-      "detail": "tragedi → 悲ᵀ (旧表記・逆変換専用)",
-      "documentation": "旧表記 悲ᵀ を tragedi に復元するための互換キー。現在の漢字割り当ては悲剧。",
-      "priority": 0,
-      "frequency": 4,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 4927
-    },
-    {
-      "body": "悲ᵀᴷ",
       "kanji": "悲",
       "root": "tragik",
       "prefixes": [
         "tragik"
       ],
       "insertText": "tragik",
-      "detail": "tragik → 悲ᵀᴷ (basic, F=3)",
-      "documentation": "語根: tragik\n入力: tragik\n最終形: 悲ᵀᴷ\n漢字: 悲\n識別子: tk\n型: basic\nF(汎用性): 3\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:4928",
+      "detail": "tragik → 悲ᵀ (basic, F=3)",
+      "documentation": "語根: tragik\n入力: tragik\n最終形: 悲ᵀ\n漢字: 悲\n識別子: t\n型: basic\nF(汎用性): 3\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:4928",
+      "priority": 0,
+      "frequency": 3,
+      "base": false,
+      "type": "basic",
+      "sourceLine": 4928
+    },
+    {
+      "body": "悲ᵀᴷ",
+      "kanji": "悲ᵀᴷ",
+      "root": "tragik",
+      "prefixes": [
+        "tragik"
+      ],
+      "insertText": "tragik",
+      "detail": "tragik → 悲ᵀᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 悲ᵀᴷ を tragik に復元するための互換キー。現在の漢字割り当ては悲ᵀ。",
       "priority": 0,
       "frequency": 3,
       "base": false,
@@ -57527,30 +57863,30 @@
     },
     {
       "body": "报ᵀ",
-      "kanji": "报ᵀ",
-      "root": "telegraf",
-      "prefixes": [
-        "telegraf"
-      ],
-      "insertText": "telegraf",
-      "detail": "telegraf → 报ᵀ (旧表記・逆変換専用)",
-      "documentation": "旧表記 报ᵀ を telegraf に復元するための互換キー。現在の漢字割り当ては远记ᴳ。",
-      "priority": 0,
-      "frequency": 0,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 1695
-    },
-    {
-      "body": "报ᵀᴹ",
       "kanji": "报",
       "root": "telegram",
       "prefixes": [
         "telegram"
       ],
       "insertText": "telegram",
-      "detail": "telegram → 报ᵀᴹ (basic, F=0)",
-      "documentation": "語根: telegram\n入力: telegram\n最終形: 报ᵀᴹ\n漢字: 报\n識別子: tm\n型: basic\nF(汎用性): 0\nグループ数: 7\n基本形: no\n出典: _identifier_sidecar.tsv:1696",
+      "detail": "telegram → 报ᵀ (basic, F=0)",
+      "documentation": "語根: telegram\n入力: telegram\n最終形: 报ᵀ\n漢字: 报\n識別子: t\n型: basic\nF(汎用性): 0\nグループ数: 7\n基本形: no\n出典: _identifier_sidecar.tsv:1696",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "basic",
+      "sourceLine": 1696
+    },
+    {
+      "body": "报ᵀᴹ",
+      "kanji": "报ᵀᴹ",
+      "root": "telegram",
+      "prefixes": [
+        "telegram"
+      ],
+      "insertText": "telegram",
+      "detail": "telegram → 报ᵀᴹ (旧表記・逆変換専用)",
+      "documentation": "旧表記 报ᵀᴹ を telegram に復元するための互換キー。現在の漢字割り当ては报ᵀ。",
       "priority": 0,
       "frequency": 0,
       "base": false,
@@ -64086,6 +64422,22 @@
       "sourceLine": 8449
     },
     {
+      "body": "无ᴬ气生ᴮ",
+      "kanji": "无ᴬ气生ᴮ",
+      "root": "anaerobi",
+      "prefixes": [
+        "anaerobi"
+      ],
+      "insertText": "anaerobi",
+      "detail": "anaerobi → 无ᴬ气生ᴮ (piv, F=1, 基本形)",
+      "documentation": "語根: anaerobi\n入力: anaerobi\n最終形: 无ᴬ气生ᴮ\n漢字: 无ᴬ气生ᴮ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8778",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8778
+    },
+    {
       "body": "无ᴬ气生ᴮᴵ",
       "kanji": "无ᴬ气生ᴮᴵ",
       "root": "anaerobi",
@@ -64093,8 +64445,8 @@
         "anaerobi"
       ],
       "insertText": "anaerobi",
-      "detail": "anaerobi → 无ᴬ气生ᴮᴵ (piv, F=1, 基本形)",
-      "documentation": "語根: anaerobi\n入力: anaerobi\n最終形: 无ᴬ气生ᴮᴵ\n漢字: 无ᴬ气生ᴮᴵ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8778",
+      "detail": "anaerobi → 无ᴬ气生ᴮᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 无ᴬ气生ᴮᴵ を anaerobi に復元するための互換キー。現在の漢字割り当ては无ᴬ气生ᴮ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -64670,7 +65022,7 @@
       ],
       "insertText": "anaerobi",
       "detail": "anaerobi → 无气生 (旧表記・逆変換専用)",
-      "documentation": "旧表記 无气生 を anaerobi に復元するための互換キー。現在の漢字割り当ては无ᴬ气生ᴮᴵ。",
+      "documentation": "旧表記 无气生 を anaerobi に復元するための互換キー。現在の漢字割り当ては无ᴬ气生ᴮ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -67128,18 +67480,18 @@
     {
       "body": "木ᴬᴱ",
       "kanji": "木",
-      "root": "alatern",
+      "root": "aleu^rit",
       "prefixes": [
-        "alatern"
+        "aleuxrit"
       ],
-      "insertText": "alatern",
-      "detail": "alatern → 木ᴬᴱ (piv, F=1)",
-      "documentation": "語根: alatern\n入力: alatern\n最終形: 木ᴬᴱ\n漢字: 木\n識別子: ae\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:452",
+      "insertText": "aleuxrit",
+      "detail": "aleu^rit → 木ᴬᴱ (piv, F=1)",
+      "documentation": "語根: aleu^rit\n入力: aleuxrit\n最終形: 木ᴬᴱ\n漢字: 木\n識別子: ae\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:453",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 452
+      "sourceLine": 453
     },
     {
       "body": "木ᴬᶠ",
@@ -67239,14 +67591,14 @@
     },
     {
       "body": "木ᴬᴸᴱ",
-      "kanji": "木",
+      "kanji": "木ᴬᴸᴱ",
       "root": "aleu^rit",
       "prefixes": [
         "aleuxrit"
       ],
       "insertText": "aleuxrit",
-      "detail": "aleu^rit → 木ᴬᴸᴱ (piv, F=1)",
-      "documentation": "語根: aleu^rit\n入力: aleuxrit\n最終形: 木ᴬᴸᴱ\n漢字: 木\n識別子: ale\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:453",
+      "detail": "aleu^rit → 木ᴬᴸᴱ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴬᴸᴱ を aleu^rit に復元するための互換キー。現在の漢字割り当ては木ᴬᴱ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -67271,19 +67623,19 @@
     },
     {
       "body": "木ᴬᴺ",
-      "kanji": "木ᴬᴺ",
-      "root": "anagir",
+      "kanji": "木",
+      "root": "antiar",
       "prefixes": [
-        "anagir"
+        "antiar"
       ],
-      "insertText": "anagir",
-      "detail": "anagir → 木ᴬᴺ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴬᴺ を anagir に復元するための互換キー。現在の漢字割り当ては豆ᴬᴳ。",
+      "insertText": "antiar",
+      "detail": "antiar → 木ᴬᴺ (piv, F=1)",
+      "documentation": "語根: antiar\n入力: antiar\n最終形: 木ᴬᴺ\n漢字: 木\n識別子: an\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:433",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 432
+      "sourceLine": 433
     },
     {
       "body": "木ᴬᴺᴬ",
@@ -67432,18 +67784,18 @@
     {
       "body": "木ᴬᵀ",
       "kanji": "木",
-      "root": "antiar",
+      "root": "alatern",
       "prefixes": [
-        "antiar"
+        "alatern"
       ],
-      "insertText": "antiar",
-      "detail": "antiar → 木ᴬᵀ (piv, F=1)",
-      "documentation": "語根: antiar\n入力: antiar\n最終形: 木ᴬᵀ\n漢字: 木\n識別子: at\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:433",
+      "insertText": "alatern",
+      "detail": "alatern → 木ᴬᵀ (piv, F=1)",
+      "documentation": "語根: alatern\n入力: alatern\n最終形: 木ᴬᵀ\n漢字: 木\n識別子: at\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:452",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 433
+      "sourceLine": 452
     },
     {
       "body": "木ᴬᵁ",
@@ -67943,19 +68295,19 @@
     },
     {
       "body": "木ᴰ",
-      "kanji": "木ᴰ",
-      "root": "der",
+      "kanji": "木",
+      "root": "duri",
       "prefixes": [
-        "der"
+        "duri"
       ],
-      "insertText": "der",
-      "detail": "der → 木ᴰ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴰ を der に復元するための互換キー。現在の漢字割り当ては豆ᴰᴿ。",
+      "insertText": "duri",
+      "detail": "duri → 木ᴰ (piv, F=1)",
+      "documentation": "語根: duri\n入力: duri\n最終形: 木ᴰ\n漢字: 木\n識別子: d\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:406",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 400
+      "sourceLine": 406
     },
     {
       "body": "木ᴰᴮ",
@@ -68103,14 +68455,14 @@
     },
     {
       "body": "木ᴰᵁ",
-      "kanji": "木",
+      "kanji": "木ᴰᵁ",
       "root": "duri",
       "prefixes": [
         "duri"
       ],
       "insertText": "duri",
-      "detail": "duri → 木ᴰᵁ (piv, F=1)",
-      "documentation": "語根: duri\n入力: duri\n最終形: 木ᴰᵁ\n漢字: 木\n識別子: du\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:406",
+      "detail": "duri → 木ᴰᵁ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴰᵁ を duri に復元するための互換キー。現在の漢字割り当ては木ᴰ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -68311,30 +68663,30 @@
     },
     {
       "body": "木ᶠ",
-      "kanji": "木ᶠ",
-      "root": "flog",
-      "prefixes": [
-        "flog"
-      ],
-      "insertText": "flog",
-      "detail": "flog → 木ᶠ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᶠ を flog に復元するための互換キー。現在の漢字割り当ては棕ᶠᴸ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 407
-    },
-    {
-      "body": "木ᶠᴰ",
       "kanji": "木",
       "root": "foradendr",
       "prefixes": [
         "foradendr"
       ],
       "insertText": "foradendr",
-      "detail": "foradendr → 木ᶠᴰ (piv, F=1)",
-      "documentation": "語根: foradendr\n入力: foradendr\n最終形: 木ᶠᴰ\n漢字: 木\n識別子: fd\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:599",
+      "detail": "foradendr → 木ᶠ (piv, F=1)",
+      "documentation": "語根: foradendr\n入力: foradendr\n最終形: 木ᶠ\n漢字: 木\n識別子: f\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:599",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 599
+    },
+    {
+      "body": "木ᶠᴰ",
+      "kanji": "木ᶠᴰ",
+      "root": "foradendr",
+      "prefixes": [
+        "foradendr"
+      ],
+      "insertText": "foradendr",
+      "detail": "foradendr → 木ᶠᴰ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᶠᴰ を foradendr に復元するための互換キー。現在の漢字割り当ては木ᶠ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -68631,19 +68983,19 @@
     },
     {
       "body": "木ᴴ",
-      "kanji": "木ᴴ",
-      "root": "heve",
+      "kanji": "木",
+      "root": "hikori",
       "prefixes": [
-        "heve"
+        "hikori"
       ],
-      "insertText": "heve",
-      "detail": "heve → 木ᴴ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴴ を heve に復元するための互換キー。現在の漢字割り当ては胶ᴴ。",
+      "insertText": "hikori",
+      "detail": "hikori → 木ᴴ (piv, F=1)",
+      "documentation": "語根: hikori\n入力: hikori\n最終形: 木ᴴ\n漢字: 木\n識別子: h\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:448",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 410
+      "sourceLine": 448
     },
     {
       "body": "木ᴴᴰ",
@@ -68663,14 +69015,14 @@
     },
     {
       "body": "木ᴴᴷ",
-      "kanji": "木",
+      "kanji": "木ᴴᴷ",
       "root": "hikori",
       "prefixes": [
         "hikori"
       ],
       "insertText": "hikori",
-      "detail": "hikori → 木ᴴᴷ (piv, F=1)",
-      "documentation": "語根: hikori\n入力: hikori\n最終形: 木ᴴᴷ\n漢字: 木\n識別子: hk\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:448",
+      "detail": "hikori → 木ᴴᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴴᴷ を hikori に復元するための互換キー。現在の漢字割り当ては木ᴴ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -68952,18 +69304,18 @@
     {
       "body": "木ᴷᴬ",
       "kanji": "木",
-      "root": "kvasi",
+      "root": "kalam",
       "prefixes": [
-        "kvasi"
+        "kalam"
       ],
-      "insertText": "kvasi",
-      "detail": "kvasi → 木ᴷᴬ (piv, F=1)",
-      "documentation": "語根: kvasi\n入力: kvasi\n最終形: 木ᴷᴬ\n漢字: 木\n識別子: ka\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:494",
+      "insertText": "kalam",
+      "detail": "kalam → 木ᴷᴬ (piv, F=1)",
+      "documentation": "語根: kalam\n入力: kalam\n最終形: 木ᴷᴬ\n漢字: 木\n識別子: ka\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:592",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 494
+      "sourceLine": 592
     },
     {
       "body": "木ᴷᴬᴸ",
@@ -68983,14 +69335,14 @@
     },
     {
       "body": "木ᴷᴬᴸᴬ",
-      "kanji": "木",
+      "kanji": "木ᴷᴬᴸᴬ",
       "root": "kalam",
       "prefixes": [
         "kalam"
       ],
       "insertText": "kalam",
-      "detail": "kalam → 木ᴷᴬᴸᴬ (piv, F=1)",
-      "documentation": "語根: kalam\n入力: kalam\n最終形: 木ᴷᴬᴸᴬ\n漢字: 木\n識別子: kala\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:592",
+      "detail": "kalam → 木ᴷᴬᴸᴬ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴷᴬᴸᴬ を kalam に復元するための互換キー。現在の漢字割り当ては木ᴷᴬ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -69031,30 +69383,30 @@
     },
     {
       "body": "木ᴷᴬᴿ",
-      "kanji": "木ᴷᴬᴿ",
-      "root": "karagan",
-      "prefixes": [
-        "karagan"
-      ],
-      "insertText": "karagan",
-      "detail": "karagan → 木ᴷᴬᴿ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴷᴬᴿ を karagan に復元するための互換キー。現在の漢字割り当ては豆ᴷᴳ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 538
-    },
-    {
-      "body": "木ᴷᴬᴿᴾ",
       "kanji": "木",
       "root": "karpen",
       "prefixes": [
         "karpen"
       ],
       "insertText": "karpen",
-      "detail": "karpen → 木ᴷᴬᴿᴾ (pejvo, F=1)",
-      "documentation": "語根: karpen\n入力: karpen\n最終形: 木ᴷᴬᴿᴾ\n漢字: 木\n識別子: karp\n型: pejvo\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:386",
+      "detail": "karpen → 木ᴷᴬᴿ (pejvo, F=1)",
+      "documentation": "語根: karpen\n入力: karpen\n最終形: 木ᴷᴬᴿ\n漢字: 木\n識別子: kar\n型: pejvo\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:386",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 386
+    },
+    {
+      "body": "木ᴷᴬᴿᴾ",
+      "kanji": "木ᴷᴬᴿᴾ",
+      "root": "karpen",
+      "prefixes": [
+        "karpen"
+      ],
+      "insertText": "karpen",
+      "detail": "karpen → 木ᴷᴬᴿᴾ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴷᴬᴿᴾ を karpen に復元するための互換キー。現在の漢字割り当ては木ᴷᴬᴿ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -69063,30 +69415,30 @@
     },
     {
       "body": "木ᴷᴬˢ",
-      "kanji": "木ᴷᴬˢ",
-      "root": "kastane",
-      "prefixes": [
-        "kastane"
-      ],
-      "insertText": "kastane",
-      "detail": "kastane → 木ᴷᴬˢ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴷᴬˢ を kastane に復元するための互換キー。現在の漢字割り当ては栗ᴷˢ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 539
-    },
-    {
-      "body": "木ᴷᴬˢᴷ",
       "kanji": "木",
       "root": "kaskaril",
       "prefixes": [
         "kaskaril"
       ],
       "insertText": "kaskaril",
-      "detail": "kaskaril → 木ᴷᴬˢᴷ (piv, F=1)",
-      "documentation": "語根: kaskaril\n入力: kaskaril\n最終形: 木ᴷᴬˢᴷ\n漢字: 木\n識別子: kask\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:573",
+      "detail": "kaskaril → 木ᴷᴬˢ (piv, F=1)",
+      "documentation": "語根: kaskaril\n入力: kaskaril\n最終形: 木ᴷᴬˢ\n漢字: 木\n識別子: kas\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:573",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 573
+    },
+    {
+      "body": "木ᴷᴬˢᴷ",
+      "kanji": "木ᴷᴬˢᴷ",
+      "root": "kaskaril",
+      "prefixes": [
+        "kaskaril"
+      ],
+      "insertText": "kaskaril",
+      "detail": "kaskaril → 木ᴷᴬˢᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴷᴬˢᴷ を kaskaril に復元するための互換キー。現在の漢字割り当ては木ᴷᴬˢ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -69095,14 +69447,14 @@
     },
     {
       "body": "木ᴷᴬᵀ",
-      "kanji": "木",
+      "kanji": "木ᴷᴬᵀ",
       "root": "katalp",
       "prefixes": [
         "katalp"
       ],
       "insertText": "katalp",
-      "detail": "katalp → 木ᴷᴬᵀ (piv, F=1)",
-      "documentation": "語根: katalp\n入力: katalp\n最終形: 木ᴷᴬᵀ\n漢字: 木\n識別子: kat\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:513",
+      "detail": "katalp → 木ᴷᴬᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴷᴬᵀ を katalp に復元するための互換キー。現在の漢字割り当ては木ᴷᴾ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -69191,30 +69543,30 @@
     },
     {
       "body": "木ᴷᴱ",
-      "kanji": "木ᴷᴱ",
-      "root": "kubeb",
-      "prefixes": [
-        "kubeb"
-      ],
-      "insertText": "kubeb",
-      "detail": "kubeb → 木ᴷᴱ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴷᴱ を kubeb に復元するための互換キー。現在の漢字割り当ては椒ᴷ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 492
-    },
-    {
-      "body": "木ᴷᴱᴺ",
       "kanji": "木",
       "root": "kenomel",
       "prefixes": [
         "kenomel"
       ],
       "insertText": "kenomel",
-      "detail": "kenomel → 木ᴷᴱᴺ (piv, F=1)",
-      "documentation": "語根: kenomel\n入力: kenomel\n最終形: 木ᴷᴱᴺ\n漢字: 木\n識別子: ken\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:540",
+      "detail": "kenomel → 木ᴷᴱ (piv, F=1)",
+      "documentation": "語根: kenomel\n入力: kenomel\n最終形: 木ᴷᴱ\n漢字: 木\n識別子: ke\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:540",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 540
+    },
+    {
+      "body": "木ᴷᴱᴺ",
+      "kanji": "木ᴷᴱᴺ",
+      "root": "kenomel",
+      "prefixes": [
+        "kenomel"
+      ],
+      "insertText": "kenomel",
+      "detail": "kenomel → 木ᴷᴱᴺ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴷᴱᴺ を kenomel に復元するための互換キー。現在の漢字割り当ては木ᴷᴱ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -69335,30 +69687,30 @@
     },
     {
       "body": "木ᴷᴸᴱ",
-      "kanji": "木ᴷᴸᴱ",
-      "root": "klementin",
-      "prefixes": [
-        "klementin"
-      ],
-      "insertText": "klementin",
-      "detail": "klementin → 木ᴷᴸᴱ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴷᴸᴱ を klementin に復元するための互換キー。現在の漢字割り当ては橘ᴷ。",
-      "priority": 0,
-      "frequency": 4,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 591
-    },
-    {
-      "body": "木ᴷᴸᴱᴿ",
       "kanji": "木",
       "root": "klerodendr",
       "prefixes": [
         "klerodendr"
       ],
       "insertText": "klerodendr",
-      "detail": "klerodendr → 木ᴷᴸᴱᴿ (piv, F=1)",
-      "documentation": "語根: klerodendr\n入力: klerodendr\n最終形: 木ᴷᴸᴱᴿ\n漢字: 木\n識別子: kler\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:612",
+      "detail": "klerodendr → 木ᴷᴸᴱ (piv, F=1)",
+      "documentation": "語根: klerodendr\n入力: klerodendr\n最終形: 木ᴷᴸᴱ\n漢字: 木\n識別子: kle\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:612",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 612
+    },
+    {
+      "body": "木ᴷᴸᴱᴿ",
+      "kanji": "木ᴷᴸᴱᴿ",
+      "root": "klerodendr",
+      "prefixes": [
+        "klerodendr"
+      ],
+      "insertText": "klerodendr",
+      "detail": "klerodendr → 木ᴷᴸᴱᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴷᴸᴱᴿ を klerodendr に復元するための互換キー。現在の漢字割り当ては木ᴷᴸᴱ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -69511,19 +69863,19 @@
     },
     {
       "body": "木ᴷᴾ",
-      "kanji": "木ᴷᴾ",
-      "root": "kopaiv",
+      "kanji": "木",
+      "root": "katalp",
       "prefixes": [
-        "kopaiv"
+        "katalp"
       ],
-      "insertText": "kopaiv",
-      "detail": "kopaiv → 木ᴷᴾ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴷᴾ を kopaiv に復元するための互換キー。現在の漢字割り当ては脂ᴷⱽ。",
+      "insertText": "katalp",
+      "detail": "katalp → 木ᴷᴾ (piv, F=1)",
+      "documentation": "語根: katalp\n入力: katalp\n最終形: 木ᴷᴾ\n漢字: 木\n識別子: kp\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:513",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 426
+      "sourceLine": 513
     },
     {
       "body": "木ᴷᴿ",
@@ -69591,19 +69943,19 @@
     },
     {
       "body": "木ᴷˢ",
-      "kanji": "木ᴷˢ",
-      "root": "kupres",
+      "kanji": "木",
+      "root": "kvasi",
       "prefixes": [
-        "kupres"
+        "kvasi"
       ],
-      "insertText": "kupres",
-      "detail": "kupres → 木ᴷˢ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴷˢ を kupres に復元するための互換キー。現在の漢字割り当ては柏ᴷ。",
+      "insertText": "kvasi",
+      "detail": "kvasi → 木ᴷˢ (piv, F=1)",
+      "documentation": "語根: kvasi\n入力: kvasi\n最終形: 木ᴷˢ\n漢字: 木\n識別子: ks\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:494",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 427
+      "sourceLine": 494
     },
     {
       "body": "木ᴷˢᴵ",
@@ -69958,6 +70310,22 @@
       "sourceLine": 578
     },
     {
+      "body": "木ᴹᴬᴺ",
+      "kanji": "木",
+      "root": "mangostan",
+      "prefixes": [
+        "mangostan"
+      ],
+      "insertText": "mangostan",
+      "detail": "mangostan → 木ᴹᴬᴺ (piv, F=1)",
+      "documentation": "語根: mangostan\n入力: mangostan\n最終形: 木ᴹᴬᴺ\n漢字: 木\n識別子: man\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:602",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 602
+    },
+    {
       "body": "木ᴹᴰ",
       "kanji": "木",
       "root": "maduk",
@@ -69975,30 +70343,30 @@
     },
     {
       "body": "木ᴹᴱ",
-      "kanji": "木ᴹᴱ",
-      "root": "metroksil",
-      "prefixes": [
-        "metroksil"
-      ],
-      "insertText": "metroksil",
-      "detail": "metroksil → 木ᴹᴱ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴹᴱ を metroksil に復元するための互換キー。現在の漢字割り当ては棕ᴹ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 603
-    },
-    {
-      "body": "木ᴹᴱᴸ",
       "kanji": "木",
       "root": "meli",
       "prefixes": [
         "meli"
       ],
       "insertText": "meli",
-      "detail": "meli → 木ᴹᴱᴸ (pejvo, F=1)",
-      "documentation": "語根: meli\n入力: meli\n最終形: 木ᴹᴱᴸ\n漢字: 木\n識別子: mel\n型: pejvo\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:378",
+      "detail": "meli → 木ᴹᴱ (pejvo, F=1)",
+      "documentation": "語根: meli\n入力: meli\n最終形: 木ᴹᴱ\n漢字: 木\n識別子: me\n型: pejvo\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:378",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 378
+    },
+    {
+      "body": "木ᴹᴱᴸ",
+      "kanji": "木ᴹᴱᴸ",
+      "root": "meli",
+      "prefixes": [
+        "meli"
+      ],
+      "insertText": "meli",
+      "detail": "meli → 木ᴹᴱᴸ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴹᴱᴸ を meli に復元するための互換キー。現在の漢字割り当ては木ᴹᴱ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -70088,29 +70456,29 @@
     {
       "body": "木ᴹᴵ",
       "kanji": "木",
-      "root": "miristik",
-      "prefixes": [
-        "miristik"
-      ],
-      "insertText": "miristik",
-      "detail": "miristik → 木ᴹᴵ (piv, F=1)",
-      "documentation": "語根: miristik\n入力: miristik\n最終形: 木ᴹᴵ\n漢字: 木\n識別子: mi\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:580",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 580
-    },
-    {
-      "body": "木ᴹᴵᴿ",
-      "kanji": "木",
       "root": "miroksil",
       "prefixes": [
         "miroksil"
       ],
       "insertText": "miroksil",
-      "detail": "miroksil → 木ᴹᴵᴿ (piv, F=1)",
-      "documentation": "語根: miroksil\n入力: miroksil\n最終形: 木ᴹᴵᴿ\n漢字: 木\n識別子: mir\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:581",
+      "detail": "miroksil → 木ᴹᴵ (piv, F=1)",
+      "documentation": "語根: miroksil\n入力: miroksil\n最終形: 木ᴹᴵ\n漢字: 木\n識別子: mi\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:581",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 581
+    },
+    {
+      "body": "木ᴹᴵᴿ",
+      "kanji": "木ᴹᴵᴿ",
+      "root": "miroksil",
+      "prefixes": [
+        "miroksil"
+      ],
+      "insertText": "miroksil",
+      "detail": "miroksil → 木ᴹᴵᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴹᴵᴿ を miroksil に復元するための互換キー。現在の漢字割り当ては木ᴹᴵ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -70216,18 +70584,18 @@
     {
       "body": "木ᴹᵀ",
       "kanji": "木",
-      "root": "mangostan",
+      "root": "miristik",
       "prefixes": [
-        "mangostan"
+        "miristik"
       ],
-      "insertText": "mangostan",
-      "detail": "mangostan → 木ᴹᵀ (piv, F=1)",
-      "documentation": "語根: mangostan\n入力: mangostan\n最終形: 木ᴹᵀ\n漢字: 木\n識別子: mt\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:602",
+      "insertText": "miristik",
+      "detail": "miristik → 木ᴹᵀ (piv, F=1)",
+      "documentation": "語根: miristik\n入力: miristik\n最終形: 木ᴹᵀ\n漢字: 木\n識別子: mt\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:580",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 602
+      "sourceLine": 580
     },
     {
       "body": "木ᴹᵁ",
@@ -70456,29 +70824,29 @@
     {
       "body": "木ᴾᴬ",
       "kanji": "木",
-      "root": "pirakant",
-      "prefixes": [
-        "pirakant"
-      ],
-      "insertText": "pirakant",
-      "detail": "pirakant → 木ᴾᴬ (piv, F=1)",
-      "documentation": "語根: pirakant\n入力: pirakant\n最終形: 木ᴾᴬ\n漢字: 木\n識別子: pa\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:584",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 584
-    },
-    {
-      "body": "木ᴾᴬᴸ",
-      "kanji": "木",
       "root": "palisandr",
       "prefixes": [
         "palisandr"
       ],
       "insertText": "palisandr",
-      "detail": "palisandr → 木ᴾᴬᴸ (piv, F=1)",
-      "documentation": "語根: palisandr\n入力: palisandr\n最終形: 木ᴾᴬᴸ\n漢字: 木\n識別子: pal\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:630",
+      "detail": "palisandr → 木ᴾᴬ (piv, F=1)",
+      "documentation": "語根: palisandr\n入力: palisandr\n最終形: 木ᴾᴬ\n漢字: 木\n識別子: pa\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:630",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 630
+    },
+    {
+      "body": "木ᴾᴬᴸ",
+      "kanji": "木ᴾᴬᴸ",
+      "root": "palisandr",
+      "prefixes": [
+        "palisandr"
+      ],
+      "insertText": "palisandr",
+      "detail": "palisandr → 木ᴾᴬᴸ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ᴾᴬᴸ を palisandr に復元するための互換キー。現在の漢字割り当ては木ᴾᴬ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -70568,18 +70936,18 @@
     {
       "body": "木ᴾᴷ",
       "kanji": "木",
-      "root": "pilokarp",
+      "root": "pirakant",
       "prefixes": [
-        "pilokarp"
+        "pirakant"
       ],
-      "insertText": "pilokarp",
-      "detail": "pilokarp → 木ᴾᴷ (piv, F=1)",
-      "documentation": "語根: pilokarp\n入力: pilokarp\n最終形: 木ᴾᴷ\n漢字: 木\n識別子: pk\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:583",
+      "insertText": "pirakant",
+      "detail": "pirakant → 木ᴾᴷ (piv, F=1)",
+      "documentation": "語根: pirakant\n入力: pirakant\n最終形: 木ᴾᴷ\n漢字: 木\n識別子: pk\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:584",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 583
+      "sourceLine": 584
     },
     {
       "body": "木ᴾᴸ",
@@ -70647,19 +71015,19 @@
     },
     {
       "body": "木ᴾᴿ",
-      "kanji": "木ᴾᴿ",
-      "root": "pinastr",
+      "kanji": "木",
+      "root": "pilokarp",
       "prefixes": [
-        "pinastr"
+        "pilokarp"
       ],
-      "insertText": "pinastr",
-      "detail": "pinastr → 木ᴾᴿ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ᴾᴿ を pinastr に復元するための互換キー。現在の漢字割り当ては松ᴾˢ。",
+      "insertText": "pilokarp",
+      "detail": "pilokarp → 木ᴾᴿ (piv, F=1)",
+      "documentation": "語根: pilokarp\n入力: pilokarp\n最終形: 木ᴾᴿ\n漢字: 木\n識別子: pr\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:583",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 551
+      "sourceLine": 583
     },
     {
       "body": "木ᴾˢ",
@@ -70871,19 +71239,19 @@
     },
     {
       "body": "木ˢ",
-      "kanji": "木ˢ",
-      "root": "sorp",
+      "kanji": "木",
+      "root": "simarub",
       "prefixes": [
-        "sorp"
+        "simarub"
       ],
-      "insertText": "sorp",
-      "detail": "sorp → 木ˢ (旧表記・逆変換専用)",
-      "documentation": "旧表記 木ˢ を sorp に復元するための互換キー。現在の漢字割り当ては果ˢᴿ。",
+      "insertText": "simarub",
+      "detail": "simarub → 木ˢ (piv, F=1)",
+      "documentation": "語根: simarub\n入力: simarub\n最終形: 木ˢ\n漢字: 木\n識別子: s\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:451",
       "priority": 0,
-      "frequency": 2,
+      "frequency": 1,
       "base": false,
-      "type": "pejvo",
-      "sourceLine": 366
+      "type": "piv",
+      "sourceLine": 451
     },
     {
       "body": "木ˢᴬ",
@@ -71063,14 +71431,14 @@
     },
     {
       "body": "木ˢᴹ",
-      "kanji": "木",
+      "kanji": "木ˢᴹ",
       "root": "simarub",
       "prefixes": [
         "simarub"
       ],
       "insertText": "simarub",
-      "detail": "simarub → 木ˢᴹ (piv, F=1)",
-      "documentation": "語根: simarub\n入力: simarub\n最終形: 木ˢᴹ\n漢字: 木\n識別子: sm\n型: piv\nF(汎用性): 1\nグループ数: 219\n基本形: no\n出典: _identifier_sidecar.tsv:451",
+      "detail": "simarub → 木ˢᴹ (旧表記・逆変換専用)",
+      "documentation": "旧表記 木ˢᴹ を simarub に復元するための互換キー。現在の漢字割り当ては木ˢ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -81846,6 +82214,22 @@
       "sourceLine": 8729
     },
     {
+      "body": "气生ᴮ",
+      "kanji": "气生ᴮ",
+      "root": "aerobi",
+      "prefixes": [
+        "aerobi"
+      ],
+      "insertText": "aerobi",
+      "detail": "aerobi → 气生ᴮ (piv, F=1, 基本形)",
+      "documentation": "語根: aerobi\n入力: aerobi\n最終形: 气生ᴮ\n漢字: 气生ᴮ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9192",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9192
+    },
+    {
       "body": "气生ᴮᴵ",
       "kanji": "气生ᴮᴵ",
       "root": "aerobi",
@@ -81853,8 +82237,8 @@
         "aerobi"
       ],
       "insertText": "aerobi",
-      "detail": "aerobi → 气生ᴮᴵ (piv, F=1, 基本形)",
-      "documentation": "語根: aerobi\n入力: aerobi\n最終形: 气生ᴮᴵ\n漢字: 气生ᴮᴵ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9192",
+      "detail": "aerobi → 气生ᴮᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 气生ᴮᴵ を aerobi に復元するための互換キー。現在の漢字割り当ては气生ᴮ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -89671,14 +90055,30 @@
     },
     {
       "body": "火烈鸟ᶠᴱ",
+      "kanji": "火烈鸟ᶠᴱ",
+      "root": "fenikopter",
+      "prefixes": [
+        "fenikopter"
+      ],
+      "insertText": "fenikopter",
+      "detail": "fenikopter → 火烈鸟ᶠᴱ (旧表記・逆変換専用)",
+      "documentation": "旧表記 火烈鸟ᶠᴱ を fenikopter に復元するための互換キー。現在の漢字割り当ては火烈鸟ᶠᴺ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1157
+    },
+    {
+      "body": "火烈鸟ᶠᴺ",
       "kanji": "火烈鸟",
       "root": "fenikopter",
       "prefixes": [
         "fenikopter"
       ],
       "insertText": "fenikopter",
-      "detail": "fenikopter → 火烈鸟ᶠᴱ (piv, F=1)",
-      "documentation": "語根: fenikopter\n入力: fenikopter\n最終形: 火烈鸟ᶠᴱ\n漢字: 火烈鸟\n識別子: fe\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:1157",
+      "detail": "fenikopter → 火烈鸟ᶠᴺ (piv, F=1)",
+      "documentation": "語根: fenikopter\n入力: fenikopter\n最終形: 火烈鸟ᶠᴺ\n漢字: 火烈鸟\n識別子: fn\n型: piv\nF(汎用性): 1\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:1157",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -94743,30 +95143,30 @@
     },
     {
       "body": "猴ᴳ",
-      "kanji": "猴ᴳ",
-      "root": "gibon",
-      "prefixes": [
-        "gibon"
-      ],
-      "insertText": "gibon",
-      "detail": "gibon → 猴ᴳ (旧表記・逆変換専用)",
-      "documentation": "旧表記 猴ᴳ を gibon に復元するための互換キー。現在の漢字割り当ては猿ᴳ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 7742
-    },
-    {
-      "body": "猴ᴳᴸ",
       "kanji": "猴",
       "root": "galag",
       "prefixes": [
         "galag"
       ],
       "insertText": "galag",
-      "detail": "galag → 猴ᴳᴸ (piv, F=1)",
-      "documentation": "語根: galag\n入力: galag\n最終形: 猴ᴳᴸ\n漢字: 猴\n識別子: gl\n型: piv\nF(汎用性): 1\nグループ数: 27\n基本形: no\n出典: _identifier_sidecar.tsv:7747",
+      "detail": "galag → 猴ᴳ (piv, F=1)",
+      "documentation": "語根: galag\n入力: galag\n最終形: 猴ᴳ\n漢字: 猴\n識別子: g\n型: piv\nF(汎用性): 1\nグループ数: 27\n基本形: no\n出典: _identifier_sidecar.tsv:7747",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 7747
+    },
+    {
+      "body": "猴ᴳᴸ",
+      "kanji": "猴ᴳᴸ",
+      "root": "galag",
+      "prefixes": [
+        "galag"
+      ],
+      "insertText": "galag",
+      "detail": "galag → 猴ᴳᴸ (旧表記・逆変換専用)",
+      "documentation": "旧表記 猴ᴳᴸ を galag に復元するための互換キー。現在の漢字割り当ては猴ᴳ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -97207,30 +97607,30 @@
     },
     {
       "body": "生ᴮ",
-      "kanji": "生ᴮ",
-      "root": "biologi",
-      "prefixes": [
-        "biologi"
-      ],
-      "insertText": "biologi",
-      "detail": "biologi → 生ᴮ (旧表記・逆変換専用)",
-      "documentation": "旧表記 生ᴮ を biologi に復元するための互換キー。現在の漢字割り当ては生ᴮᴼ学ᴸᴳ。",
-      "priority": 0,
-      "frequency": 0,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 904
-    },
-    {
-      "body": "生ᴮᴵ",
       "kanji": "生",
       "root": "bi",
       "prefixes": [
         "bi"
       ],
       "insertText": "bi",
-      "detail": "bi → 生ᴮᴵ (pejvo, F=20)",
-      "documentation": "語根: bi\n入力: bi\n最終形: 生ᴮᴵ\n漢字: 生\n識別子: bi\n型: pejvo\nF(汎用性): 20\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:906",
+      "detail": "bi → 生ᴮ (pejvo, F=20)",
+      "documentation": "語根: bi\n入力: bi\n最終形: 生ᴮ\n漢字: 生\n識別子: b\n型: pejvo\nF(汎用性): 20\nグループ数: 8\n基本形: no\n出典: _identifier_sidecar.tsv:906",
+      "priority": 0,
+      "frequency": 20,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 906
+    },
+    {
+      "body": "生ᴮᴵ",
+      "kanji": "生ᴮᴵ",
+      "root": "bi",
+      "prefixes": [
+        "bi"
+      ],
+      "insertText": "bi",
+      "detail": "bi → 生ᴮᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 生ᴮᴵ を bi に復元するための互換キー。現在の漢字割り当ては生ᴮ。",
       "priority": 0,
       "frequency": 20,
       "base": false,
@@ -97245,8 +97645,8 @@
         "biont"
       ],
       "insertText": "biont",
-      "detail": "biont → 生ᴮᴵ在ᴼ (piv, F=1, 基本形)",
-      "documentation": "語根: biont\n入力: biont\n最終形: 生ᴮᴵ在ᴼ\n漢字: 生ᴮᴵ在ᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8910",
+      "detail": "biont → 生ᴮᴵ在ᴼ (旧表記・逆変換専用)",
+      "documentation": "旧表記 生ᴮᴵ在ᴼ を biont に復元するための互換キー。現在の漢字割り当ては生ᴮ在ᴼ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -97261,8 +97661,8 @@
         "biontologi"
       ],
       "insertText": "biontologi",
-      "detail": "biontologi → 生ᴮᴵ在ᴼ学ᴸᴳ (piv, F=1, 基本形)",
-      "documentation": "語根: biontologi\n入力: biontologi\n最終形: 生ᴮᴵ在ᴼ学ᴸᴳ\n漢字: 生ᴮᴵ在ᴼ学ᴸᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8911",
+      "detail": "biontologi → 生ᴮᴵ在ᴼ学ᴸᴳ (旧表記・逆変換専用)",
+      "documentation": "旧表記 生ᴮᴵ在ᴼ学ᴸᴳ を biontologi に復元するための互換キー。現在の漢字割り当ては生ᴮ在ᴼ学ᴸᴳ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -97278,7 +97678,7 @@
       ],
       "insertText": "biont",
       "detail": "biont → 生ᴮᴵ将 (旧表記・逆変換専用)",
-      "documentation": "旧表記 生ᴮᴵ将 を biont に復元するための互換キー。現在の漢字割り当ては生ᴮᴵ在ᴼ。",
+      "documentation": "旧表記 生ᴮᴵ将 を biont に復元するための互換キー。現在の漢字割り当ては生ᴮ在ᴼ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -97524,6 +97924,38 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8905
+    },
+    {
+      "body": "生ᴮ在ᴼ",
+      "kanji": "生ᴮ在ᴼ",
+      "root": "biont",
+      "prefixes": [
+        "biont"
+      ],
+      "insertText": "biont",
+      "detail": "biont → 生ᴮ在ᴼ (piv, F=1, 基本形)",
+      "documentation": "語根: biont\n入力: biont\n最終形: 生ᴮ在ᴼ\n漢字: 生ᴮ在ᴼ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8910",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8910
+    },
+    {
+      "body": "生ᴮ在ᴼ学ᴸᴳ",
+      "kanji": "生ᴮ在ᴼ学ᴸᴳ",
+      "root": "biontologi",
+      "prefixes": [
+        "biontologi"
+      ],
+      "insertText": "biontologi",
+      "detail": "biontologi → 生ᴮ在ᴼ学ᴸᴳ (piv, F=1, 基本形)",
+      "documentation": "語根: biontologi\n入力: biontologi\n最終形: 生ᴮ在ᴼ学ᴸᴳ\n漢字: 生ᴮ在ᴼ学ᴸᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8911",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8911
     },
     {
       "body": "生ᴳ",
@@ -122870,6 +123302,22 @@
       "sourceLine": 5912
     },
     {
+      "body": "脓ᴾᴵ漏",
+      "kanji": "脓ᴾᴵ漏",
+      "root": "piore",
+      "prefixes": [
+        "piore"
+      ],
+      "insertText": "piore",
+      "detail": "piore → 脓ᴾᴵ漏 (pejvo, F=2, 基本形)",
+      "documentation": "語根: piore\n入力: piore\n最終形: 脓ᴾᴵ漏\n漢字: 脓ᴾᴵ漏\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8560",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 8560
+    },
+    {
       "body": "脓ᴾᴵ生ᴳ",
       "kanji": "脓ᴾᴵ生ᴳ",
       "root": "piogen",
@@ -122925,8 +123373,8 @@
         "piore"
       ],
       "insertText": "piore",
-      "detail": "piore → 脓漏 (pejvo, F=2, 基本形)",
-      "documentation": "語根: piore\n入力: piore\n最終形: 脓漏\n漢字: 脓漏\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8560",
+      "detail": "piore → 脓漏 (旧表記・逆変換専用)",
+      "documentation": "旧表記 脓漏 を piore に復元するための互換キー。現在の漢字割り当ては脓ᴾᴵ漏。",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -123261,8 +123709,24 @@
         "celenter"
       ],
       "insertText": "celenter",
-      "detail": "celenter → 腔肠 (pejvo, F=2, 基本形)",
-      "documentation": "語根: celenter\n入力: celenter\n最終形: 腔肠\n漢字: 腔肠\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8468",
+      "detail": "celenter → 腔肠 (旧表記・逆変換専用)",
+      "documentation": "旧表記 腔肠 を celenter に復元するための互換キー。現在の漢字割り当ては腔肠ᴱ。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 8468
+    },
+    {
+      "body": "腔肠ᴱ",
+      "kanji": "腔肠ᴱ",
+      "root": "celenter",
+      "prefixes": [
+        "celenter"
+      ],
+      "insertText": "celenter",
+      "detail": "celenter → 腔肠ᴱ (pejvo, F=2, 基本形)",
+      "documentation": "語根: celenter\n入力: celenter\n最終形: 腔肠ᴱ\n漢字: 腔肠ᴱ\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8468",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -129000,18 +129464,18 @@
     {
       "body": "草ᴬᴱ",
       "kanji": "草",
-      "root": "armeri",
+      "root": "arenari",
       "prefixes": [
-        "armeri"
+        "arenari"
       ],
-      "insertText": "armeri",
-      "detail": "armeri → 草ᴬᴱ (piv, F=1)",
-      "documentation": "語根: armeri\n入力: armeri\n最終形: 草ᴬᴱ\n漢字: 草\n識別子: ae\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2345",
+      "insertText": "arenari",
+      "detail": "arenari → 草ᴬᴱ (piv, F=1)",
+      "documentation": "語根: arenari\n入力: arenari\n最終形: 草ᴬᴱ\n漢字: 草\n識別子: ae\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2405",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2345
+      "sourceLine": 2405
     },
     {
       "body": "草ᴬᶠ",
@@ -129224,18 +129688,18 @@
     {
       "body": "草ᴬᴹ",
       "kanji": "草",
-      "root": "arum",
+      "root": "armeri",
       "prefixes": [
-        "arum"
+        "armeri"
       ],
-      "insertText": "arum",
-      "detail": "arum → 草ᴬᴹ (piv, F=1)",
-      "documentation": "語根: arum\n入力: arum\n最終形: 草ᴬᴹ\n漢字: 草\n識別子: am\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2277",
+      "insertText": "armeri",
+      "detail": "armeri → 草ᴬᴹ (piv, F=1)",
+      "documentation": "語根: armeri\n入力: armeri\n最終形: 草ᴬᴹ\n漢字: 草\n識別子: am\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2345",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2277
+      "sourceLine": 2345
     },
     {
       "body": "草ᴬᴹᴵ",
@@ -129383,19 +129847,19 @@
     },
     {
       "body": "草ᴬᴿ",
-      "kanji": "草ᴬᴿ",
-      "root": "air",
+      "kanji": "草",
+      "root": "arum",
       "prefixes": [
-        "air"
+        "arum"
       ],
-      "insertText": "air",
-      "detail": "air → 草ᴬᴿ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᴬᴿ を air に復元するための互換キー。現在の漢字割り当ては禾ᴬᴿ。",
+      "insertText": "arum",
+      "detail": "arum → 草ᴬᴿ (piv, F=1)",
+      "documentation": "語根: arum\n入力: arum\n最終形: 草ᴬᴿ\n漢字: 草\n識別子: ar\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2277",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2270
+      "sourceLine": 2277
     },
     {
       "body": "草ᴬᴿᴬ",
@@ -129431,14 +129895,14 @@
     },
     {
       "body": "草ᴬᴿᴱ",
-      "kanji": "草",
+      "kanji": "草ᴬᴿᴱ",
       "root": "arenari",
       "prefixes": [
         "arenari"
       ],
       "insertText": "arenari",
-      "detail": "arenari → 草ᴬᴿᴱ (piv, F=1)",
-      "documentation": "語根: arenari\n入力: arenari\n最終形: 草ᴬᴿᴱ\n漢字: 草\n識別子: are\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2405",
+      "detail": "arenari → 草ᴬᴿᴱ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᴬᴿᴱ を arenari に復元するための互換キー。現在の漢字割り当ては草ᴬᴱ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -130423,19 +130887,19 @@
     },
     {
       "body": "草ᴱᴵ",
-      "kanji": "草ᴱᴵ",
-      "root": "elitrigi",
+      "kanji": "草",
+      "root": "eki",
       "prefixes": [
-        "elitrigi"
+        "eki"
       ],
-      "insertText": "elitrigi",
-      "detail": "elitrigi → 草ᴱᴵ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᴱᴵ を elitrigi に復元するための互換キー。現在の漢字割り当ては禾ᴱᴸ。",
+      "insertText": "eki",
+      "detail": "eki → 草ᴱᴵ (pejvo, F=1)",
+      "documentation": "語根: eki\n入力: eki\n最終形: 草ᴱᴵ\n漢字: 草\n識別子: ei\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2211",
       "priority": 0,
       "frequency": 1,
       "base": false,
-      "type": "piv",
-      "sourceLine": 2466
+      "type": "pejvo",
+      "sourceLine": 2211
     },
     {
       "body": "草ᴱᴶ",
@@ -130471,14 +130935,14 @@
     },
     {
       "body": "草ᴱᴷᴵ",
-      "kanji": "草",
+      "kanji": "草ᴱᴷᴵ",
       "root": "eki",
       "prefixes": [
         "eki"
       ],
       "insertText": "eki",
-      "detail": "eki → 草ᴱᴷᴵ (pejvo, F=1)",
-      "documentation": "語根: eki\n入力: eki\n最終形: 草ᴱᴷᴵ\n漢字: 草\n識別子: eki\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2211",
+      "detail": "eki → 草ᴱᴷᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᴱᴷᴵ を eki に復元するための互換キー。現在の漢字割り当ては草ᴱᴵ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -130615,19 +131079,19 @@
     },
     {
       "body": "草ᶠ",
-      "kanji": "草ᶠ",
-      "root": "fle",
+      "kanji": "草",
+      "root": "floks",
       "prefixes": [
-        "fle"
+        "floks"
       ],
-      "insertText": "fle",
-      "detail": "fle → 草ᶠ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᶠ を fle に復元するための互換キー。現在の漢字割り当ては禾ᶠ。",
+      "insertText": "floks",
+      "detail": "floks → 草ᶠ (piv, F=1)",
+      "documentation": "語根: floks\n入力: floks\n最終形: 草ᶠ\n漢字: 草\n識別子: f\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2315",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2271
+      "sourceLine": 2315
     },
     {
       "body": "草ᶠᴬ",
@@ -130712,29 +131176,29 @@
     {
       "body": "草ᶠᴵ",
       "kanji": "草",
-      "root": "fikari",
-      "prefixes": [
-        "fikari"
-      ],
-      "insertText": "fikari",
-      "detail": "fikari → 草ᶠᴵ (piv, F=1)",
-      "documentation": "語根: fikari\n入力: fikari\n最終形: 草ᶠᴵ\n漢字: 草\n識別子: fi\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2357",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 2357
-    },
-    {
-      "body": "草ᶠᴵᴸ",
-      "kanji": "草",
       "root": "filant",
       "prefixes": [
         "filant"
       ],
       "insertText": "filant",
-      "detail": "filant → 草ᶠᴵᴸ (pejvo, F=1)",
-      "documentation": "語根: filant\n入力: filant\n最終形: 草ᶠᴵᴸ\n漢字: 草\n識別子: fil\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2227",
+      "detail": "filant → 草ᶠᴵ (pejvo, F=1)",
+      "documentation": "語根: filant\n入力: filant\n最終形: 草ᶠᴵ\n漢字: 草\n識別子: fi\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2227",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 2227
+    },
+    {
+      "body": "草ᶠᴵᴸ",
+      "kanji": "草ᶠᴵᴸ",
+      "root": "filant",
+      "prefixes": [
+        "filant"
+      ],
+      "insertText": "filant",
+      "detail": "filant → 草ᶠᴵᴸ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᶠᴵᴸ を filant に復元するための互換キー。現在の漢字割り当ては草ᶠᴵ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -130744,18 +131208,18 @@
     {
       "body": "草ᶠᴷ",
       "kanji": "草",
-      "root": "floks",
+      "root": "fikari",
       "prefixes": [
-        "floks"
+        "fikari"
       ],
-      "insertText": "floks",
-      "detail": "floks → 草ᶠᴷ (piv, F=1)",
-      "documentation": "語根: floks\n入力: floks\n最終形: 草ᶠᴷ\n漢字: 草\n識別子: fk\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2315",
+      "insertText": "fikari",
+      "detail": "fikari → 草ᶠᴷ (piv, F=1)",
+      "documentation": "語根: fikari\n入力: fikari\n最終形: 草ᶠᴷ\n漢字: 草\n識別子: fk\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2357",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2315
+      "sourceLine": 2357
     },
     {
       "body": "草ᶠᴸ",
@@ -131096,18 +131560,18 @@
     {
       "body": "草ᴴᴬ",
       "kanji": "草",
-      "root": "hidrokarit",
+      "root": "heliantem",
       "prefixes": [
-        "hidrokarit"
+        "heliantem"
       ],
-      "insertText": "hidrokarit",
-      "detail": "hidrokarit → 草ᴴᴬ (piv, F=1)",
-      "documentation": "語根: hidrokarit\n入力: hidrokarit\n最終形: 草ᴴᴬ\n漢字: 草\n識別子: ha\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2542",
+      "insertText": "heliantem",
+      "detail": "heliantem → 草ᴴᴬ (pejvo, F=1)",
+      "documentation": "語根: heliantem\n入力: heliantem\n最終形: 草ᴴᴬ\n漢字: 草\n識別子: ha\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2261",
       "priority": 0,
       "frequency": 1,
       "base": false,
-      "type": "piv",
-      "sourceLine": 2542
+      "type": "pejvo",
+      "sourceLine": 2261
     },
     {
       "body": "草ᴴᴰ",
@@ -131128,45 +131592,45 @@
     {
       "body": "草ᴴᴱ",
       "kanji": "草",
-      "root": "helikoni",
+      "root": "hiperik",
       "prefixes": [
-        "helikoni"
+        "hiperik"
       ],
-      "insertText": "helikoni",
-      "detail": "helikoni → 草ᴴᴱ (piv, F=1)",
-      "documentation": "語根: helikoni\n入力: helikoni\n最終形: 草ᴴᴱ\n漢字: 草\n識別子: he\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2467",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 2467
-    },
-    {
-      "body": "草ᴴᴱᴸ",
-      "kanji": "草",
-      "root": "heliantem",
-      "prefixes": [
-        "heliantem"
-      ],
-      "insertText": "heliantem",
-      "detail": "heliantem → 草ᴴᴱᴸ (pejvo, F=1)",
-      "documentation": "語根: heliantem\n入力: heliantem\n最終形: 草ᴴᴱᴸ\n漢字: 草\n識別子: hel\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2261",
+      "insertText": "hiperik",
+      "detail": "hiperik → 草ᴴᴱ (pejvo, F=1)",
+      "documentation": "語根: hiperik\n入力: hiperik\n最終形: 草ᴴᴱ\n漢字: 草\n識別子: he\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2244",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "pejvo",
-      "sourceLine": 2261
+      "sourceLine": 2244
     },
     {
-      "body": "草ᴴᴱᴸᴼ",
+      "body": "草ᴴᴱᴸ",
       "kanji": "草",
       "root": "helode",
       "prefixes": [
         "helode"
       ],
       "insertText": "helode",
-      "detail": "helode → 草ᴴᴱᴸᴼ (piv, F=1)",
-      "documentation": "語根: helode\n入力: helode\n最終形: 草ᴴᴱᴸᴼ\n漢字: 草\n識別子: helo\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2563",
+      "detail": "helode → 草ᴴᴱᴸ (piv, F=1)",
+      "documentation": "語根: helode\n入力: helode\n最終形: 草ᴴᴱᴸ\n漢字: 草\n識別子: hel\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2563",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 2563
+    },
+    {
+      "body": "草ᴴᴱᴸᴼ",
+      "kanji": "草ᴴᴱᴸᴼ",
+      "root": "helode",
+      "prefixes": [
+        "helode"
+      ],
+      "insertText": "helode",
+      "detail": "helode → 草ᴴᴱᴸᴼ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᴴᴱᴸᴼ を helode に復元するための互換キー。現在の漢字割り当ては草ᴴᴱᴸ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -131287,14 +131751,14 @@
     },
     {
       "body": "草ᴴᴵᴾ",
-      "kanji": "草",
+      "kanji": "草ᴴᴵᴾ",
       "root": "hiperik",
       "prefixes": [
         "hiperik"
       ],
       "insertText": "hiperik",
-      "detail": "hiperik → 草ᴴᴵᴾ (pejvo, F=1)",
-      "documentation": "語根: hiperik\n入力: hiperik\n最終形: 草ᴴᴵᴾ\n漢字: 草\n識別子: hip\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2244",
+      "detail": "hiperik → 草ᴴᴵᴾ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᴴᴵᴾ を hiperik に復元するための互換キー。現在の漢字割り当ては草ᴴᴱ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -131319,19 +131783,19 @@
     },
     {
       "body": "草ᴴᴷ",
-      "kanji": "草ᴴᴷ",
-      "root": "holk",
+      "kanji": "草",
+      "root": "helikoni",
       "prefixes": [
-        "holk"
+        "helikoni"
       ],
-      "insertText": "holk",
-      "detail": "holk → 草ᴴᴷ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᴴᴷ を holk に復元するための互換キー。現在の漢字割り当ては禾ᴴ。",
+      "insertText": "helikoni",
+      "detail": "helikoni → 草ᴴᴷ (piv, F=1)",
+      "documentation": "語根: helikoni\n入力: helikoni\n最終形: 草ᴴᴷ\n漢字: 草\n識別子: hk\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2467",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2286
+      "sourceLine": 2467
     },
     {
       "body": "草ᴴᴸ",
@@ -131383,19 +131847,19 @@
     },
     {
       "body": "草ᴴᴼ",
-      "kanji": "草ᴴᴼ",
-      "root": "hordelim",
+      "kanji": "草",
+      "root": "hidrokarit",
       "prefixes": [
-        "hordelim"
+        "hidrokarit"
       ],
-      "insertText": "hordelim",
-      "detail": "hordelim → 草ᴴᴼ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᴴᴼ を hordelim に復元するための互換キー。現在の漢字割り当ては禾ᴴᴿ。",
+      "insertText": "hidrokarit",
+      "detail": "hidrokarit → 草ᴴᴼ (piv, F=1)",
+      "documentation": "語根: hidrokarit\n入力: hidrokarit\n最終形: 草ᴴᴼ\n漢字: 草\n識別子: ho\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2542",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2471
+      "sourceLine": 2542
     },
     {
       "body": "草ᴴᴼᴿ",
@@ -131719,30 +132183,30 @@
     },
     {
       "body": "草ᴷᴬᴹ",
-      "kanji": "草ᴷᴬᴹ",
-      "root": "kamemor",
-      "prefixes": [
-        "kamemor"
-      ],
-      "insertText": "kamemor",
-      "detail": "kamemor → 草ᴷᴬᴹ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᴷᴬᴹ を kamemor に復元するための互換キー。現在の漢字割り当ては果ᴷᴹ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 2426
-    },
-    {
-      "body": "草ᴷᴬᴹᴾ",
       "kanji": "草",
       "root": "kampanul",
       "prefixes": [
         "kampanul"
       ],
       "insertText": "kampanul",
-      "detail": "kampanul → 草ᴷᴬᴹᴾ (pejvo, F=1)",
-      "documentation": "語根: kampanul\n入力: kampanul\n最終形: 草ᴷᴬᴹᴾ\n漢字: 草\n識別子: kamp\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2252",
+      "detail": "kampanul → 草ᴷᴬᴹ (pejvo, F=1)",
+      "documentation": "語根: kampanul\n入力: kampanul\n最終形: 草ᴷᴬᴹ\n漢字: 草\n識別子: kam\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2252",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 2252
+    },
+    {
+      "body": "草ᴷᴬᴹᴾ",
+      "kanji": "草ᴷᴬᴹᴾ",
+      "root": "kampanul",
+      "prefixes": [
+        "kampanul"
+      ],
+      "insertText": "kampanul",
+      "detail": "kampanul → 草ᴷᴬᴹᴾ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᴷᴬᴹᴾ を kampanul に復元するための互換キー。現在の漢字割り当ては草ᴷᴬᴹ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -132407,19 +132871,19 @@
     },
     {
       "body": "草ᴸᴸ",
-      "kanji": "草ᴸᴸ",
-      "root": "loli",
+      "kanji": "草",
+      "root": "lobeli",
       "prefixes": [
-        "loli"
+        "lobeli"
       ],
-      "insertText": "loli",
-      "detail": "loli → 草ᴸᴸ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᴸᴸ を loli に復元するための互換キー。現在の漢字割り当ては禾ᴸᴸ。",
+      "insertText": "lobeli",
+      "detail": "lobeli → 草ᴸᴸ (pejvo, F=1)",
+      "documentation": "語根: lobeli\n入力: lobeli\n最終形: 草ᴸᴸ\n漢字: 草\n識別子: ll\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2234",
       "priority": 0,
       "frequency": 1,
       "base": false,
-      "type": "piv",
-      "sourceLine": 2293
+      "type": "pejvo",
+      "sourceLine": 2234
     },
     {
       "body": "草ᴸᴹ",
@@ -132471,14 +132935,14 @@
     },
     {
       "body": "草ᴸᴼᴮ",
-      "kanji": "草",
+      "kanji": "草ᴸᴼᴮ",
       "root": "lobeli",
       "prefixes": [
         "lobeli"
       ],
       "insertText": "lobeli",
-      "detail": "lobeli → 草ᴸᴼᴮ (pejvo, F=1)",
-      "documentation": "語根: lobeli\n入力: lobeli\n最終形: 草ᴸᴼᴮ\n漢字: 草\n識別子: lob\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2234",
+      "detail": "lobeli → 草ᴸᴼᴮ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᴸᴼᴮ を lobeli に復元するための互換キー。現在の漢字割り当ては草ᴸᴸ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -132696,29 +133160,29 @@
     {
       "body": "草ᴹᴵ",
       "kanji": "草",
-      "root": "mirabil",
-      "prefixes": [
-        "mirabil"
-      ],
-      "insertText": "mirabil",
-      "detail": "mirabil → 草ᴹᴵ (piv, F=1)",
-      "documentation": "語根: mirabil\n入力: mirabil\n最終形: 草ᴹᴵ\n漢字: 草\n識別子: mi\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2432",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 2432
-    },
-    {
-      "body": "草ᴹᴵᴼ",
-      "kanji": "草",
       "root": "miozot",
       "prefixes": [
         "miozot"
       ],
       "insertText": "miozot",
-      "detail": "miozot → 草ᴹᴵᴼ (pejvo, F=1)",
-      "documentation": "語根: miozot\n入力: miozot\n最終形: 草ᴹᴵᴼ\n漢字: 草\n識別子: mio\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2235",
+      "detail": "miozot → 草ᴹᴵ (pejvo, F=1)",
+      "documentation": "語根: miozot\n入力: miozot\n最終形: 草ᴹᴵ\n漢字: 草\n識別子: mi\n型: pejvo\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2235",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 2235
+    },
+    {
+      "body": "草ᴹᴵᴼ",
+      "kanji": "草ᴹᴵᴼ",
+      "root": "miozot",
+      "prefixes": [
+        "miozot"
+      ],
+      "insertText": "miozot",
+      "detail": "miozot → 草ᴹᴵᴼ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᴹᴵᴼ を miozot に復元するための互換キー。現在の漢字割り当ては草ᴹᴵ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -132743,19 +133207,19 @@
     },
     {
       "body": "草ᴹᴸ",
-      "kanji": "草ᴹᴸ",
-      "root": "molini",
+      "kanji": "草",
+      "root": "mirabil",
       "prefixes": [
-        "molini"
+        "mirabil"
       ],
-      "insertText": "molini",
-      "detail": "molini → 草ᴹᴸ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᴹᴸ を molini に復元するための互換キー。現在の漢字割り当ては禾ᴹ。",
+      "insertText": "mirabil",
+      "detail": "mirabil → 草ᴹᴸ (piv, F=1)",
+      "documentation": "語根: mirabil\n入力: mirabil\n最終形: 草ᴹᴸ\n漢字: 草\n識別子: ml\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2432",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2384
+      "sourceLine": 2432
     },
     {
       "body": "草ᴹᴹ",
@@ -133192,18 +133656,18 @@
     {
       "body": "草ᴾᴬ",
       "kanji": "草",
-      "root": "patienc",
+      "root": "paroniki",
       "prefixes": [
-        "patienc"
+        "paroniki"
       ],
-      "insertText": "patienc",
-      "detail": "patienc → 草ᴾᴬ (piv, F=1)",
-      "documentation": "語根: patienc\n入力: patienc\n最終形: 草ᴾᴬ\n漢字: 草\n識別子: pa\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2449",
+      "insertText": "paroniki",
+      "detail": "paroniki → 草ᴾᴬ (piv, F=1)",
+      "documentation": "語根: paroniki\n入力: paroniki\n最終形: 草ᴾᴬ\n漢字: 草\n識別子: pa\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2485",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2449
+      "sourceLine": 2485
     },
     {
       "body": "草ᴾᴬᴺ",
@@ -133271,19 +133735,19 @@
     },
     {
       "body": "草ᴾᶜ",
-      "kanji": "草ᴾᶜ",
-      "root": "pecaj",
+      "kanji": "草",
+      "root": "patienc",
       "prefixes": [
-        "pecaj"
+        "patienc"
       ],
-      "insertText": "pecaj",
-      "detail": "pecaj → 草ᴾᶜ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᴾᶜ を pecaj に復元するための互換キー。現在の漢字割り当ては白菜。",
+      "insertText": "patienc",
+      "detail": "patienc → 草ᴾᶜ (piv, F=1)",
+      "documentation": "語根: patienc\n入力: patienc\n最終形: 草ᴾᶜ\n漢字: 草\n識別子: pc\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2449",
       "priority": 0,
       "frequency": 1,
-      "base": true,
+      "base": false,
       "type": "piv",
-      "sourceLine": 2329
+      "sourceLine": 2449
     },
     {
       "body": "草ᴾᴰ",
@@ -133384,18 +133848,18 @@
     {
       "body": "草ᴾᴵ",
       "kanji": "草",
-      "root": "paroniki",
+      "root": "pulsatil",
       "prefixes": [
-        "paroniki"
+        "pulsatil"
       ],
-      "insertText": "paroniki",
-      "detail": "paroniki → 草ᴾᴵ (piv, F=1)",
-      "documentation": "語根: paroniki\n入力: paroniki\n最終形: 草ᴾᴵ\n漢字: 草\n識別子: pi\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2485",
+      "insertText": "pulsatil",
+      "detail": "pulsatil → 草ᴾᴵ (piv, F=1)",
+      "documentation": "語根: pulsatil\n入力: pulsatil\n最終形: 草ᴾᴵ\n漢字: 草\n識別子: pi\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2491",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2485
+      "sourceLine": 2491
     },
     {
       "body": "草ᴾᴵᴺ",
@@ -133687,14 +134151,14 @@
     },
     {
       "body": "草ᴾᵁᴸ",
-      "kanji": "草",
+      "kanji": "草ᴾᵁᴸ",
       "root": "pulsatil",
       "prefixes": [
         "pulsatil"
       ],
       "insertText": "pulsatil",
-      "detail": "pulsatil → 草ᴾᵁᴸ (piv, F=1)",
-      "documentation": "語根: pulsatil\n入力: pulsatil\n最終形: 草ᴾᵁᴸ\n漢字: 草\n識別子: pul\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2491",
+      "detail": "pulsatil → 草ᴾᵁᴸ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᴾᵁᴸ を pulsatil に復元するための互換キー。現在の漢字割り当ては草ᴾᴵ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -134055,14 +134519,14 @@
     },
     {
       "body": "草ˢᴬᴺ",
-      "kanji": "草",
+      "kanji": "草ˢᴬᴺ",
       "root": "sansevier",
       "prefixes": [
         "sansevier"
       ],
       "insertText": "sansevier",
-      "detail": "sansevier → 草ˢᴬᴺ (piv, F=1)",
-      "documentation": "語根: sansevier\n入力: sansevier\n最終形: 草ˢᴬᴺ\n漢字: 草\n識別子: san\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2534",
+      "detail": "sansevier → 草ˢᴬᴺ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ˢᴬᴺ を sansevier に復元するための互換キー。現在の漢字割り当ては草ˢˢ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -134439,19 +134903,19 @@
     },
     {
       "body": "草ˢˢ",
-      "kanji": "草ˢˢ",
-      "root": "sesleri",
+      "kanji": "草",
+      "root": "sansevier",
       "prefixes": [
-        "sesleri"
+        "sansevier"
       ],
-      "insertText": "sesleri",
-      "detail": "sesleri → 草ˢˢ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ˢˢ を sesleri に復元するための互換キー。現在の漢字割り当ては禾ˢ。",
+      "insertText": "sansevier",
+      "detail": "sansevier → 草ˢˢ (piv, F=1)",
+      "documentation": "語根: sansevier\n入力: sansevier\n最終形: 草ˢˢ\n漢字: 草\n識別子: ss\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2534",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2441
+      "sourceLine": 2534
     },
     {
       "body": "草ˢᵀ",
@@ -134583,19 +135047,19 @@
     },
     {
       "body": "草ᵀ",
-      "kanji": "草ᵀ",
-      "root": "tragant",
+      "kanji": "草",
+      "root": "tam",
       "prefixes": [
-        "tragant"
+        "tam"
       ],
-      "insertText": "tragant",
-      "detail": "tragant → 草ᵀ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᵀ を tragant に復元するための互換キー。現在の漢字割り当ては胶ᵀ。",
+      "insertText": "tam",
+      "detail": "tam → 草ᵀ (piv, F=1)",
+      "documentation": "語根: tam\n入力: tam\n最終形: 草ᵀ\n漢字: 草\n識別子: t\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2272",
       "priority": 0,
       "frequency": 1,
       "base": false,
-      "type": "pejvo",
-      "sourceLine": 2206
+      "type": "piv",
+      "sourceLine": 2272
     },
     {
       "body": "草ᵀᴰ",
@@ -134711,14 +135175,14 @@
     },
     {
       "body": "草ᵀᴹ",
-      "kanji": "草",
+      "kanji": "草ᵀᴹ",
       "root": "tam",
       "prefixes": [
         "tam"
       ],
       "insertText": "tam",
-      "detail": "tam → 草ᵀᴹ (piv, F=1)",
-      "documentation": "語根: tam\n入力: tam\n最終形: 草ᵀᴹ\n漢字: 草\n識別子: tm\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2272",
+      "detail": "tam → 草ᵀᴹ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᵀᴹ を tam に復元するための互換キー。現在の漢字割り当ては草ᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -135015,30 +135479,30 @@
     },
     {
       "body": "草ᶻ",
-      "kanji": "草ᶻ",
-      "root": "ze",
-      "prefixes": [
-        "ze"
-      ],
-      "insertText": "ze",
-      "detail": "ze → 草ᶻ (旧表記・逆変換専用)",
-      "documentation": "旧表記 草ᶻ を ze に復元するための互換キー。現在の漢字割り当ては禾ᶻ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 2269
-    },
-    {
-      "body": "草ᶻᴳ",
       "kanji": "草",
       "root": "zigofil",
       "prefixes": [
         "zigofil"
       ],
       "insertText": "zigofil",
-      "detail": "zigofil → 草ᶻᴳ (piv, F=1)",
-      "documentation": "語根: zigofil\n入力: zigofil\n最終形: 草ᶻᴳ\n漢字: 草\n識別子: zg\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2448",
+      "detail": "zigofil → 草ᶻ (piv, F=1)",
+      "documentation": "語根: zigofil\n入力: zigofil\n最終形: 草ᶻ\n漢字: 草\n識別子: z\n型: piv\nF(汎用性): 1\nグループ数: 332\n基本形: no\n出典: _identifier_sidecar.tsv:2448",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 2448
+    },
+    {
+      "body": "草ᶻᴳ",
+      "kanji": "草ᶻᴳ",
+      "root": "zigofil",
+      "prefixes": [
+        "zigofil"
+      ],
+      "insertText": "zigofil",
+      "detail": "zigofil → 草ᶻᴳ (旧表記・逆変換専用)",
+      "documentation": "旧表記 草ᶻᴳ を zigofil に復元するための互換キー。現在の漢字割り当ては草ᶻ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -135399,30 +135863,30 @@
     },
     {
       "body": "药ᴬ",
-      "kanji": "药ᴬ",
-      "root": "apotek",
-      "prefixes": [
-        "apotek"
-      ],
-      "insertText": "apotek",
-      "detail": "apotek → 药ᴬ (旧表記・逆変換専用)",
-      "documentation": "旧表記 药ᴬ を apotek に復元するための互換キー。現在の漢字割り当ては药店。",
-      "priority": 0,
-      "frequency": 3,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 4199
-    },
-    {
-      "body": "药ᴬᴺ",
       "kanji": "药",
       "root": "anter",
       "prefixes": [
         "anter"
       ],
       "insertText": "anter",
-      "detail": "anter → 药ᴬᴺ (pejvo, F=1)",
-      "documentation": "語根: anter\n入力: anter\n最終形: 药ᴬᴺ\n漢字: 药\n識別子: an\n型: pejvo\nF(汎用性): 1\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:4204",
+      "detail": "anter → 药ᴬ (pejvo, F=1)",
+      "documentation": "語根: anter\n入力: anter\n最終形: 药ᴬ\n漢字: 药\n識別子: a\n型: pejvo\nF(汎用性): 1\nグループ数: 5\n基本形: no\n出典: _identifier_sidecar.tsv:4204",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 4204
+    },
+    {
+      "body": "药ᴬᴺ",
+      "kanji": "药ᴬᴺ",
+      "root": "anter",
+      "prefixes": [
+        "anter"
+      ],
+      "insertText": "anter",
+      "detail": "anter → 药ᴬᴺ (旧表記・逆変換専用)",
+      "documentation": "旧表記 药ᴬᴺ を anter に復元するための互換キー。現在の漢字割り当ては药ᴬ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -137479,19 +137943,19 @@
     },
     {
       "body": "菌ᴷ",
-      "kanji": "菌ᴷ",
-      "root": "klatr",
+      "kanji": "菌",
+      "root": "kandid",
       "prefixes": [
-        "klatr"
+        "kandid"
       ],
-      "insertText": "klatr",
-      "detail": "klatr → 菌ᴷ (旧表記・逆変換専用)",
-      "documentation": "旧表記 菌ᴷ を klatr に復元するための互換キー。現在の漢字割り当ては茸ᴷ。",
+      "insertText": "kandid",
+      "detail": "kandid → 菌ᴷ (piv, F=3)",
+      "documentation": "語根: kandid\n入力: kandid\n最終形: 菌ᴷ\n漢字: 菌\n識別子: k\n型: piv\nF(汎用性): 3\nグループ数: 41\n基本形: no\n出典: _identifier_sidecar.tsv:5509",
       "priority": 0,
-      "frequency": 1,
+      "frequency": 3,
       "base": false,
       "type": "piv",
-      "sourceLine": 5504
+      "sourceLine": 5509
     },
     {
       "body": "菌ᴷᴮ",
@@ -137559,14 +138023,14 @@
     },
     {
       "body": "菌ᴷᴺ",
-      "kanji": "菌",
+      "kanji": "菌ᴷᴺ",
       "root": "kandid",
       "prefixes": [
         "kandid"
       ],
       "insertText": "kandid",
-      "detail": "kandid → 菌ᴷᴺ (piv, F=3)",
-      "documentation": "語根: kandid\n入力: kandid\n最終形: 菌ᴷᴺ\n漢字: 菌\n識別子: kn\n型: piv\nF(汎用性): 3\nグループ数: 41\n基本形: no\n出典: _identifier_sidecar.tsv:5509",
+      "detail": "kandid → 菌ᴷᴺ (旧表記・逆変換専用)",
+      "documentation": "旧表記 菌ᴷᴺ を kandid に復元するための互換キー。現在の漢字割り当ては菌ᴷ。",
       "priority": 0,
       "frequency": 3,
       "base": false,
@@ -137655,19 +138119,19 @@
     },
     {
       "body": "菌ᴸ",
-      "kanji": "菌ᴸ",
-      "root": "lakari",
+      "kanji": "菌",
+      "root": "lecide",
       "prefixes": [
-        "lakari"
+        "lecide"
       ],
-      "insertText": "lakari",
-      "detail": "lakari → 菌ᴸ (旧表記・逆変換専用)",
-      "documentation": "旧表記 菌ᴸ を lakari に復元するための互換キー。現在の漢字割り当ては茸ᴸ。",
+      "insertText": "lecide",
+      "detail": "lecide → 菌ᴸ (piv, F=1)",
+      "documentation": "語根: lecide\n入力: lecide\n最終形: 菌ᴸ\n漢字: 菌\n識別子: l\n型: piv\nF(汎用性): 1\nグループ数: 41\n基本形: no\n出典: _identifier_sidecar.tsv:5519",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 5518
+      "sourceLine": 5519
     },
     {
       "body": "菌ᴸᴮ",
@@ -137687,14 +138151,14 @@
     },
     {
       "body": "菌ᴸᶜ",
-      "kanji": "菌",
+      "kanji": "菌ᴸᶜ",
       "root": "lecide",
       "prefixes": [
         "lecide"
       ],
       "insertText": "lecide",
-      "detail": "lecide → 菌ᴸᶜ (piv, F=1)",
-      "documentation": "語根: lecide\n入力: lecide\n最終形: 菌ᴸᶜ\n漢字: 菌\n識別子: lc\n型: piv\nF(汎用性): 1\nグループ数: 41\n基本形: no\n出典: _identifier_sidecar.tsv:5519",
+      "detail": "lecide → 菌ᴸᶜ (旧表記・逆変換専用)",
+      "documentation": "旧表記 菌ᴸᶜ を lecide に復元するための互換キー。現在の漢字割り当ては菌ᴸ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -138119,19 +138583,19 @@
     },
     {
       "body": "菌ᴾ",
-      "kanji": "菌ᴾ",
-      "root": "peziz",
+      "kanji": "菌",
+      "root": "parmeli",
       "prefixes": [
-        "peziz"
+        "parmeli"
       ],
-      "insertText": "peziz",
-      "detail": "peziz → 菌ᴾ (旧表記・逆変換専用)",
-      "documentation": "旧表記 菌ᴾ を peziz に復元するための互換キー。現在の漢字割り当ては茸ᴾ。",
+      "insertText": "parmeli",
+      "detail": "parmeli → 菌ᴾ (piv, F=1)",
+      "documentation": "語根: parmeli\n入力: parmeli\n最終形: 菌ᴾ\n漢字: 菌\n識別子: p\n型: piv\nF(汎用性): 1\nグループ数: 41\n基本形: no\n出典: _identifier_sidecar.tsv:5540",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 5506
+      "sourceLine": 5540
     },
     {
       "body": "菌ᴾᶜ",
@@ -138247,14 +138711,14 @@
     },
     {
       "body": "菌ᴾᴿ",
-      "kanji": "菌",
+      "kanji": "菌ᴾᴿ",
       "root": "parmeli",
       "prefixes": [
         "parmeli"
       ],
       "insertText": "parmeli",
-      "detail": "parmeli → 菌ᴾᴿ (piv, F=1)",
-      "documentation": "語根: parmeli\n入力: parmeli\n最終形: 菌ᴾᴿ\n漢字: 菌\n識別子: pr\n型: piv\nF(汎用性): 1\nグループ数: 41\n基本形: no\n出典: _identifier_sidecar.tsv:5540",
+      "detail": "parmeli → 菌ᴾᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 菌ᴾᴿ を parmeli に復元するための互換キー。現在の漢字割り当ては菌ᴾ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -138295,19 +138759,19 @@
     },
     {
       "body": "菌ᴿ",
-      "kanji": "菌ᴿ",
-      "root": "rusul",
+      "kanji": "菌",
+      "root": "rokcel",
       "prefixes": [
-        "rusul"
+        "rokcel"
       ],
-      "insertText": "rusul",
-      "detail": "rusul → 菌ᴿ (旧表記・逆変換専用)",
-      "documentation": "旧表記 菌ᴿ を rusul に復元するための互換キー。現在の漢字割り当ては茸ᴿ。",
+      "insertText": "rokcel",
+      "detail": "rokcel → 菌ᴿ (piv, F=1)",
+      "documentation": "語根: rokcel\n入力: rokcel\n最終形: 菌ᴿ\n漢字: 菌\n識別子: r\n型: piv\nF(汎用性): 1\nグループ数: 41\n基本形: no\n出典: _identifier_sidecar.tsv:5527",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 5508
+      "sourceLine": 5527
     },
     {
       "body": "菌ᴿᶜ",
@@ -138327,14 +138791,14 @@
     },
     {
       "body": "菌ᴿᴷ",
-      "kanji": "菌",
+      "kanji": "菌ᴿᴷ",
       "root": "rokcel",
       "prefixes": [
         "rokcel"
       ],
       "insertText": "rokcel",
-      "detail": "rokcel → 菌ᴿᴷ (piv, F=1)",
-      "documentation": "語根: rokcel\n入力: rokcel\n最終形: 菌ᴿᴷ\n漢字: 菌\n識別子: rk\n型: piv\nF(汎用性): 1\nグループ数: 41\n基本形: no\n出典: _identifier_sidecar.tsv:5527",
+      "detail": "rokcel → 菌ᴿᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 菌ᴿᴷ を rokcel に復元するための互換キー。現在の漢字割り当ては菌ᴿ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -141255,19 +141719,19 @@
     },
     {
       "body": "虫ᶜ",
-      "kanji": "虫ᶜ",
-      "root": "cece",
+      "kanji": "虫",
+      "root": "cerkari",
       "prefixes": [
-        "cece"
+        "cerkari"
       ],
-      "insertText": "cece",
-      "detail": "cece → 虫ᶜ (旧表記・逆変換専用)",
-      "documentation": "旧表記 虫ᶜ を cece に復元するための互換キー。現在の漢字割り当ては蝇ᶜ。",
+      "insertText": "cerkari",
+      "detail": "cerkari → 虫ᶜ (piv, F=1)",
+      "documentation": "語根: cerkari\n入力: cerkari\n最終形: 虫ᶜ\n漢字: 虫\n識別子: c\n型: piv\nF(汎用性): 1\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2649",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2606
+      "sourceLine": 2649
     },
     {
       "body": "虫ᶜ̂",
@@ -141335,14 +141799,14 @@
     },
     {
       "body": "虫ᶜᴿ",
-      "kanji": "虫",
+      "kanji": "虫ᶜᴿ",
       "root": "cerkari",
       "prefixes": [
         "cerkari"
       ],
       "insertText": "cerkari",
-      "detail": "cerkari → 虫ᶜᴿ (piv, F=1)",
-      "documentation": "語根: cerkari\n入力: cerkari\n最終形: 虫ᶜᴿ\n漢字: 虫\n識別子: cr\n型: piv\nF(汎用性): 1\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2649",
+      "detail": "cerkari → 虫ᶜᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 虫ᶜᴿ を cerkari に復元するための互換キー。現在の漢字割り当ては虫ᶜ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -141367,19 +141831,19 @@
     },
     {
       "body": "虫ᴰ",
-      "kanji": "虫ᴰ",
-      "root": "ditisk",
+      "kanji": "虫",
+      "root": "demodeks",
       "prefixes": [
-        "ditisk"
+        "demodeks"
       ],
-      "insertText": "ditisk",
-      "detail": "ditisk → 虫ᴰ (旧表記・逆変換専用)",
-      "documentation": "旧表記 虫ᴰ を ditisk に復元するための互換キー。現在の漢字割り当ては甲ᴰ。",
+      "insertText": "demodeks",
+      "detail": "demodeks → 虫ᴰ (piv, F=2)",
+      "documentation": "語根: demodeks\n入力: demodeks\n最終形: 虫ᴰ\n漢字: 虫\n識別子: d\n型: piv\nF(汎用性): 2\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2657",
       "priority": 0,
-      "frequency": 1,
+      "frequency": 2,
       "base": false,
       "type": "piv",
-      "sourceLine": 2631
+      "sourceLine": 2657
     },
     {
       "body": "虫ᴰᶠ",
@@ -141399,14 +141863,14 @@
     },
     {
       "body": "虫ᴰᴹ",
-      "kanji": "虫",
+      "kanji": "虫ᴰᴹ",
       "root": "demodeks",
       "prefixes": [
         "demodeks"
       ],
       "insertText": "demodeks",
-      "detail": "demodeks → 虫ᴰᴹ (piv, F=2)",
-      "documentation": "語根: demodeks\n入力: demodeks\n最終形: 虫ᴰᴹ\n漢字: 虫\n識別子: dm\n型: piv\nF(汎用性): 2\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2657",
+      "detail": "demodeks → 虫ᴰᴹ (旧表記・逆変換専用)",
+      "documentation": "旧表記 虫ᴰᴹ を demodeks に復元するための互換キー。現在の漢字割り当ては虫ᴰ。",
       "priority": 0,
       "frequency": 2,
       "base": false,
@@ -141687,19 +142151,19 @@
     },
     {
       "body": "虫ᴳ",
-      "kanji": "虫ᴳ",
-      "root": "geotrup",
+      "kanji": "虫",
+      "root": "gordi",
       "prefixes": [
-        "geotrup"
+        "gordi"
       ],
-      "insertText": "geotrup",
-      "detail": "geotrup → 虫ᴳ (旧表記・逆変換専用)",
-      "documentation": "旧表記 虫ᴳ を geotrup に復元するための互換キー。現在の漢字割り当ては甲ᴳ。",
+      "insertText": "gordi",
+      "detail": "gordi → 虫ᴳ (piv, F=4)",
+      "documentation": "語根: gordi\n入力: gordi\n最終形: 虫ᴳ\n漢字: 虫\n識別子: g\n型: piv\nF(汎用性): 4\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2613",
       "priority": 0,
-      "frequency": 1,
+      "frequency": 4,
       "base": false,
-      "type": "pejvo",
-      "sourceLine": 2591
+      "type": "piv",
+      "sourceLine": 2613
     },
     {
       "body": "虫ᴳᴸ",
@@ -141735,14 +142199,14 @@
     },
     {
       "body": "虫ᴳᴿ",
-      "kanji": "虫",
+      "kanji": "虫ᴳᴿ",
       "root": "gordi",
       "prefixes": [
         "gordi"
       ],
       "insertText": "gordi",
-      "detail": "gordi → 虫ᴳᴿ (piv, F=4)",
-      "documentation": "語根: gordi\n入力: gordi\n最終形: 虫ᴳᴿ\n漢字: 虫\n識別子: gr\n型: piv\nF(汎用性): 4\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2613",
+      "detail": "gordi → 虫ᴳᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 虫ᴳᴿ を gordi に復元するための互換キー。現在の漢字割り当ては虫ᴳ。",
       "priority": 0,
       "frequency": 4,
       "base": false,
@@ -142151,19 +142615,19 @@
     },
     {
       "body": "虫ᴹ",
-      "kanji": "虫ᴹ",
-      "root": "melo",
+      "kanji": "虫",
+      "root": "mant",
       "prefixes": [
-        "melo"
+        "mant"
       ],
-      "insertText": "melo",
-      "detail": "melo → 虫ᴹ (旧表記・逆変換専用)",
-      "documentation": "旧表記 虫ᴹ を melo に復元するための互換キー。現在の漢字割り当ては甲ᴹᴼ。",
+      "insertText": "mant",
+      "detail": "mant → 虫ᴹ (piv, F=1)",
+      "documentation": "語根: mant\n入力: mant\n最終形: 虫ᴹ\n漢字: 虫\n識別子: m\n型: piv\nF(汎用性): 1\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2675",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 2610
+      "sourceLine": 2675
     },
     {
       "body": "虫ᴹᴷ",
@@ -142183,14 +142647,14 @@
     },
     {
       "body": "虫ᴹᴺ",
-      "kanji": "虫",
+      "kanji": "虫ᴹᴺ",
       "root": "mant",
       "prefixes": [
         "mant"
       ],
       "insertText": "mant",
-      "detail": "mant → 虫ᴹᴺ (piv, F=1)",
-      "documentation": "語根: mant\n入力: mant\n最終形: 虫ᴹᴺ\n漢字: 虫\n識別子: mn\n型: piv\nF(汎用性): 1\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2675",
+      "detail": "mant → 虫ᴹᴺ (旧表記・逆変換専用)",
+      "documentation": "旧表記 虫ᴹᴺ を mant に復元するための互換キー。現在の漢字割り当ては虫ᴹ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -142295,30 +142759,30 @@
     },
     {
       "body": "虫ᴼ",
-      "kanji": "虫ᴼ",
-      "root": "ojstr",
-      "prefixes": [
-        "ojstr"
-      ],
-      "insertText": "ojstr",
-      "detail": "ojstr → 虫ᴼ (旧表記・逆変換専用)",
-      "documentation": "旧表記 虫ᴼ を ojstr に復元するための互換キー。現在の漢字割り当ては蝇ᴼ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "pejvo",
-      "sourceLine": 2587
-    },
-    {
-      "body": "虫ᴼᴷ",
       "kanji": "虫",
       "root": "oksiur",
       "prefixes": [
         "oksiur"
       ],
       "insertText": "oksiur",
-      "detail": "oksiur → 虫ᴼᴷ (piv, F=1)",
-      "documentation": "語根: oksiur\n入力: oksiur\n最終形: 虫ᴼᴷ\n漢字: 虫\n識別子: ok\n型: piv\nF(汎用性): 1\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2627",
+      "detail": "oksiur → 虫ᴼ (piv, F=1)",
+      "documentation": "語根: oksiur\n入力: oksiur\n最終形: 虫ᴼ\n漢字: 虫\n識別子: o\n型: piv\nF(汎用性): 1\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2627",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 2627
+    },
+    {
+      "body": "虫ᴼᴷ",
+      "kanji": "虫ᴼᴷ",
+      "root": "oksiur",
+      "prefixes": [
+        "oksiur"
+      ],
+      "insertText": "oksiur",
+      "detail": "oksiur → 虫ᴼᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 虫ᴼᴷ を oksiur に復元するための互換キー。現在の漢字割り当ては虫ᴼ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -142333,8 +142797,24 @@
         "oksiuricid"
       ],
       "insertText": "oksiuricid",
-      "detail": "oksiuricid → 虫ᴼᴷ杀 (piv, F=1, 基本形)",
-      "documentation": "語根: oksiuricid\n入力: oksiuricid\n最終形: 虫ᴼᴷ杀\n漢字: 虫ᴼᴷ杀\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9395",
+      "detail": "oksiuricid → 虫ᴼᴷ杀 (旧表記・逆変換専用)",
+      "documentation": "旧表記 虫ᴼᴷ杀 を oksiuricid に復元するための互換キー。現在の漢字割り当ては虫ᴼ杀。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9395
+    },
+    {
+      "body": "虫ᴼ杀",
+      "kanji": "虫ᴼ杀",
+      "root": "oksiuricid",
+      "prefixes": [
+        "oksiuricid"
+      ],
+      "insertText": "oksiuricid",
+      "detail": "oksiuricid → 虫ᴼ杀 (piv, F=1, 基本形)",
+      "documentation": "語根: oksiuricid\n入力: oksiuricid\n最終形: 虫ᴼ杀\n漢字: 虫ᴼ杀\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9395",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -142455,19 +142935,19 @@
     },
     {
       "body": "虫ᵀ",
-      "kanji": "虫ᵀ",
-      "root": "tine",
+      "kanji": "虫",
+      "root": "tipul",
       "prefixes": [
-        "tine"
+        "tipul"
       ],
-      "insertText": "tine",
-      "detail": "tine → 虫ᵀ (旧表記・逆変換専用)",
-      "documentation": "旧表記 虫ᵀ を tine に復元するための互換キー。現在の漢字割り当ては蛾ᵀ。",
+      "insertText": "tipul",
+      "detail": "tipul → 虫ᵀ (pejvo, F=1)",
+      "documentation": "語根: tipul\n入力: tipul\n最終形: 虫ᵀ\n漢字: 虫\n識別子: t\n型: pejvo\nF(汎用性): 1\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2588",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "pejvo",
-      "sourceLine": 2583
+      "sourceLine": 2588
     },
     {
       "body": "虫ᵀᴮ",
@@ -142535,14 +143015,14 @@
     },
     {
       "body": "虫ᵀᴾ",
-      "kanji": "虫",
+      "kanji": "虫ᵀᴾ",
       "root": "tipul",
       "prefixes": [
         "tipul"
       ],
       "insertText": "tipul",
-      "detail": "tipul → 虫ᵀᴾ (pejvo, F=1)",
-      "documentation": "語根: tipul\n入力: tipul\n最終形: 虫ᵀᴾ\n漢字: 虫\n識別子: tp\n型: pejvo\nF(汎用性): 1\nグループ数: 58\n基本形: no\n出典: _identifier_sidecar.tsv:2588",
+      "detail": "tipul → 虫ᵀᴾ (旧表記・逆変換専用)",
+      "documentation": "旧表記 虫ᵀᴾ を tipul に復元するための互換キー。現在の漢字割り当ては虫ᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -154246,6 +154726,22 @@
       "sourceLine": 10367
     },
     {
+      "body": "超ᴹ心ᴾ",
+      "kanji": "超ᴹ心ᴾ",
+      "root": "metapsiki",
+      "prefixes": [
+        "metapsiki"
+      ],
+      "insertText": "metapsiki",
+      "detail": "metapsiki → 超ᴹ心ᴾ (piv, F=1, 基本形)",
+      "documentation": "語根: metapsiki\n入力: metapsiki\n最終形: 超ᴹ心ᴾ\n漢字: 超ᴹ心ᴾ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9619",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9619
+    },
+    {
       "body": "超ᴹ心ᴾˢ",
       "kanji": "超ᴹ心ᴾˢ",
       "root": "metapsiki",
@@ -154253,8 +154749,8 @@
         "metapsiki"
       ],
       "insertText": "metapsiki",
-      "detail": "metapsiki → 超ᴹ心ᴾˢ (piv, F=1, 基本形)",
-      "documentation": "語根: metapsiki\n入力: metapsiki\n最終形: 超ᴹ心ᴾˢ\n漢字: 超ᴹ心ᴾˢ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9619",
+      "detail": "metapsiki → 超ᴹ心ᴾˢ (旧表記・逆変換専用)",
+      "documentation": "旧表記 超ᴹ心ᴾˢ を metapsiki に復元するための互換キー。現在の漢字割り当ては超ᴹ心ᴾ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -154270,7 +154766,7 @@
       ],
       "insertText": "metapsiki",
       "detail": "metapsiki → 超ᴹ心ᴾˢᴹ (旧表記・逆変換専用)",
-      "documentation": "旧表記 超ᴹ心ᴾˢᴹ を metapsiki に復元するための互換キー。現在の漢字割り当ては超ᴹ心ᴾˢ。",
+      "documentation": "旧表記 超ᴹ心ᴾˢᴹ を metapsiki に復元するための互換キー。現在の漢字割り当ては超ᴹ心ᴾ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -155750,6 +156246,22 @@
       "sourceLine": 7307
     },
     {
+      "body": "软玉",
+      "kanji": "软玉",
+      "root": "nefrit",
+      "prefixes": [
+        "nefrit"
+      ],
+      "insertText": "nefrit",
+      "detail": "nefrit → 软玉 (鉱物・明示選択の逆引き専用)",
+      "documentation": "鉱物のnefritを出現単位で明示選択した新版の表記を復元します。通常の補完候補や既定の腎炎表記は変更しません。旧表記の软玉ᴺも復元できます。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "explicit-sense-reverse-only",
+      "sourceLine": 0
+    },
+    {
       "body": "软玉ᴺ",
       "kanji": "软玉",
       "root": "nefrit",
@@ -155757,8 +156269,8 @@
         "nefrit"
       ],
       "insertText": "nefrit",
-      "detail": "nefrit → 软玉ᴺ (鉱物・明示選択の逆引き専用)",
-      "documentation": "鉱物のnefritを出現単位で明示選択した新版の表記を復元します。通常の補完候補や既定の腎炎表記は変更しません。裸の软玉はmol＋gemに残します。",
+      "detail": "nefrit → 软玉ᴺ (鉱物・旧表記の逆引き専用)",
+      "documentation": "鉱物のnefritを出現単位で明示選択した新版の表記を復元します。通常の補完候補や既定の腎炎表記は変更しません。旧表記の软玉ᴺも復元できます。",
       "priority": 0,
       "frequency": 0,
       "base": false,
@@ -168439,30 +168951,30 @@
     },
     {
       "body": "音ᶠ",
-      "kanji": "音ᶠ",
-      "root": "fonetik",
-      "prefixes": [
-        "fonetik"
-      ],
-      "insertText": "fonetik",
-      "detail": "fonetik → 音ᶠ (旧表記・逆変換専用)",
-      "documentation": "旧表記 音ᶠ を fonetik に復元するための互換キー。現在の漢字割り当ては音ᶠᴼ学ᴵ。",
-      "priority": 0,
-      "frequency": 4,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 3802
-    },
-    {
-      "body": "音ᶠᴼ",
       "kanji": "音",
       "root": "fonet",
       "prefixes": [
         "fonet"
       ],
       "insertText": "fonet",
-      "detail": "fonet → 音ᶠᴼ (pejvo, F=2)",
-      "documentation": "語根: fonet\n入力: fonet\n最終形: 音ᶠᴼ\n漢字: 音\n識別子: fo\n型: pejvo\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:3803",
+      "detail": "fonet → 音ᶠ (pejvo, F=2)",
+      "documentation": "語根: fonet\n入力: fonet\n最終形: 音ᶠ\n漢字: 音\n識別子: f\n型: pejvo\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:3803",
+      "priority": 0,
+      "frequency": 2,
+      "base": false,
+      "type": "pejvo",
+      "sourceLine": 3803
+    },
+    {
+      "body": "音ᶠᴼ",
+      "kanji": "音ᶠᴼ",
+      "root": "fonet",
+      "prefixes": [
+        "fonet"
+      ],
+      "insertText": "fonet",
+      "detail": "fonet → 音ᶠᴼ (旧表記・逆変換専用)",
+      "documentation": "旧表記 音ᶠᴼ を fonet に復元するための互換キー。現在の漢字割り当ては音ᶠ。",
       "priority": 0,
       "frequency": 2,
       "base": false,
@@ -168477,8 +168989,8 @@
         "fonetism"
       ],
       "insertText": "fonetism",
-      "detail": "fonetism → 音ᶠᴼ主义 (piv, F=1, 基本形)",
-      "documentation": "語根: fonetism\n入力: fonetism\n最終形: 音ᶠᴼ主义\n漢字: 音ᶠᴼ主义\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9150",
+      "detail": "fonetism → 音ᶠᴼ主义 (旧表記・逆変換専用)",
+      "documentation": "旧表記 音ᶠᴼ主义 を fonetism に復元するための互換キー。現在の漢字割り当ては音ᶠ主义。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -168493,8 +169005,8 @@
         "fonetik"
       ],
       "insertText": "fonetik",
-      "detail": "fonetik → 音ᶠᴼ学ᴵ (basic, F=4, 基本形)",
-      "documentation": "語根: fonetik\n入力: fonetik\n最終形: 音ᶠᴼ学ᴵ\n漢字: 音ᶠᴼ学ᴵ\n識別子: なし\n型: basic\nF(汎用性): 4\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:3802",
+      "detail": "fonetik → 音ᶠᴼ学ᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 音ᶠᴼ学ᴵ を fonetik に復元するための互換キー。現在の漢字割り当ては音ᶠ学ᴵ。",
       "priority": 0,
       "frequency": 4,
       "base": true,
@@ -168509,8 +169021,56 @@
         "fonetist"
       ],
       "insertText": "fonetist",
-      "detail": "fonetist → 音ᶠᴼ家 (piv, F=1, 基本形)",
-      "documentation": "語根: fonetist\n入力: fonetist\n最終形: 音ᶠᴼ家\n漢字: 音ᶠᴼ家\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9151",
+      "detail": "fonetist → 音ᶠᴼ家 (旧表記・逆変換専用)",
+      "documentation": "旧表記 音ᶠᴼ家 を fonetist に復元するための互換キー。現在の漢字割り当ては音ᶠ家。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9151
+    },
+    {
+      "body": "音ᶠ主义",
+      "kanji": "音ᶠ主义",
+      "root": "fonetism",
+      "prefixes": [
+        "fonetism"
+      ],
+      "insertText": "fonetism",
+      "detail": "fonetism → 音ᶠ主义 (piv, F=1, 基本形)",
+      "documentation": "語根: fonetism\n入力: fonetism\n最終形: 音ᶠ主义\n漢字: 音ᶠ主义\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9150",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9150
+    },
+    {
+      "body": "音ᶠ学ᴵ",
+      "kanji": "音ᶠ学ᴵ",
+      "root": "fonetik",
+      "prefixes": [
+        "fonetik"
+      ],
+      "insertText": "fonetik",
+      "detail": "fonetik → 音ᶠ学ᴵ (basic, F=4, 基本形)",
+      "documentation": "語根: fonetik\n入力: fonetik\n最終形: 音ᶠ学ᴵ\n漢字: 音ᶠ学ᴵ\n識別子: なし\n型: basic\nF(汎用性): 4\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:3802",
+      "priority": 0,
+      "frequency": 4,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 3802
+    },
+    {
+      "body": "音ᶠ家",
+      "kanji": "音ᶠ家",
+      "root": "fonetist",
+      "prefixes": [
+        "fonetist"
+      ],
+      "insertText": "fonetist",
+      "detail": "fonetist → 音ᶠ家 (piv, F=1, 基本形)",
+      "documentation": "語根: fonetist\n入力: fonetist\n最終形: 音ᶠ家\n漢字: 音ᶠ家\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9151",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -174296,29 +174856,29 @@
     {
       "body": "鱼ˢᴱ",
       "kanji": "鱼",
-      "root": "sterled",
-      "prefixes": [
-        "sterled"
-      ],
-      "insertText": "sterled",
-      "detail": "sterled → 鱼ˢᴱ (pejvo, F=1)",
-      "documentation": "語根: sterled\n入力: sterled\n最終形: 鱼ˢᴱ\n漢字: 鱼\n識別子: se\n型: pejvo\nF(汎用性): 1\nグループ数: 104\n基本形: no\n出典: _identifier_sidecar.tsv:1593",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "pejvo",
-      "sourceLine": 1593
-    },
-    {
-      "body": "鱼ˢᴱᴿ",
-      "kanji": "鱼",
       "root": "seriol",
       "prefixes": [
         "seriol"
       ],
       "insertText": "seriol",
-      "detail": "seriol → 鱼ˢᴱᴿ (piv, F=1)",
-      "documentation": "語根: seriol\n入力: seriol\n最終形: 鱼ˢᴱᴿ\n漢字: 鱼\n識別子: ser\n型: piv\nF(汎用性): 1\nグループ数: 104\n基本形: no\n出典: _identifier_sidecar.tsv:1653",
+      "detail": "seriol → 鱼ˢᴱ (piv, F=1)",
+      "documentation": "語根: seriol\n入力: seriol\n最終形: 鱼ˢᴱ\n漢字: 鱼\n識別子: se\n型: piv\nF(汎用性): 1\nグループ数: 104\n基本形: no\n出典: _identifier_sidecar.tsv:1653",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1653
+    },
+    {
+      "body": "鱼ˢᴱᴿ",
+      "kanji": "鱼ˢᴱᴿ",
+      "root": "seriol",
+      "prefixes": [
+        "seriol"
+      ],
+      "insertText": "seriol",
+      "detail": "seriol → 鱼ˢᴱᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 鱼ˢᴱᴿ を seriol に復元するための互換キー。現在の漢字割り当ては鱼ˢᴱ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -174376,18 +174936,18 @@
     {
       "body": "鱼ˢᴸ",
       "kanji": "鱼",
-      "root": "salvelen",
+      "root": "sterled",
       "prefixes": [
-        "salvelen"
+        "sterled"
       ],
-      "insertText": "salvelen",
-      "detail": "salvelen → 鱼ˢᴸ (piv, F=1)",
-      "documentation": "語根: salvelen\n入力: salvelen\n最終形: 鱼ˢᴸ\n漢字: 鱼\n識別子: sl\n型: piv\nF(汎用性): 1\nグループ数: 104\n基本形: no\n出典: _identifier_sidecar.tsv:1640",
+      "insertText": "sterled",
+      "detail": "sterled → 鱼ˢᴸ (pejvo, F=1)",
+      "documentation": "語根: sterled\n入力: sterled\n最終形: 鱼ˢᴸ\n漢字: 鱼\n識別子: sl\n型: pejvo\nF(汎用性): 1\nグループ数: 104\n基本形: no\n出典: _identifier_sidecar.tsv:1593",
       "priority": 0,
       "frequency": 1,
       "base": false,
-      "type": "piv",
-      "sourceLine": 1640
+      "type": "pejvo",
+      "sourceLine": 1593
     },
     {
       "body": "鱼ˢᴹ",
@@ -174519,19 +175079,19 @@
     },
     {
       "body": "鱼ˢⱽ",
-      "kanji": "鱼ˢⱽ",
-      "root": "skvaten",
+      "kanji": "鱼",
+      "root": "salvelen",
       "prefixes": [
-        "skvaten"
+        "salvelen"
       ],
-      "insertText": "skvaten",
-      "detail": "skvaten → 鱼ˢⱽ (旧表記・逆変換専用)",
-      "documentation": "旧表記 鱼ˢⱽ を skvaten に復元するための互換キー。現在の漢字割り当ては鲨ˢᵀ。",
+      "insertText": "salvelen",
+      "detail": "salvelen → 鱼ˢⱽ (piv, F=1)",
+      "documentation": "語根: salvelen\n入力: salvelen\n最終形: 鱼ˢⱽ\n漢字: 鱼\n識別子: sv\n型: piv\nF(汎用性): 1\nグループ数: 104\n基本形: no\n出典: _identifier_sidecar.tsv:1640",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 1635
+      "sourceLine": 1640
     },
     {
       "body": "鱼ᵀ",
@@ -175687,30 +176247,30 @@
     },
     {
       "body": "鸟ᴱ",
-      "kanji": "鸟ᴱ",
-      "root": "elani",
-      "prefixes": [
-        "elani"
-      ],
-      "insertText": "elani",
-      "detail": "elani → 鸟ᴱ (旧表記・逆変換専用)",
-      "documentation": "旧表記 鸟ᴱ を elani に復元するための互換キー。現在の漢字割り当ては鹰ᴱ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 1070
-    },
-    {
-      "body": "鸟ᴱᴹ",
       "kanji": "鸟",
       "root": "emu",
       "prefixes": [
         "emu"
       ],
       "insertText": "emu",
-      "detail": "emu → 鸟ᴱᴹ (piv, F=1)",
-      "documentation": "語根: emu\n入力: emu\n最終形: 鸟ᴱᴹ\n漢字: 鸟\n識別子: em\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1140",
+      "detail": "emu → 鸟ᴱ (piv, F=1)",
+      "documentation": "語根: emu\n入力: emu\n最終形: 鸟ᴱ\n漢字: 鸟\n識別子: e\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1140",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1140
+    },
+    {
+      "body": "鸟ᴱᴹ",
+      "kanji": "鸟ᴱᴹ",
+      "root": "emu",
+      "prefixes": [
+        "emu"
+      ],
+      "insertText": "emu",
+      "detail": "emu → 鸟ᴱᴹ (旧表記・逆変換専用)",
+      "documentation": "旧表記 鸟ᴱᴹ を emu に復元するための互換キー。現在の漢字割り当ては鸟ᴱ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -175806,7 +176366,7 @@
       ],
       "insertText": "fenikopter",
       "detail": "fenikopter → 鸟ᶠᴾ (旧表記・逆変換専用)",
-      "documentation": "旧表記 鸟ᶠᴾ を fenikopter に復元するための互換キー。現在の漢字割り当ては火烈鸟ᶠᴱ。",
+      "documentation": "旧表記 鸟ᶠᴾ を fenikopter に復元するための互換キー。現在の漢字割り当ては火烈鸟ᶠᴺ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -176311,19 +176871,19 @@
     },
     {
       "body": "鸟ᴷᴿ",
-      "kanji": "鸟ᴷᴿ",
-      "root": "krek",
+      "kanji": "鸟",
+      "root": "kuruk",
       "prefixes": [
-        "krek"
+        "kuruk"
       ],
-      "insertText": "krek",
-      "detail": "krek → 鸟ᴷᴿ (旧表記・逆変換専用)",
-      "documentation": "旧表記 鸟ᴷᴿ を krek に復元するための互換キー。現在の漢字割り当ては鸭ᴷᴷ。",
+      "insertText": "kuruk",
+      "detail": "kuruk → 鸟ᴷᴿ (piv, F=1)",
+      "documentation": "語根: kuruk\n入力: kuruk\n最終形: 鸟ᴷᴿ\n漢字: 鸟\n識別子: kr\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1073",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 1055
+      "sourceLine": 1073
     },
     {
       "body": "鸟ᴷᴿᴬ",
@@ -176376,29 +176936,29 @@
     {
       "body": "鸟ᴷᵁ",
       "kanji": "鸟",
-      "root": "kuruk",
-      "prefixes": [
-        "kuruk"
-      ],
-      "insertText": "kuruk",
-      "detail": "kuruk → 鸟ᴷᵁ (piv, F=1)",
-      "documentation": "語根: kuruk\n入力: kuruk\n最終形: 鸟ᴷᵁ\n漢字: 鸟\n識別子: ku\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1073",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "piv",
-      "sourceLine": 1073
-    },
-    {
-      "body": "鸟ᴷᵁᴿ",
-      "kanji": "鸟",
       "root": "kurl",
       "prefixes": [
         "kurl"
       ],
       "insertText": "kurl",
-      "detail": "kurl → 鸟ᴷᵁᴿ (piv, F=1)",
-      "documentation": "語根: kurl\n入力: kurl\n最終形: 鸟ᴷᵁᴿ\n漢字: 鸟\n識別子: kur\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1143",
+      "detail": "kurl → 鸟ᴷᵁ (piv, F=1)",
+      "documentation": "語根: kurl\n入力: kurl\n最終形: 鸟ᴷᵁ\n漢字: 鸟\n識別子: ku\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1143",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1143
+    },
+    {
+      "body": "鸟ᴷᵁᴿ",
+      "kanji": "鸟ᴷᵁᴿ",
+      "root": "kurl",
+      "prefixes": [
+        "kurl"
+      ],
+      "insertText": "kurl",
+      "detail": "kurl → 鸟ᴷᵁᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 鸟ᴷᵁᴿ を kurl に復元するための互換キー。現在の漢字割り当ては鸟ᴷᵁ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -177048,18 +177608,18 @@
     {
       "body": "鸟ᴾᴺ",
       "kanji": "鸟",
-      "root": "pronel",
+      "root": "ptilonorink",
       "prefixes": [
-        "pronel"
+        "ptilonorink"
       ],
-      "insertText": "pronel",
-      "detail": "pronel → 鸟ᴾᴺ (piv, F=1)",
-      "documentation": "語根: pronel\n入力: pronel\n最終形: 鸟ᴾᴺ\n漢字: 鸟\n識別子: pn\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1098",
+      "insertText": "ptilonorink",
+      "detail": "ptilonorink → 鸟ᴾᴺ (piv, F=1)",
+      "documentation": "語根: ptilonorink\n入力: ptilonorink\n最終形: 鸟ᴾᴺ\n漢字: 鸟\n識別子: pn\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1138",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 1098
+      "sourceLine": 1138
     },
     {
       "body": "鸟ᴾᴼ",
@@ -177111,19 +177671,19 @@
     },
     {
       "body": "鸟ᴾᴿ",
-      "kanji": "鸟ᴾᴿ",
-      "root": "pirul",
+      "kanji": "鸟",
+      "root": "pronel",
       "prefixes": [
-        "pirul"
+        "pronel"
       ],
-      "insertText": "pirul",
-      "detail": "pirul → 鸟ᴾᴿ (旧表記・逆変換専用)",
-      "documentation": "旧表記 鸟ᴾᴿ を pirul に復元するための互換キー。現在の漢字割り当ては雀ᴾᵁ。",
+      "insertText": "pronel",
+      "detail": "pronel → 鸟ᴾᴿ (piv, F=1)",
+      "documentation": "語根: pronel\n入力: pronel\n最終形: 鸟ᴾᴿ\n漢字: 鸟\n識別子: pr\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1098",
       "priority": 0,
       "frequency": 1,
       "base": false,
       "type": "piv",
-      "sourceLine": 1078
+      "sourceLine": 1098
     },
     {
       "body": "鸟ᴾˢ",
@@ -177159,14 +177719,14 @@
     },
     {
       "body": "鸟ᴾᵀᴵ",
-      "kanji": "鸟",
+      "kanji": "鸟ᴾᵀᴵ",
       "root": "ptilonorink",
       "prefixes": [
         "ptilonorink"
       ],
       "insertText": "ptilonorink",
-      "detail": "ptilonorink → 鸟ᴾᵀᴵ (piv, F=1)",
-      "documentation": "語根: ptilonorink\n入力: ptilonorink\n最終形: 鸟ᴾᵀᴵ\n漢字: 鸟\n識別子: pti\n型: piv\nF(汎用性): 1\nグループ数: 103\n基本形: no\n出典: _identifier_sidecar.tsv:1138",
+      "detail": "ptilonorink → 鸟ᴾᵀᴵ (旧表記・逆変換専用)",
+      "documentation": "旧表記 鸟ᴾᵀᴵ を ptilonorink に復元するための互換キー。現在の漢字割り当ては鸟ᴾᴺ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
@@ -178775,30 +179335,30 @@
     },
     {
       "body": "鹿ᴮ",
-      "kanji": "鹿ᴮ",
-      "root": "boac",
-      "prefixes": [
-        "boac"
-      ],
-      "insertText": "boac",
-      "detail": "boac → 鹿ᴮ (旧表記・逆変換専用)",
-      "documentation": "旧表記 鹿ᴮ を boac に復元するための互換キー。現在の漢字割り当ては驯鹿ᴮ。",
-      "priority": 0,
-      "frequency": 1,
-      "base": false,
-      "type": "pejvo",
-      "sourceLine": 4978
-    },
-    {
-      "body": "鹿ᴮᴸ",
       "kanji": "鹿",
       "root": "blastocer",
       "prefixes": [
         "blastocer"
       ],
       "insertText": "blastocer",
-      "detail": "blastocer → 鹿ᴮᴸ (piv, F=1)",
-      "documentation": "語根: blastocer\n入力: blastocer\n最終形: 鹿ᴮᴸ\n漢字: 鹿\n識別子: bl\n型: piv\nF(汎用性): 1\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:1505",
+      "detail": "blastocer → 鹿ᴮ (piv, F=1)",
+      "documentation": "語根: blastocer\n入力: blastocer\n最終形: 鹿ᴮ\n漢字: 鹿\n識別子: b\n型: piv\nF(汎用性): 1\nグループ数: 9\n基本形: no\n出典: _identifier_sidecar.tsv:1505",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 1505
+    },
+    {
+      "body": "鹿ᴮᴸ",
+      "kanji": "鹿ᴮᴸ",
+      "root": "blastocer",
+      "prefixes": [
+        "blastocer"
+      ],
+      "insertText": "blastocer",
+      "detail": "blastocer → 鹿ᴮᴸ (旧表記・逆変換専用)",
+      "documentation": "旧表記 鹿ᴮᴸ を blastocer に復元するための互換キー。現在の漢字割り当ては鹿ᴮ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
