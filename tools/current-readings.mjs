@@ -4,8 +4,13 @@ Object.assign(reassigned, JSON.parse(readFileSync(new URL('../data/arke8-2026122
 const latest = JSON.parse(readFileSync(new URL('../data/fag29-20261229.json', import.meta.url), 'utf8'));
 Object.assign(changes, latest.changes);
 Object.assign(reassigned, latest.reassigned);
+const trees = JSON.parse(readFileSync(new URL('../data/naut30-20261230.json', import.meta.url), 'utf8'));
+const changesBeforeTrees = {...changes};
+Object.assign(changes, trees.changes);
+Object.assign(reassigned, trees.reassigned);
 // Only translate the previous bundled spelling or owner. Unrelated fixtures stay exact.
 export function currentBody(root, old) {
+  if (changesBeforeTrees[root]?.old === old) old = changesBeforeTrees[root].current;
   return changes[root]?.old === old ? changes[root].current : old;
 }
 export function currentOwner(body, root) {
