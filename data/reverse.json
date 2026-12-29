@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11375,
+    "itemCount": 11384,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -502,18 +502,34 @@
       "sourceLine": 10163
     },
     {
+      "body": "三角o计ᴹᵀ",
+      "kanji": "三角o计ᴹᵀ",
+      "root": "trigonometri",
+      "prefixes": [
+        "trigonometri"
+      ],
+      "insertText": "trigonometri",
+      "detail": "三角o计ᴹᵀ → trigonometri",
+      "documentation": "学習者版で語根分解を保った通常表記の逆引き。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
+    },
+    {
       "body": "三角ᵀᴿ",
-      "kanji": "三角",
+      "kanji": "三角ᵀᴿ",
       "root": "trigon",
       "prefixes": [
         "trigon"
       ],
       "insertText": "trigon",
-      "detail": "trigon → 三角ᵀᴿ (piv, F=2)",
-      "documentation": "語根: trigon\n入力: trigon\n最終形: 三角ᵀᴿ\n漢字: 三角\n識別子: tr\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: no\n出典: _identifier_sidecar.tsv:7355",
+      "detail": "trigon → 三角ᵀᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 三角ᵀᴿ を trigon に復元するための互換キー。現在の漢字割り当ては三角。",
       "priority": 0,
       "frequency": 2,
-      "base": false,
+      "base": true,
       "type": "piv",
       "sourceLine": 7355
     },
@@ -526,7 +542,7 @@
       ],
       "insertText": "trigonometri",
       "detail": "trigonometri → 三角ᵀᴿ测ᴹᵀ (旧表記・逆変換専用)",
-      "documentation": "旧表記 三角ᵀᴿ测ᴹᵀ を trigonometri に復元するための互換キー。現在の漢字割り当ては三角ᵀᴿ计ᴹᵀ。",
+      "documentation": "旧表記 三角ᵀᴿ测ᴹᵀ を trigonometri に復元するための互換キー。現在の漢字割り当ては三角计ᴹᵀ。",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -541,8 +557,8 @@
         "trigonometri"
       ],
       "insertText": "trigonometri",
-      "detail": "trigonometri → 三角ᵀᴿ计ᴹᵀ (pejvo, F=3, 基本形)",
-      "documentation": "語根: trigonometri\n入力: trigonometri\n最終形: 三角ᵀᴿ计ᴹᵀ\n漢字: 三角ᵀᴿ计ᴹᵀ\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7354",
+      "detail": "trigonometri → 三角ᵀᴿ计ᴹᵀ (旧表記・逆変換専用)",
+      "documentation": "旧表記 三角ᵀᴿ计ᴹᵀ を trigonometri に復元するための互換キー。現在の漢字割り当ては三角计ᴹᵀ。",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -596,6 +612,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 8977
+    },
+    {
+      "body": "三角计ᴹᵀ",
+      "kanji": "三角计ᴹᵀ",
+      "root": "trigonometri",
+      "prefixes": [
+        "trigonometri"
+      ],
+      "insertText": "trigonometri",
+      "detail": "trigonometri → 三角计ᴹᵀ (pejvo, F=3, 基本形)",
+      "documentation": "語根: trigonometri\n入力: trigonometri\n最終形: 三角计ᴹᵀ\n漢字: 三角计ᴹᵀ\n識別子: なし\n型: pejvo\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7354",
+      "priority": 0,
+      "frequency": 3,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7354
     },
     {
       "body": "三角龙",
@@ -3942,6 +3974,22 @@
       "sourceLine": 10427
     },
     {
+      "body": "二ᴰᴵ硫ᵀ",
+      "kanji": "二ᴰᴵ硫ᵀ",
+      "root": "ditionat",
+      "prefixes": [
+        "ditionat"
+      ],
+      "insertText": "ditionat",
+      "detail": "ditionat → 二ᴰᴵ硫ᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: ditionat\n入力: ditionat\n最終形: 二ᴰᴵ硫ᵀ\n漢字: 二ᴰᴵ硫ᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9022",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9022
+    },
+    {
       "body": "二ᴰᴵ硫化ᴵᴰ",
       "kanji": "二ᴰᴵ硫化ᴵᴰ",
       "root": "disulfid",
@@ -4189,8 +4237,8 @@
         "ditionat"
       ],
       "insertText": "ditionat",
-      "detail": "ditionat → 二硫 (piv, F=1, 基本形)",
-      "documentation": "語根: ditionat\n入力: ditionat\n最終形: 二硫\n漢字: 二硫\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9022",
+      "detail": "ditionat → 二硫 (旧表記・逆変換専用)",
+      "documentation": "旧表記 二硫 を ditionat に復元するための互換キー。現在の漢字割り当ては二ᴰᴵ硫ᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -32630,6 +32678,22 @@
       "sourceLine": 10130
     },
     {
+      "body": "四ᵀᴬ硫ᵀ",
+      "kanji": "四ᵀᴬ硫ᵀ",
+      "root": "tetrationat",
+      "prefixes": [
+        "tetrationat"
+      ],
+      "insertText": "tetrationat",
+      "detail": "tetrationat → 四ᵀᴬ硫ᵀ (piv, F=1, 基本形)",
+      "documentation": "語根: tetrationat\n入力: tetrationat\n最終形: 四ᵀᴬ硫ᵀ\n漢字: 四ᵀᴬ硫ᵀ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10132",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10132
+    },
+    {
       "body": "四ᵀᴬ链节",
       "kanji": "四ᵀᴬ链节",
       "root": "tetramer",
@@ -32669,8 +32733,8 @@
         "tetrationat"
       ],
       "insertText": "tetrationat",
-      "detail": "tetrationat → 四硫 (piv, F=1, 基本形)",
-      "documentation": "語根: tetrationat\n入力: tetrationat\n最終形: 四硫\n漢字: 四硫\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10132",
+      "detail": "tetrationat → 四硫 (旧表記・逆変換専用)",
+      "documentation": "旧表記 四硫 を tetrationat に復元するための互換キー。現在の漢字割り当ては四ᵀᴬ硫ᵀ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -64550,6 +64614,22 @@
       "sourceLine": 8787
     },
     {
+      "body": "无ᴬ液",
+      "kanji": "无ᴬ液",
+      "root": "aneroid",
+      "prefixes": [
+        "aneroid"
+      ],
+      "insertText": "aneroid",
+      "detail": "aneroid → 无ᴬ液 (pejvo, F=2, 基本形)",
+      "documentation": "語根: aneroid\n入力: aneroid\n最終形: 无ᴬ液\n漢字: 无ᴬ液\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8179",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 8179
+    },
+    {
       "body": "无ᴬ瓣ᴾ",
       "kanji": "无ᴬ瓣ᴾ",
       "root": "apetal",
@@ -65085,8 +65165,8 @@
         "aneroid"
       ],
       "insertText": "aneroid",
-      "detail": "aneroid → 无液 (pejvo, F=2, 基本形)",
-      "documentation": "語根: aneroid\n入力: aneroid\n最終形: 无液\n漢字: 无液\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8179",
+      "detail": "aneroid → 无液 (旧表記・逆変換専用)",
+      "documentation": "旧表記 无液 を aneroid に復元するための互換キー。現在の漢字割り当ては无ᴬ液。",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -171798,6 +171878,70 @@
       "sourceLine": 1976
     },
     {
+      "body": "马ᴴ栗",
+      "kanji": "马ᴴ栗",
+      "root": "hipokas^tan",
+      "prefixes": [
+        "hipokasxtan"
+      ],
+      "insertText": "hipokasxtan",
+      "detail": "hipokas^tan → 马ᴴ栗 (piv, F=1, 基本形)",
+      "documentation": "語根: hipokas^tan\n入力: hipokasxtan\n最終形: 马ᴴ栗\n漢字: 马ᴴ栗\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9348",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9348
+    },
+    {
+      "body": "马ᴴ河ᴾ",
+      "kanji": "马ᴴ河ᴾ",
+      "root": "hipopotam",
+      "prefixes": [
+        "hipopotam"
+      ],
+      "insertText": "hipopotam",
+      "detail": "hipopotam → 马ᴴ河ᴾ (piv, F=1, 基本形)",
+      "documentation": "語根: hipopotam\n入力: hipopotam\n最終形: 马ᴴ河ᴾ\n漢字: 马ᴴ河ᴾ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9351",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9351
+    },
+    {
+      "body": "马ᴴ狮鹰",
+      "kanji": "马ᴴ狮鹰",
+      "root": "hipogrif",
+      "prefixes": [
+        "hipogrif"
+      ],
+      "insertText": "hipogrif",
+      "detail": "hipogrif → 马ᴴ狮鹰 (piv, F=1, 基本形)",
+      "documentation": "語根: hipogrif\n入力: hipogrif\n最終形: 马ᴴ狮鹰\n漢字: 马ᴴ狮鹰\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9347",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9347
+    },
+    {
+      "body": "马ᴴ道ᴰ",
+      "kanji": "马ᴴ道ᴰ",
+      "root": "hipodrom",
+      "prefixes": [
+        "hipodrom"
+      ],
+      "insertText": "hipodrom",
+      "detail": "hipodrom → 马ᴴ道ᴰ (piv, F=1, 基本形)",
+      "documentation": "語根: hipodrom\n入力: hipodrom\n最終形: 马ᴴ道ᴰ\n漢字: 马ᴴ道ᴰ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9343",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9343
+    },
+    {
       "body": "马ᴷ",
       "kanji": "马ᴷ",
       "root": "kulan",
@@ -171869,8 +172013,8 @@
         "hipokasxtan"
       ],
       "insertText": "hipokasxtan",
-      "detail": "hipokas^tan → 马栗 (piv, F=1, 基本形)",
-      "documentation": "語根: hipokas^tan\n入力: hipokasxtan\n最終形: 马栗\n漢字: 马栗\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9348",
+      "detail": "hipokas^tan → 马栗 (旧表記・逆変換専用)",
+      "documentation": "旧表記 马栗 を hipokas^tan に復元するための互換キー。現在の漢字割り当ては马ᴴ栗。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -171885,8 +172029,8 @@
         "hipopotam"
       ],
       "insertText": "hipopotam",
-      "detail": "hipopotam → 马河ᴾ (piv, F=1, 基本形)",
-      "documentation": "語根: hipopotam\n入力: hipopotam\n最終形: 马河ᴾ\n漢字: 马河ᴾ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9351",
+      "detail": "hipopotam → 马河ᴾ (旧表記・逆変換専用)",
+      "documentation": "旧表記 马河ᴾ を hipopotam に復元するための互換キー。現在の漢字割り当ては马ᴴ河ᴾ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -171901,8 +172045,8 @@
         "hipogrif"
       ],
       "insertText": "hipogrif",
-      "detail": "hipogrif → 马狮鹰 (piv, F=1, 基本形)",
-      "documentation": "語根: hipogrif\n入力: hipogrif\n最終形: 马狮鹰\n漢字: 马狮鹰\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9347",
+      "detail": "hipogrif → 马狮鹰 (旧表記・逆変換専用)",
+      "documentation": "旧表記 马狮鹰 を hipogrif に復元するための互換キー。現在の漢字割り当ては马ᴴ狮鹰。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -171965,8 +172109,8 @@
         "hipodrom"
       ],
       "insertText": "hipodrom",
-      "detail": "hipodrom → 马道ᴰ (piv, F=1, 基本形)",
-      "documentation": "語根: hipodrom\n入力: hipodrom\n最終形: 马道ᴰ\n漢字: 马道ᴰ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9343",
+      "detail": "hipodrom → 马道ᴰ (旧表記・逆変換専用)",
+      "documentation": "旧表記 马道ᴰ を hipodrom に復元するための互換キー。現在の漢字割り当ては马ᴴ道ᴰ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
