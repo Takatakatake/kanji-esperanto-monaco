@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11368,
+    "itemCount": 11375,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -24413,8 +24413,24 @@
         "mizantrop"
       ],
       "insertText": "mizantrop",
-      "detail": "mizantrop → 厌人 (pejvo, F=2, 基本形)",
-      "documentation": "語根: mizantrop\n入力: mizantrop\n最終形: 厌人\n漢字: 厌人\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8083",
+      "detail": "mizantrop → 厌人 (旧表記・逆変換専用)",
+      "documentation": "旧表記 厌人 を mizantrop に復元するための互換キー。現在の漢字割り当ては厌人ᴬ。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 8083
+    },
+    {
+      "body": "厌人ᴬ",
+      "kanji": "厌人ᴬ",
+      "root": "mizantrop",
+      "prefixes": [
+        "mizantrop"
+      ],
+      "insertText": "mizantrop",
+      "detail": "mizantrop → 厌人ᴬ (pejvo, F=2, 基本形)",
+      "documentation": "語根: mizantrop\n入力: mizantrop\n最終形: 厌人ᴬ\n漢字: 厌人ᴬ\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8083",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -49910,6 +49926,22 @@
       "sourceLine": 8764
     },
     {
+      "body": "异ᴬᴸ形",
+      "kanji": "异ᴬᴸ形",
+      "root": "alotrop",
+      "prefixes": [
+        "alotrop"
+      ],
+      "insertText": "alotrop",
+      "detail": "alotrop → 异ᴬᴸ形 (piv, F=3, 基本形)",
+      "documentation": "語根: alotrop\n入力: alotrop\n最終形: 异ᴬᴸ形\n漢字: 异ᴬᴸ形\n識別子: なし\n型: piv\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7402",
+      "priority": 0,
+      "frequency": 3,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 7402
+    },
+    {
       "body": "异ᴬᴸ形ᴹ",
       "kanji": "异ᴬᴸ形ᴹ",
       "root": "alomorf",
@@ -50205,8 +50237,8 @@
         "alotrop"
       ],
       "insertText": "alotrop",
-      "detail": "alotrop → 异形 (piv, F=3, 基本形)",
-      "documentation": "語根: alotrop\n入力: alotrop\n最終形: 异形\n漢字: 异形\n識別子: なし\n型: piv\nF(汎用性): 3\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7402",
+      "detail": "alotrop → 异形 (旧表記・逆変換専用)",
+      "documentation": "旧表記 异形 を alotrop に復元するための互換キー。現在の漢字割り当ては异ᴬᴸ形。",
       "priority": 0,
       "frequency": 3,
       "base": true,
@@ -53981,8 +54013,24 @@
         "dinornit"
       ],
       "insertText": "dinornit",
-      "detail": "dinornit → 恐鸟 (pejvo, F=2, 基本形)",
-      "documentation": "語根: dinornit\n入力: dinornit\n最終形: 恐鸟\n漢字: 恐鸟\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8391",
+      "detail": "dinornit → 恐鸟 (旧表記・逆変換専用)",
+      "documentation": "旧表記 恐鸟 を dinornit に復元するための互換キー。現在の漢字割り当ては恐鸟ᴼ。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 8391
+    },
+    {
+      "body": "恐鸟ᴼ",
+      "kanji": "恐鸟ᴼ",
+      "root": "dinornit",
+      "prefixes": [
+        "dinornit"
+      ],
+      "insertText": "dinornit",
+      "detail": "dinornit → 恐鸟ᴼ (pejvo, F=2, 基本形)",
+      "documentation": "語根: dinornit\n入力: dinornit\n最終形: 恐鸟ᴼ\n漢字: 恐鸟ᴼ\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8391",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -65270,6 +65318,22 @@
       "sourceLine": 9278
     },
     {
+      "body": "日ᴴ志ᴳ",
+      "kanji": "日ᴴ志ᴳ",
+      "root": "heliografi",
+      "prefixes": [
+        "heliografi"
+      ],
+      "insertText": "heliografi",
+      "detail": "heliografi → 日ᴴ志ᴳ (piv, F=1, 基本形)",
+      "documentation": "語根: heliografi\n入力: heliografi\n最終形: 日ᴴ志ᴳ\n漢字: 日ᴴ志ᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9280",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9280
+    },
+    {
       "body": "日ᴴ态",
       "kanji": "日ᴴ态",
       "root": "heliostat",
@@ -65302,6 +65366,22 @@
       "sourceLine": 9284
     },
     {
+      "body": "日ᴴ记ᴳ",
+      "kanji": "日ᴴ记ᴳ",
+      "root": "heliograf",
+      "prefixes": [
+        "heliograf"
+      ],
+      "insertText": "heliograf",
+      "detail": "heliograf → 日ᴴ记ᴳ (piv, F=1, 基本形)",
+      "documentation": "語根: heliograf\n入力: heliograf\n最終形: 日ᴴ记ᴳ\n漢字: 日ᴴ记ᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9279",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9279
+    },
+    {
       "body": "日ᴴ镜ˢᴷ",
       "kanji": "日ᴴ镜ˢᴷ",
       "root": "helioskop",
@@ -65325,8 +65405,8 @@
         "heliografi"
       ],
       "insertText": "heliografi",
-      "detail": "heliografi → 日光信 (piv, F=1, 基本形)",
-      "documentation": "語根: heliografi\n入力: heliografi\n最終形: 日光信\n漢字: 日光信\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9280",
+      "detail": "heliografi → 日光信 (旧表記・逆変換専用)",
+      "documentation": "旧表記 日光信 を heliografi に復元するための互換キー。現在の漢字割り当ては日ᴴ志ᴳ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -65357,8 +65437,8 @@
         "heliograf"
       ],
       "insertText": "heliograf",
-      "detail": "heliograf → 日光镜 (piv, F=1, 基本形)",
-      "documentation": "語根: heliograf\n入力: heliograf\n最終形: 日光镜\n漢字: 日光镜\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9279",
+      "detail": "heliograf → 日光镜 (旧表記・逆変換専用)",
+      "documentation": "旧表記 日光镜 を heliograf に復元するための互換キー。現在の漢字割り当ては日ᴴ记ᴳ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -137399,19 +137479,19 @@
     },
     {
       "body": "菌ᴬ",
-      "kanji": "菌ᴬ",
-      "root": "astre",
+      "kanji": "菌",
+      "root": "arke",
       "prefixes": [
-        "astre"
+        "arke"
       ],
-      "insertText": "astre",
-      "detail": "astre → 菌ᴬ (旧表記・逆変換専用)",
-      "documentation": "旧表記 菌ᴬ を astre に復元するための互換キー。現在の漢字割り当ては茸ᴬ。",
-      "priority": 0,
-      "frequency": 1,
+      "insertText": "arke",
+      "detail": "arke → 菌ᴬ (同綴異義: 古細菌)",
+      "documentation": "語根: arke\n入力: arke\n最終形: 菌ᴬ\n漢字: 菌\n識別子: ᴬ\n型: amb(同綴異義)\n語義: 古細菌\n注記: 古細菌。arke=方舟と別\n基本形: no\n出典: homonym-alt.tsv:175",
+      "priority": 1,
+      "frequency": 0,
       "base": false,
-      "type": "piv",
-      "sourceLine": 5502
+      "type": "amb",
+      "sourceLine": 175
     },
     {
       "body": "菌ᴬᴳ",
@@ -137431,14 +137511,14 @@
     },
     {
       "body": "菌ᴬᴷ",
-      "kanji": "菌",
+      "kanji": "菌ᴬᴷ",
       "root": "arke",
       "prefixes": [
         "arke"
       ],
       "insertText": "arke",
-      "detail": "arke → 菌ᴬᴷ (同綴異義: 古細菌)",
-      "documentation": "語根: arke\n入力: arke\n最終形: 菌ᴬᴷ\n漢字: 菌\n識別子: ᴬᴷ\n型: amb(同綴異義)\n語義: 古細菌\n注記: 古細菌。arke=方舟と別\n基本形: no\n出典: homonym-alt.tsv:175",
+      "detail": "arke → 菌ᴬᴷ (旧表記・逆変換専用)",
+      "documentation": "旧表記 菌ᴬᴷ を arke に復元するための互換キー。現在の漢字割り当ては菌ᴬ。",
       "priority": 1,
       "frequency": 0,
       "base": false,
@@ -166669,8 +166749,24 @@
         "epiornit"
       ],
       "insertText": "epiornit",
-      "detail": "epiornit → 隆鸟 (pejvo, F=2, 基本形)",
-      "documentation": "語根: epiornit\n入力: epiornit\n最終形: 隆鸟\n漢字: 隆鸟\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7988",
+      "detail": "epiornit → 隆鸟 (旧表記・逆変換専用)",
+      "documentation": "旧表記 隆鸟 を epiornit に復元するための互換キー。現在の漢字割り当ては隆鸟ᴼ。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7988
+    },
+    {
+      "body": "隆鸟ᴼ",
+      "kanji": "隆鸟ᴼ",
+      "root": "epiornit",
+      "prefixes": [
+        "epiornit"
+      ],
+      "insertText": "epiornit",
+      "detail": "epiornit → 隆鸟ᴼ (pejvo, F=2, 基本形)",
+      "documentation": "語根: epiornit\n入力: epiornit\n最終形: 隆鸟ᴼ\n漢字: 隆鸟ᴼ\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7988",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -179853,8 +179949,24 @@
         "hesperornit"
       ],
       "insertText": "hesperornit",
-      "detail": "hesperornit → 黄昏鸟 (piv, F=2, 基本形)",
-      "documentation": "語根: hesperornit\n入力: hesperornit\n最終形: 黄昏鸟\n漢字: 黄昏鸟\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7863",
+      "detail": "hesperornit → 黄昏鸟 (旧表記・逆変換専用)",
+      "documentation": "旧表記 黄昏鸟 を hesperornit に復元するための互換キー。現在の漢字割り当ては黄昏鸟ᴼ。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 7863
+    },
+    {
+      "body": "黄昏鸟ᴼ",
+      "kanji": "黄昏鸟ᴼ",
+      "root": "hesperornit",
+      "prefixes": [
+        "hesperornit"
+      ],
+      "insertText": "hesperornit",
+      "detail": "hesperornit → 黄昏鸟ᴼ (piv, F=2, 基本形)",
+      "documentation": "語根: hesperornit\n入力: hesperornit\n最終形: 黄昏鸟ᴼ\n漢字: 黄昏鸟ᴼ\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7863",
       "priority": 0,
       "frequency": 2,
       "base": true,

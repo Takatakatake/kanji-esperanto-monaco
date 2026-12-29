@@ -1,0 +1,215 @@
+{
+  "revision": "arke8-20261229",
+  "restored": [],
+  "changes": {
+    "heliograf": {
+      "old": "日光镜",
+      "current": "日ᴴ记ᴳ"
+    },
+    "heliografi": {
+      "old": "日光信",
+      "current": "日ᴴ志ᴳ"
+    },
+    "mizantrop": {
+      "old": "厌人",
+      "current": "厌人ᴬ"
+    },
+    "dinornit": {
+      "old": "恐鸟",
+      "current": "恐鸟ᴼ"
+    },
+    "epiornit": {
+      "old": "隆鸟",
+      "current": "隆鸟ᴼ"
+    },
+    "hesperornit": {
+      "old": "黄昏鸟",
+      "current": "黄昏鸟ᴼ"
+    },
+    "alotrop": {
+      "old": "异形",
+      "current": "异ᴬᴸ形"
+    }
+  },
+  "group_counts": {
+    "厌人": [
+      1,
+      0
+    ],
+    "厌人ᴬ": [
+      0,
+      1
+    ],
+    "异ᴬᴸ形": [
+      0,
+      1
+    ],
+    "异形": [
+      1,
+      0
+    ],
+    "恐鸟": [
+      1,
+      0
+    ],
+    "恐鸟ᴼ": [
+      0,
+      1
+    ],
+    "日ᴴ志ᴳ": [
+      0,
+      1
+    ],
+    "日ᴴ记ᴳ": [
+      0,
+      1
+    ],
+    "日光信": [
+      1,
+      0
+    ],
+    "日光镜": [
+      1,
+      0
+    ],
+    "隆鸟": [
+      1,
+      0
+    ],
+    "隆鸟ᴼ": [
+      0,
+      1
+    ],
+    "黄昏鸟": [
+      1,
+      0
+    ],
+    "黄昏鸟ᴼ": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "日光镜": "heliograf",
+    "日光信": "heliografi",
+    "厌人": "mizantrop",
+    "恐鸟": "dinornit",
+    "隆鸟": "epiornit",
+    "黄昏鸟": "hesperornit",
+    "异形": "alotrop",
+    "菌ᴬᴷ": "arke"
+  },
+  "previous_aliases": {},
+  "canonical_sidecar_sha256": "3c8ee23ec827ef2593fa7690d9623887fe8434c24d436babecc68b344ac95684",
+  "baseline_monaco_sha256": "3231a61b8c485e69d129e285e00ae3f229b865dd9197d55855d831ea27de8de5",
+  "current_monaco_sha256": "2b5542588339dcc7f5fb24e0f9a824fbe45f8f7e8bdb11741c7da708c81930a2",
+  "current_items": 10639,
+  "group_count_documentation_changes": 0,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "heliograf": "日光を使う通信器または日照時間の記録計。学習者版の helio と graf を日ᴴ・记ᴳのまま重ねる。日光镜では記録の意味が見えにくい。",
+    "heliografi": "光信号を鏡で伝える通信法。helio と grafi の日ᴴ・志ᴳを継承し、器具を表す heliograf と区別する。",
+    "mizantrop": "人間嫌いの人。厌は嫌うという意味を示し、人の部分には antrop の人ᴬを使う。人は hom のまま。",
+    "dinornit": "モアの仲間。従来の恐を保ち、鳥を表す ornit の鸟ᴼを引き継ぐ。恐に独立語根の印は加えない。",
+    "epiornit": "エピオルニス。大きな鳥の姿を伝える隆を残し、ornit の鸟ᴼを引き継ぐ。",
+    "hesperornit": "ヘスペロルニス。黄昏を保ち、ornit の鸟ᴼを引き継ぐ。黄昏を語ごとの表現として扱う。",
+    "alotrop": "同一物質が異なる形態をとる性質。異なるという意味の結合形 alo に异ᴬᴸを使う。形はこの語の意味を表す字。alomorf の morf に対応する形ᴹとは区別する。"
+  },
+  "sources": {
+    "直前の識別子の判断": "_free114_20261229.json",
+    "旧所有者 astre の移転": "_mushroom_assignments_followup_20261201.json"
+  },
+  "history": [
+    "古細菌を表す arke/oj は菌ᴬᴷojから菌ᴬojへ。7月27日に選んだ菌を保ち、旧所有者 astre が12月1日に茸ᴬへ移ったため、現役の別義に短い識別子を使う。菌は fung のまま。arke の既定の方舟、arke/tip/o の原ᴬ、数学の arke/a は変えない。",
+    "7月19日には日记・日志が既成の中国語と重なるため日光镜・日光信を選んだ。今回は学習者版の区切りと識別子に合わせ、学術版と独立語根に日ᴴ记ᴳ・日ᴴ志ᴳを採用する。",
+    "実際に組み合わせる既存の語根には識別子をそのまま使う。語ごとの意味を表す漢字には機械的に識別子を加えない。鳥類の関連見出しにある連結母音 o の有無、両辞書の注釈と語根分解はそのまま。"
+  ],
+  "retained_rationale": {
+    "arke": "古細菌の見出しだけは菌ᴬを使う。",
+    "astre": "ツチグリ属の現行表記を保つ。",
+    "fung": "菌の無印を保つ。",
+    "alomorf": "既存の morf の識別子も継承する。"
+  },
+  "linked_reverse_forms": {},
+  "explicit_sense": {
+    "arke.oj": [
+      "菌ᴬᴷ",
+      "菌ᴬ"
+    ]
+  },
+  "reassigned": {
+    "菌ᴬ": {
+      "previous": "astre",
+      "current": "arke"
+    }
+  },
+  "retained": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "neornit": "新鸟ᴼ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "alo": "草ᴬ",
+    "trop": "喻",
+    "morf": "形ᴹ",
+    "form": "形",
+    "heli": "气ᴴ"
+  }
+}

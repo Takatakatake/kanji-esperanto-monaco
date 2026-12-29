@@ -1,5 +1,6 @@
 import {readFileSync} from 'node:fs';
 const {changes, reassigned} = JSON.parse(readFileSync(new URL('../data/free114-20261229.json', import.meta.url), 'utf8'));
+Object.assign(reassigned, JSON.parse(readFileSync(new URL('../data/arke8-20261229.json', import.meta.url), 'utf8')).reassigned);
 // Only translate the previous bundled spelling or owner. Unrelated fixtures stay exact.
 export function currentBody(root, old) {
   return changes[root]?.old === old ? changes[root].current : old;

@@ -38,7 +38,7 @@ export const INLINE_TYPE = 'inline';
 // and the tempting-but-wrong candidates, all of which hit LIVE rows:
 //   注入非適用の履歴記録 — describes what an `amb` row IS; would kill every amb row if the
 //                          master ever writes it generally
-//   据置               — 5 rows, 3 of them live (aŭt 自ᴬ, arke 菌ᴬᴷ, on 叔ᴼᴺ)
+//   据置               — 5 rows, 3 of them live (aŭt 自ᴬ, arke 菌ᴬ, on 叔ᴼᴺ)
 //   撤回 (alone)        — 3 rows, including the live `sol → 胶ˢ`, whose note merely explains
 //                          that some OTHER form was retracted
 // A false negative (shipping something the master did not want) is visible and fixable; a false
