@@ -178,6 +178,14 @@ try {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = await res.json();
         const arr = withChemicalPrefixes(dictionary, Array.isArray(json.items) ? json.items : [], null);
+        // Lookup includes the independent root trigon. The bundled reverter
+        // still reads 三角 as tri + angul, so its index omits this entry.
+        if (key === DEFAULT_DICTIONARY_ID &&
+            arr.some(item => item.root === 'trigonometri' && item.body === '三角计ᴹᵀ') &&
+            !arr.some(item => item.root === 'trigon' && item.body === '三角')) {
+          arr.push({ root: 'trigon', body: '三角', kanji: '三角', insertText: 'trigon',
+            priority: 0, frequency: 2, base: true, type: 'piv' });
+        }
         reverseCache.set(key, arr);
         return arr;
       } catch (error) {
