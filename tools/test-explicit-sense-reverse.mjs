@@ -17,9 +17,12 @@ const byBody = rows => new Map(rows.map(row => [row.body, row]));
 const oldMap = byBody(plain), newMap = byBody(bundled);
 assert.equal(oldMap.size, plain.length);
 assert.equal(newMap.size, bundled.length);
-const bundledOnly = new Set(['软玉', '软玉ᴺ', '异ᴵ丙基', '等ᴵ丙基', '异丙基', '等丙基', '反ᴬ中ᴺᴱ子ᴼ', '反ᴬ中子ᴺ', '反ᴬ质ᴹ', '反ᴬᴺ质ᴹ', '反ᴬᴺ中ᴺᴱ子ᴼ', '麻黄碱ᴵ', '伪ᴾ麻黄碱ᴵ', '无ᴬn气o生ᴮᴵ', '压ᴹᴺo计ᴹ', '鼻ᴿo角', 'a气候化', '蚁i盐ᴬ', '蚁i基ᴵ']);
-assert.equal(bundled.length, plain.length + bundledOnly.size);
-assert.deepEqual(bundled.filter(row => !bundledOnly.has(row.body)), plain);
+const bundledOnly = new Set(['软玉', '软玉ᴺ', '异ᴵ丙基', '等ᴵ丙基', '异丙基', '等丙基', '反ᴬ中ᴺᴱ子ᴼ', '反ᴬ中子ᴺ', '反ᴬ质ᴹ', '反ᴬᴺ质ᴹ', '反ᴬᴺ中ᴺᴱ子ᴼ', '麻黄碱ᴵ', '伪ᴾ麻黄碱ᴵ', '无ᴬn气o生ᴮᴵ', '压ᴹᴺo计ᴹ', '鼻ᴿo角', 'a气候化', '蚁i盐ᴬ', '蚁i基ᴵ', '三角o计ᴹᵀ']);
+assert.equal(oldMap.get('三角').root, 'trigon');
+assert.equal(newMap.has('三角'), false);
+assert.equal(newMap.get('三角o计ᴹᵀ').root, 'trigonometri');
+assert.equal(bundled.length, plain.length - 1 + bundledOnly.size);
+assert.deepEqual(bundled.filter(row => !bundledOnly.has(row.body)), plain.filter(row => row.body !== '三角'));
 for (const body of bundledOnly) {
   assert.ok(newMap.has(body));
   assert.ok(!oldMap.has(body));
