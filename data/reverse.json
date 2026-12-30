@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11438,
+    "itemCount": 11467,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -100,6 +100,22 @@
       "base": true,
       "type": "piv",
       "sourceLine": 9544
+    },
+    {
+      "body": "papil瘤",
+      "kanji": "papil瘤",
+      "root": "papilom",
+      "prefixes": [
+        "papilom"
+      ],
+      "insertText": "papilom",
+      "detail": "papil瘤 → papilom",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
     },
     {
       "body": "一",
@@ -813,8 +829,24 @@
         "epiteliom"
       ],
       "insertText": "epiteliom",
-      "detail": "epiteliom → 上皮瘤 (piv, F=1, 基本形)",
-      "documentation": "語根: epiteliom\n入力: epiteliom\n最終形: 上皮瘤\n漢字: 上皮瘤\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9102",
+      "detail": "epiteliom → 上皮瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 上皮瘤 を epiteliom に復元するための互換キー。現在の漢字割り当ては上皮瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9102
+    },
+    {
+      "body": "上皮瘤ᴼᴹ",
+      "kanji": "上皮瘤ᴼᴹ",
+      "root": "epiteliom",
+      "prefixes": [
+        "epiteliom"
+      ],
+      "insertText": "epiteliom",
+      "detail": "epiteliom → 上皮瘤ᴼᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: epiteliom\n入力: epiteliom\n最終形: 上皮瘤ᴼᴹ\n漢字: 上皮瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9102",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -3453,8 +3485,24 @@
         "papilom"
       ],
       "insertText": "papilom",
-      "detail": "papilom → 乳头瘤 (pejvo, F=2, 基本形)",
-      "documentation": "語根: papilom\n入力: papilom\n最終形: 乳头瘤\n漢字: 乳头瘤\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7726",
+      "detail": "papilom → 乳头瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 乳头瘤 を papilom に復元するための互換キー。現在の漢字割り当ては乳头瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7726
+    },
+    {
+      "body": "乳头瘤ᴼᴹ",
+      "kanji": "乳头瘤ᴼᴹ",
+      "root": "papilom",
+      "prefixes": [
+        "papilom"
+      ],
+      "insertText": "papilom",
+      "detail": "papilom → 乳头瘤ᴼᴹ (pejvo, F=2, 基本形)",
+      "documentation": "語根: papilom\n入力: papilom\n最終形: 乳头瘤ᴼᴹ\n漢字: 乳头瘤ᴼᴹ\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7726",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -14966,6 +15014,22 @@
       "sourceLine": 9079
     },
     {
+      "body": "内ᴱᴰ渗",
+      "kanji": "内ᴱᴰ渗",
+      "root": "endosmoz",
+      "prefixes": [
+        "endosmoz"
+      ],
+      "insertText": "endosmoz",
+      "detail": "endosmoz → 内ᴱᴰ渗 (piv, F=1, 基本形)",
+      "documentation": "語根: endosmoz\n入力: endosmoz\n最終形: 内ᴱᴰ渗\n漢字: 内ᴱᴰ渗\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9081",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9081
+    },
+    {
       "body": "内ᴱᴰ热ᵀ",
       "kanji": "内ᴱᴰ热ᵀ",
       "root": "endoterm",
@@ -15245,8 +15309,8 @@
         "endosmoz"
       ],
       "insertText": "endosmoz",
-      "detail": "endosmoz → 内渗 (piv, F=1, 基本形)",
-      "documentation": "語根: endosmoz\n入力: endosmoz\n最終形: 内渗\n漢字: 内渗\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9081",
+      "detail": "endosmoz → 内渗 (旧表記・逆変換専用)",
+      "documentation": "旧表記 内渗 を endosmoz に復元するための互換キー。現在の漢字割り当ては内ᴱᴰ渗。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -31430,6 +31494,70 @@
       "sourceLine": 6472
     },
     {
+      "body": "唾ore",
+      "kanji": "唾ore",
+      "root": "sialore",
+      "prefixes": [
+        "sialore"
+      ],
+      "insertText": "sialore",
+      "detail": "唾ore → sialore",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
+    },
+    {
+      "body": "唾o生ᴳ",
+      "kanji": "唾o生ᴳ",
+      "root": "sialogen",
+      "prefixes": [
+        "sialogen"
+      ],
+      "insertText": "sialogen",
+      "detail": "唾o生ᴳ → sialogen",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
+    },
+    {
+      "body": "唾ˢᴵ",
+      "kanji": "唾ˢᴵ",
+      "root": "sial",
+      "prefixes": [
+        "sial"
+      ],
+      "insertText": "sial",
+      "detail": "唾ˢᴵ → sial",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
+    },
+    {
+      "body": "唾ˢᴵ生ᴳ",
+      "kanji": "唾ˢᴵ生ᴳ",
+      "root": "sialogen",
+      "prefixes": [
+        "sialogen"
+      ],
+      "insertText": "sialogen",
+      "detail": "sialogen → 唾ˢᴵ生ᴳ (piv, F=1, 基本形)",
+      "documentation": "語根: sialogen\n入力: sialogen\n最終形: 唾ˢᴵ生ᴳ\n漢字: 唾ˢᴵ生ᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10005",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10005
+    },
+    {
       "body": "唾生ᴳ",
       "kanji": "唾生ᴳ",
       "root": "sialogen",
@@ -31437,8 +31565,8 @@
         "sialogen"
       ],
       "insertText": "sialogen",
-      "detail": "sialogen → 唾生ᴳ (piv, F=1, 基本形)",
-      "documentation": "語根: sialogen\n入力: sialogen\n最終形: 唾生ᴳ\n漢字: 唾生ᴳ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10005",
+      "detail": "sialogen → 唾生ᴳ (旧表記・逆変換専用)",
+      "documentation": "旧表記 唾生ᴳ を sialogen に復元するための互換キー。現在の漢字割り当ては唾ˢᴵ生ᴳ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -32260,6 +32388,38 @@
       "base": true,
       "type": "basic",
       "sourceLine": 3824
+    },
+    {
+      "body": "嘴o头ᶜ",
+      "kanji": "嘴o头ᶜ",
+      "root": "rinkocefal",
+      "prefixes": [
+        "rinkocefal"
+      ],
+      "insertText": "rinkocefal",
+      "detail": "嘴o头ᶜ → rinkocefal",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
+    },
+    {
+      "body": "嘴ᴿ",
+      "kanji": "嘴ᴿ",
+      "root": "rink",
+      "prefixes": [
+        "rink"
+      ],
+      "insertText": "rink",
+      "detail": "嘴ᴿ → rink",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
     },
     {
       "body": "嘶",
@@ -75670,6 +75830,54 @@
       "sourceLine": 7228
     },
     {
+      "body": "柑al",
+      "kanji": "柑al",
+      "root": "citral",
+      "prefixes": [
+        "citral"
+      ],
+      "insertText": "citral",
+      "detail": "柑al → citral",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
+    },
+    {
+      "body": "柑ᶜᴵ",
+      "kanji": "柑ᶜᴵ",
+      "root": "citr",
+      "prefixes": [
+        "citr"
+      ],
+      "insertText": "citr",
+      "detail": "柑ᶜᴵ → citr",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
+    },
+    {
+      "body": "柑ᶜᴵ盐ᴬ",
+      "kanji": "柑ᶜᴵ盐ᴬ",
+      "root": "citrat",
+      "prefixes": [
+        "citrat"
+      ],
+      "insertText": "citrat",
+      "detail": "citrat → 柑ᶜᴵ盐ᴬ (piv, F=1, 基本形)",
+      "documentation": "語根: citrat\n入力: citrat\n最終形: 柑ᶜᴵ盐ᴬ\n漢字: 柑ᶜᴵ盐ᴬ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8960",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8960
+    },
+    {
       "body": "柑ᶠ",
       "kanji": "柑",
       "root": "fortunel",
@@ -75725,8 +75933,8 @@
         "citrat"
       ],
       "insertText": "citrat",
-      "detail": "citrat → 柑盐ᴬ (piv, F=1, 基本形)",
-      "documentation": "語根: citrat\n入力: citrat\n最終形: 柑盐ᴬ\n漢字: 柑盐ᴬ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8960",
+      "detail": "citrat → 柑盐ᴬ (旧表記・逆変換専用)",
+      "documentation": "旧表記 柑盐ᴬ を citrat に復元するための互換キー。現在の漢字割り当ては柑ᶜᴵ盐ᴬ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -80237,8 +80445,24 @@
         "euxroparlament"
       ],
       "insertText": "euxroparlament",
-      "detail": "eu^roparlament → 欧议 (pejvo, F=2, 基本形)",
-      "documentation": "語根: eu^roparlament\n入力: euxroparlament\n最終形: 欧议\n漢字: 欧议\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7677",
+      "detail": "eu^roparlament → 欧议 (旧表記・逆変換専用)",
+      "documentation": "旧表記 欧议 を eu^roparlament に復元するための互換キー。現在の漢字割り当ては欧议会。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 7677
+    },
+    {
+      "body": "欧议会",
+      "kanji": "欧议会",
+      "root": "eu^roparlament",
+      "prefixes": [
+        "euxroparlament"
+      ],
+      "insertText": "euxroparlament",
+      "detail": "eu^roparlament → 欧议会 (pejvo, F=2, 基本形)",
+      "documentation": "語根: eu^roparlament\n入力: euxroparlament\n最終形: 欧议会\n漢字: 欧议会\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:7677",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -100141,8 +100365,24 @@
         "teratom"
       ],
       "insertText": "teratom",
-      "detail": "teratom → 畸瘤 (piv, F=1, 基本形)",
-      "documentation": "語根: teratom\n入力: teratom\n最終形: 畸瘤\n漢字: 畸瘤\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10104",
+      "detail": "teratom → 畸瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 畸瘤 を teratom に復元するための互換キー。現在の漢字割り当ては畸瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 10104
+    },
+    {
+      "body": "畸瘤ᴼᴹ",
+      "kanji": "畸瘤ᴼᴹ",
+      "root": "teratom",
+      "prefixes": [
+        "teratom"
+      ],
+      "insertText": "teratom",
+      "detail": "teratom → 畸瘤ᴼᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: teratom\n入力: teratom\n最終形: 畸瘤ᴼᴹ\n漢字: 畸瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:10104",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -101108,6 +101348,22 @@
       "base": false,
       "type": "piv",
       "sourceLine": 7220
+    },
+    {
+      "body": "瘤ᴼᴹ",
+      "kanji": "瘤ᴼᴹ",
+      "root": "om",
+      "prefixes": [
+        "om"
+      ],
+      "insertText": "om",
+      "detail": "瘤ᴼᴹ → om",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
     },
     {
       "body": "瘤ᴼ学ᴸᴳ",
@@ -103862,6 +104118,22 @@
       "sourceLine": 3556
     },
     {
+      "body": "省ᴾ主义",
+      "kanji": "省ᴾ主义",
+      "root": "provincialism",
+      "prefixes": [
+        "provincialism"
+      ],
+      "insertText": "provincialism",
+      "detail": "provincialism → 省ᴾ主义 (piv, F=1, 基本形)",
+      "documentation": "語根: provincialism\n入力: provincialism\n最終形: 省ᴾ主义\n漢字: 省ᴾ主义\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9922",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9922
+    },
+    {
       "body": "省主义",
       "kanji": "省主义",
       "root": "provincialism",
@@ -103869,8 +104141,8 @@
         "provincialism"
       ],
       "insertText": "provincialism",
-      "detail": "provincialism → 省主义 (piv, F=1, 基本形)",
-      "documentation": "語根: provincialism\n入力: provincialism\n最終形: 省主义\n漢字: 省主义\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9922",
+      "detail": "provincialism → 省主义 (旧表記・逆変換専用)",
+      "documentation": "旧表記 省主义 を provincialism に復元するための互換キー。現在の漢字割り当ては省ᴾ主义。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -108253,8 +108525,24 @@
         "neuxrom"
       ],
       "insertText": "neuxrom",
-      "detail": "neu^rom → 神经ᴺᵁ̆瘤 (piv, F=1, 基本形)",
-      "documentation": "語根: neu^rom\n入力: neuxrom\n最終形: 神经ᴺᵁ̆瘤\n漢字: 神经ᴺᵁ̆瘤\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9713",
+      "detail": "neu^rom → 神经ᴺᵁ̆瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 神经ᴺᵁ̆瘤 を neu^rom に復元するための互換キー。現在の漢字割り当ては神经ᴺᵁ̆瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9713
+    },
+    {
+      "body": "神经ᴺᵁ̆瘤ᴼᴹ",
+      "kanji": "神经ᴺᵁ̆瘤ᴼᴹ",
+      "root": "neu^rom",
+      "prefixes": [
+        "neuxrom"
+      ],
+      "insertText": "neuxrom",
+      "detail": "neu^rom → 神经ᴺᵁ̆瘤ᴼᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: neu^rom\n入力: neuxrom\n最終形: 神经ᴺᵁ̆瘤ᴼᴹ\n漢字: 神经ᴺᵁ̆瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9713",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -113021,8 +113309,24 @@
         "granulom"
       ],
       "insertText": "granulom",
-      "detail": "granulom → 粒ᴳᴺ瘤 (piv, F=2, 基本形)",
-      "documentation": "語根: granulom\n入力: granulom\n最終形: 粒ᴳᴺ瘤\n漢字: 粒ᴳᴺ瘤\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8152",
+      "detail": "granulom → 粒ᴳᴺ瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 粒ᴳᴺ瘤 を granulom に復元するための互換キー。現在の漢字割り当ては粒ᴳᴺ瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8152
+    },
+    {
+      "body": "粒ᴳᴺ瘤ᴼᴹ",
+      "kanji": "粒ᴳᴺ瘤ᴼᴹ",
+      "root": "granulom",
+      "prefixes": [
+        "granulom"
+      ],
+      "insertText": "granulom",
+      "detail": "granulom → 粒ᴳᴺ瘤ᴼᴹ (piv, F=2, 基本形)",
+      "documentation": "語根: granulom\n入力: granulom\n最終形: 粒ᴳᴺ瘤ᴼᴹ\n漢字: 粒ᴳᴺ瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8152",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -113118,7 +113422,7 @@
       ],
       "insertText": "granulom",
       "detail": "granulom → 粒瘤 (旧表記・逆変換専用)",
-      "documentation": "旧表記 粒瘤 を granulom に復元するための互換キー。現在の漢字割り当ては粒ᴳᴺ瘤。",
+      "documentation": "旧表記 粒瘤 を granulom に復元するための互換キー。現在の漢字割り当ては粒ᴳᴺ瘤ᴼᴹ。",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -114909,8 +115213,24 @@
         "fibrom"
       ],
       "insertText": "fibrom",
-      "detail": "fibrom → 纤瘤 (piv, F=1, 基本形)",
-      "documentation": "語根: fibrom\n入力: fibrom\n最終形: 纤瘤\n漢字: 纤瘤\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9136",
+      "detail": "fibrom → 纤瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 纤瘤 を fibrom に復元するための互換キー。現在の漢字割り当ては纤瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9136
+    },
+    {
+      "body": "纤瘤ᴼᴹ",
+      "kanji": "纤瘤ᴼᴹ",
+      "root": "fibrom",
+      "prefixes": [
+        "fibrom"
+      ],
+      "insertText": "fibrom",
+      "detail": "fibrom → 纤瘤ᴼᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: fibrom\n入力: fibrom\n最終形: 纤瘤ᴼᴹ\n漢字: 纤瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9136",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -120301,8 +120621,24 @@
         "miom"
       ],
       "insertText": "miom",
-      "detail": "miom → 肌瘤 (pejvo, F=2, 基本形)",
-      "documentation": "語根: miom\n入力: miom\n最終形: 肌瘤\n漢字: 肌瘤\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8044",
+      "detail": "miom → 肌瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 肌瘤 を miom に復元するための互換キー。現在の漢字割り当ては肌瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 8044
+    },
+    {
+      "body": "肌瘤ᴼᴹ",
+      "kanji": "肌瘤ᴼᴹ",
+      "root": "miom",
+      "prefixes": [
+        "miom"
+      ],
+      "insertText": "miom",
+      "detail": "miom → 肌瘤ᴼᴹ (pejvo, F=2, 基本形)",
+      "documentation": "語根: miom\n入力: miom\n最終形: 肌瘤ᴼᴹ\n漢字: 肌瘤ᴼᴹ\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8044",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -122589,8 +122925,24 @@
         "angiom"
       ],
       "insertText": "angiom",
-      "detail": "angiom → 脉ᴬᴺ瘤 (piv, F=2, 基本形)",
-      "documentation": "語根: angiom\n入力: angiom\n最終形: 脉ᴬᴺ瘤\n漢字: 脉ᴬᴺ瘤\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8506",
+      "detail": "angiom → 脉ᴬᴺ瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 脉ᴬᴺ瘤 を angiom に復元するための互換キー。現在の漢字割り当ては脉ᴬᴺ瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8506
+    },
+    {
+      "body": "脉ᴬᴺ瘤ᴼᴹ",
+      "kanji": "脉ᴬᴺ瘤ᴼᴹ",
+      "root": "angiom",
+      "prefixes": [
+        "angiom"
+      ],
+      "insertText": "angiom",
+      "detail": "angiom → 脉ᴬᴺ瘤ᴼᴹ (piv, F=2, 基本形)",
+      "documentation": "語根: angiom\n入力: angiom\n最終形: 脉ᴬᴺ瘤ᴼᴹ\n漢字: 脉ᴬᴺ瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8506",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -123485,8 +123837,24 @@
         "lipom"
       ],
       "insertText": "lipom",
-      "detail": "lipom → 脂ᴸᴵ瘤 (piv, F=1, 基本形)",
-      "documentation": "語根: lipom\n入力: lipom\n最終形: 脂ᴸᴵ瘤\n漢字: 脂ᴸᴵ瘤\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9564",
+      "detail": "lipom → 脂ᴸᴵ瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 脂ᴸᴵ瘤 を lipom に復元するための互換キー。現在の漢字割り当ては脂ᴸᴵ瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9564
+    },
+    {
+      "body": "脂ᴸᴵ瘤ᴼᴹ",
+      "kanji": "脂ᴸᴵ瘤ᴼᴹ",
+      "root": "lipom",
+      "prefixes": [
+        "lipom"
+      ],
+      "insertText": "lipom",
+      "detail": "lipom → 脂ᴸᴵ瘤ᴼᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: lipom\n入力: lipom\n最終形: 脂ᴸᴵ瘤ᴼᴹ\n漢字: 脂ᴸᴵ瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9564",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -123678,7 +124046,7 @@
       ],
       "insertText": "lipom",
       "detail": "lipom → 脂瘤 (旧表記・逆変換専用)",
-      "documentation": "旧表記 脂瘤 を lipom に復元するための互換キー。現在の漢字割り当ては脂ᴸᴵ瘤。",
+      "documentation": "旧表記 脂瘤 を lipom に復元するための互換キー。現在の漢字割り当ては脂ᴸᴵ瘤ᴼᴹ。",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -124909,8 +125277,24 @@
         "adenom"
       ],
       "insertText": "adenom",
-      "detail": "adenom → 腺ᴬ瘤 (piv, F=1, 基本形)",
-      "documentation": "語根: adenom\n入力: adenom\n最終形: 腺ᴬ瘤\n漢字: 腺ᴬ瘤\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8709",
+      "detail": "adenom → 腺ᴬ瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 腺ᴬ瘤 を adenom に復元するための互換キー。現在の漢字割り当ては腺ᴬ瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 8709
+    },
+    {
+      "body": "腺ᴬ瘤ᴼᴹ",
+      "kanji": "腺ᴬ瘤ᴼᴹ",
+      "root": "adenom",
+      "prefixes": [
+        "adenom"
+      ],
+      "insertText": "adenom",
+      "detail": "adenom → 腺ᴬ瘤ᴼᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: adenom\n入力: adenom\n最終形: 腺ᴬ瘤ᴼᴹ\n漢字: 腺ᴬ瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:8709",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -147390,7 +147774,7 @@
       ],
       "insertText": "angiom",
       "detail": "angiom → 血管瘤 (旧表記・逆変換専用)",
-      "documentation": "旧表記 血管瘤 を angiom に復元するための互換キー。現在の漢字割り当ては脉ᴬᴺ瘤。",
+      "documentation": "旧表記 血管瘤 を angiom に復元するための互換キー。現在の漢字割り当ては脉ᴬᴺ瘤ᴼᴹ。",
       "priority": 0,
       "frequency": 2,
       "base": true,
@@ -157341,8 +157725,24 @@
         "kondrom"
       ],
       "insertText": "kondrom",
-      "detail": "kondrom → 软骨ᴷᴺ瘤 (piv, F=1, 基本形)",
-      "documentation": "語根: kondrom\n入力: kondrom\n最終形: 软骨ᴷᴺ瘤\n漢字: 软骨ᴷᴺ瘤\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9494",
+      "detail": "kondrom → 软骨ᴷᴺ瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 软骨ᴷᴺ瘤 を kondrom に復元するための互換キー。現在の漢字割り当ては软骨ᴷᴺ瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9494
+    },
+    {
+      "body": "软骨ᴷᴺ瘤ᴼᴹ",
+      "kanji": "软骨ᴷᴺ瘤ᴼᴹ",
+      "root": "kondrom",
+      "prefixes": [
+        "kondrom"
+      ],
+      "insertText": "kondrom",
+      "detail": "kondrom → 软骨ᴷᴺ瘤ᴼᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: kondrom\n入力: kondrom\n最終形: 软骨ᴷᴺ瘤ᴼᴹ\n漢字: 软骨ᴷᴺ瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9494",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -173901,8 +174301,24 @@
         "ostom"
       ],
       "insertText": "ostom",
-      "detail": "ostom → 骨瘤 (piv, F=1, 基本形)",
-      "documentation": "語根: ostom\n入力: ostom\n最終形: 骨瘤\n漢字: 骨瘤\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9780",
+      "detail": "ostom → 骨瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 骨瘤 を ostom に復元するための互換キー。現在の漢字割り当ては骨瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9780
+    },
+    {
+      "body": "骨瘤ᴼᴹ",
+      "kanji": "骨瘤ᴼᴹ",
+      "root": "ostom",
+      "prefixes": [
+        "ostom"
+      ],
+      "insertText": "ostom",
+      "detail": "ostom → 骨瘤ᴼᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: ostom\n入力: ostom\n最終形: 骨瘤ᴼᴹ\n漢字: 骨瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9780",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -178454,6 +178870,22 @@
       "sourceLine": 1025
     },
     {
+      "body": "鸟ᴼo嘴",
+      "kanji": "鸟ᴼo嘴",
+      "root": "ornitorink",
+      "prefixes": [
+        "ornitorink"
+      ],
+      "insertText": "ornitorink",
+      "detail": "鸟ᴼo嘴 → ornitorink",
+      "documentation": "結合形または以前の語根分解による表記の逆引き専用。",
+      "priority": 0,
+      "frequency": 0,
+      "base": false,
+      "type": "learner-form-reverse-only",
+      "sourceLine": 0
+    },
+    {
       "body": "鸟ᴼᵀ",
       "kanji": "鸟",
       "root": "otid",
@@ -178477,8 +178909,24 @@
         "ornitorink"
       ],
       "insertText": "ornitorink",
-      "detail": "ornitorink → 鸟ᴼ嘴 (piv, F=1, 基本形)",
-      "documentation": "語根: ornitorink\n入力: ornitorink\n最終形: 鸟ᴼ嘴\n漢字: 鸟ᴼ嘴\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9761",
+      "detail": "ornitorink → 鸟ᴼ嘴 (旧表記・逆変換専用)",
+      "documentation": "旧表記 鸟ᴼ嘴 を ornitorink に復元するための互換キー。現在の漢字割り当ては鸟ᴼ嘴ᴿ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9761
+    },
+    {
+      "body": "鸟ᴼ嘴ᴿ",
+      "kanji": "鸟ᴼ嘴ᴿ",
+      "root": "ornitorink",
+      "prefixes": [
+        "ornitorink"
+      ],
+      "insertText": "ornitorink",
+      "detail": "ornitorink → 鸟ᴼ嘴ᴿ (piv, F=1, 基本形)",
+      "documentation": "語根: ornitorink\n入力: ornitorink\n最終形: 鸟ᴼ嘴ᴿ\n漢字: 鸟ᴼ嘴ᴿ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9761",
       "priority": 0,
       "frequency": 1,
       "base": true,
@@ -181213,8 +181661,24 @@
         "melanom"
       ],
       "insertText": "melanom",
-      "detail": "melanom → 黑ᴹ瘤 (piv, F=1, 基本形)",
-      "documentation": "語根: melanom\n入力: melanom\n最終形: 黑ᴹ瘤\n漢字: 黑ᴹ瘤\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9611",
+      "detail": "melanom → 黑ᴹ瘤 (旧表記・逆変換専用)",
+      "documentation": "旧表記 黑ᴹ瘤 を melanom に復元するための互換キー。現在の漢字割り当ては黑ᴹ瘤ᴼᴹ。",
+      "priority": 0,
+      "frequency": 1,
+      "base": true,
+      "type": "piv",
+      "sourceLine": 9611
+    },
+    {
+      "body": "黑ᴹ瘤ᴼᴹ",
+      "kanji": "黑ᴹ瘤ᴼᴹ",
+      "root": "melanom",
+      "prefixes": [
+        "melanom"
+      ],
+      "insertText": "melanom",
+      "detail": "melanom → 黑ᴹ瘤ᴼᴹ (piv, F=1, 基本形)",
+      "documentation": "語根: melanom\n入力: melanom\n最終形: 黑ᴹ瘤ᴼᴹ\n漢字: 黑ᴹ瘤ᴼᴹ\n識別子: なし\n型: piv\nF(汎用性): 1\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:9611",
       "priority": 0,
       "frequency": 1,
       "base": true,
