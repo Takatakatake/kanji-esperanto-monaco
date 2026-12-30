@@ -1,3 +1,4 @@
+import {currentOwner} from './current-readings.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {buildReverseItems} from './generate-reverse-index.mjs';
@@ -15,7 +16,7 @@ for (const [root, {current}] of Object.entries(manifest.changes)) {
   assert.deepEqual(inverse(current), [root]);
 }
 for (const [key, root] of Object.entries({...manifest.safe_reverse_aliases, ...manifest.previous_aliases})) {
-  assert.deepEqual(inverse(key), [root]);
+  assert.deepEqual(inverse(key), [currentOwner(key, root)]);
 
   const custom = buildReverseItems([item(root, 'custom')]);
   assert.deepEqual(custom.map(row => row.body), ['custom']);
@@ -27,7 +28,7 @@ assert.deepEqual(manifest.previous_aliases, {});
 assert.deepEqual(manifest.reassigned, {"草ᴴᴾ": {"previous": "hipurid", "current": "hesperid"}, "草ᴴᴰ": {"previous": "hesperid", "current": "hidrastid"}, "草ᴴᴵ": {"previous": "hidrastid", "current": "hidrokarit"}, "草ᴴᴼ": {"previous": "hidrokarit", "current": "hormin"}});
 assert.deepEqual(manifest.linked_reverse_forms, {});
 for (const [body, root] of Object.entries({"瘤": "veruk", "瘤ᴼ": "onk", "瘤ᵀ": "tumor", "瘤ᴼᴹ": "om", "马ᴴ尾": "hipurid", "禾ᴴᴿ": "hordelim", "草ˢᴼ": "saponari", "草ˢᵀᴿ": "stratiot", "草ˢᵀᴿᴱ": "strelici", "菊": "krizantem", "菊ᶜ": "centau^re", "菊ᶜᴺ": "cinerari", "菊ᶜᴿ": "cirsi"})) {
-  assert.deepEqual(inverse(body), [root]);
+  assert.deepEqual(inverse(body), [currentOwner(body, root)]);
 }
 for (const [body, entry] of Object.entries(manifest.reassigned)) {
   assert.deepEqual(inverse(body), [entry.current]);
