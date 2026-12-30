@@ -35,6 +35,10 @@ const belief = JSON.parse(readFileSync(new URL('../data/mei2-20261230.json', imp
 const beforeBelief = {...changes};
 Object.assign(changes, belief.changes);
 Object.assign(reassigned, belief.reassigned);
+const plantSketch = JSON.parse(readFileSync(new URL('../data/tet6-20261230.json', import.meta.url), 'utf8'));
+const beforePlantSketch = {...changes};
+Object.assign(changes, plantSketch.changes);
+Object.assign(reassigned, plantSketch.reassigned);
 // Only translate the previous bundled spelling or owner. Unrelated fixtures stay exact.
 export function currentBody(root, old) {
   if (changesBeforeTrees[root]?.old === old) old = changesBeforeTrees[root].current;
@@ -45,6 +49,7 @@ export function currentBody(root, old) {
   if (beforePermeability[root]?.old === old) old = beforePermeability[root].current;
   if (beforeRedstart[root]?.old === old) old = beforeRedstart[root].current;
   if (beforeBelief[root]?.old === old) old = beforeBelief[root].current;
+  if (beforePlantSketch[root]?.old === old) old = beforePlantSketch[root].current;
   return changes[root]?.old === old ? changes[root].current : old;
 }
 export function currentOwner(body, root) {
