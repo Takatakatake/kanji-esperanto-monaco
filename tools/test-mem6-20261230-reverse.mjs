@@ -1,3 +1,4 @@
+import {currentOwner} from './current-readings.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {buildReverseItems} from './generate-reverse-index.mjs';
@@ -28,7 +29,7 @@ assert.deepEqual(manifest.reassigned, {"穿ᴾᴿ": {"previous": "permeabl", "cu
 assert.deepEqual(manifest.linked_reverse_forms, {});
 assert.deepEqual(manifest.composite_readings, {});
 for (const [body, root] of Object.entries({"穿": "tra", "穿ᴾ": "penetr", "透": "diafan", "菊ᶜᴵ": "cinar", "草": "herb", "迷": "superstiĉ", "迷ᶻ": "zelot", "鸟ᶠᴺ": "fenikur", "皂树": "sapind", "剑鱼": "ksifi", "草ˢᴼ": "stratiot", "草ˢᵀᴿ": "strelici"})) {
-  assert.deepEqual(inverse(body), [root]);
+  assert.deepEqual(inverse(body), [currentOwner(body, root)]);
 }
 for (const [body, entry] of Object.entries(manifest.reassigned)) {
   assert.deepEqual(inverse(body), [entry.current]);
