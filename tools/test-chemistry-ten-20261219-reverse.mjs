@@ -1,3 +1,4 @@
+import {currentBody} from './current-readings.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {buildReverseItems} from './generate-reverse-index.mjs';
@@ -10,7 +11,7 @@ const inverse = body => reverse.filter(item => item.body === body).map(item => i
 const item = (sourceRoot, body) => ({sourceRoot, prefix: sourceRoot, body});
 assert.equal(Object.keys(manifest.changes).length, 3);
 for (const [root, {current}] of Object.entries(manifest.changes)) {
-  assert.deepEqual(forward.filter(x => x.sourceRoot === root && x.type !== 'sep').map(x => x.body), [current]);
+  assert.deepEqual(forward.filter(x => x.sourceRoot === root && x.type !== 'sep').map(x => x.body), [currentBody(root, current)]);
   assert.deepEqual(inverse(current), [root]);
 }
 for (const [key, root] of Object.entries({...manifest.safe_reverse_aliases, ...manifest.previous_aliases})) {

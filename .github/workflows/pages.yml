@@ -217,6 +217,8 @@ jobs:
         run: node tools/test-naut30-20261230-reverse.mjs
       - name: Check eight roots and auxiliary lipid readings
         run: node tools/test-lip8-20261230-reverse.mjs
+      - name: Check nineteen roots and final combining forms
+        run: node tools/test-om19-20261230-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
