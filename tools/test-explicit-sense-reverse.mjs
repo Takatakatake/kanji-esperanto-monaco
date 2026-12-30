@@ -17,7 +17,7 @@ const byBody = rows => new Map(rows.map(row => [row.body, row]));
 const oldMap = byBody(plain), newMap = byBody(bundled);
 assert.equal(oldMap.size, plain.length);
 assert.equal(newMap.size, bundled.length);
-const bundledOnly = new Set(['软玉', '软玉ᴺ', '异ᴵ丙基', '等ᴵ丙基', '异丙基', '等丙基', '反ᴬ中ᴺᴱ子ᴼ', '反ᴬ中子ᴺ', '反ᴬ质ᴹ', '反ᴬᴺ质ᴹ', '反ᴬᴺ中ᴺᴱ子ᴼ', '麻黄碱ᴵ', '伪ᴾ麻黄碱ᴵ', '无ᴬn气o生ᴮᴵ', '压ᴹᴺo计ᴹ', '鼻ᴿo角', 'a气候化', '蚁i盐ᴬ', '蚁i基ᴵ', '三角o计ᴹᵀ', '菌ᴮo吞', '吞o胞ᶜᴵ', '人ᴬo吞', 'aceton尿ᵁᴿ', 'hemoglobin尿ᵁᴿ', 'aceton尿', 'hemoglobin尿']);
+const bundledOnly = new Set(['脂ᴸᴵ', '脂o解ᴸ', '脂o蛋白', '脂az', '软玉', '软玉ᴺ', '异ᴵ丙基', '等ᴵ丙基', '异丙基', '等丙基', '反ᴬ中ᴺᴱ子ᴼ', '反ᴬ中子ᴺ', '反ᴬ质ᴹ', '反ᴬᴺ质ᴹ', '反ᴬᴺ中ᴺᴱ子ᴼ', '麻黄碱ᴵ', '伪ᴾ麻黄碱ᴵ', '无ᴬn气o生ᴮᴵ', '压ᴹᴺo计ᴹ', '鼻ᴿo角', 'a气候化', '蚁i盐ᴬ', '蚁i基ᴵ', '三角o计ᴹᵀ', '菌ᴮo吞', '吞o胞ᶜᴵ', '人ᴬo吞', 'aceton尿ᵁᴿ', 'hemoglobin尿ᵁᴿ', 'aceton尿', 'hemoglobin尿']);
 assert.equal(oldMap.get('三角').root, 'trigon');
 assert.equal(newMap.has('三角'), false);
 assert.equal(newMap.get('三角o计ᴹᵀ').root, 'trigonometri');
