@@ -23,6 +23,10 @@ const soapberry = JSON.parse(readFileSync(new URL('../data/sap4-20261230.json', 
 const beforeSoapberry = {...changes};
 Object.assign(changes, soapberry.changes);
 Object.assign(reassigned, soapberry.reassigned);
+const permeability = JSON.parse(readFileSync(new URL('../data/mem6-20261230.json', import.meta.url), 'utf8'));
+const beforePermeability = {...changes};
+Object.assign(changes, permeability.changes);
+Object.assign(reassigned, permeability.reassigned);
 // Only translate the previous bundled spelling or owner. Unrelated fixtures stay exact.
 export function currentBody(root, old) {
   if (changesBeforeTrees[root]?.old === old) old = changesBeforeTrees[root].current;
@@ -30,6 +34,7 @@ export function currentBody(root, old) {
   if (beforeCombiningForms[root]?.old === old) old = beforeCombiningForms[root].current;
   if (beforeGrass[root]?.old === old) old = beforeGrass[root].current;
   if (beforeSoapberry[root]?.old === old) old = beforeSoapberry[root].current;
+  if (beforePermeability[root]?.old === old) old = beforePermeability[root].current;
   return changes[root]?.old === old ? changes[root].current : old;
 }
 export function currentOwner(body, root) {
