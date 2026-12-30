@@ -1,3 +1,4 @@
+import {currentOwner} from './current-readings.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {buildReverseItems} from './generate-reverse-index.mjs';
@@ -12,7 +13,7 @@ for (const [root, body, historical] of [['korsak', '狐ᴷ', '兽ᴷˢ'],
   ['grosulari', '醋栗ᴳᴸ', '木ᴳˢ']]) {
   assert.deepEqual(forward.items.filter(item => item.sourceRoot === root).map(item => item.body), [body]);
   for (const key of [body, historical]) {
-    assert.deepEqual(reverse.items.filter(item => item.body === key).map(item => item.root), [root]);
+    assert.deepEqual(reverse.items.filter(item => item.body === key).map(item => item.root), [currentOwner(key, root)]);
   }
   const item = (owner, key) => ({prefix: owner, sourceRoot: owner, body: key});
   assert.deepEqual(buildReverseItems([item(root, historical)]).map(row => row.body), [historical]);
