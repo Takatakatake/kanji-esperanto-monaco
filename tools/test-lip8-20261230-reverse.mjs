@@ -1,4 +1,4 @@
-import {currentBody} from './current-readings.mjs';
+import {currentBody, currentOwner} from './current-readings.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {buildReverseItems} from './generate-reverse-index.mjs';
@@ -16,7 +16,7 @@ for (const [root, {current}] of Object.entries(manifest.changes)) {
   assert.deepEqual(inverse(current), [root]);
 }
 for (const [key, root] of Object.entries({...manifest.safe_reverse_aliases, ...manifest.previous_aliases})) {
-  assert.deepEqual(inverse(key), [root]);
+  assert.deepEqual(inverse(key), [currentOwner(key, root)]);
 
   const custom = buildReverseItems([item(root, 'custom')]);
   assert.deepEqual(custom.map(row => row.body), ['custom']);

@@ -1,4 +1,4 @@
-import {currentBody} from './current-readings.mjs';
+import {currentBody, currentOwner} from './current-readings.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {buildReverseItems} from './generate-reverse-index.mjs';
@@ -13,7 +13,7 @@ assert.deepEqual(manifest.restored, []);
 assert.equal(Object.keys(manifest.changes).length, 113);
 for (const [root, {current}] of Object.entries(manifest.changes)) {
   assert.deepEqual(forward.filter(x => x.sourceRoot === root && x.type !== 'sep').map(x => x.body), [currentBody(root, current)]);
-  assert.deepEqual(inverse(current), [root]);
+  assert.deepEqual(inverse(current), [currentOwner(current, root)]);
 }
 for (const [key, root] of Object.entries({...manifest.safe_reverse_aliases, ...manifest.previous_aliases})) {
   assert.deepEqual(inverse(key), [root]);
@@ -33,7 +33,7 @@ assert.equal(Object.keys(manifest.safe_reverse_aliases).length, 93);
 assert.equal(Object.keys(manifest.reassigned).length, 79);
 for (const [body, {previous, current}] of Object.entries(manifest.reassigned)) {
   assert.notEqual(previous, current);
-  assert.deepEqual(inverse(body), [current]);
+  assert.deepEqual(inverse(body), [currentOwner(body, current)]);
 }
 assert.deepEqual(inverse('软玉'), ['nefrit']);
 assert.deepEqual(inverse('肾ᴺ炎ᵀ'), ['nefrit']);
