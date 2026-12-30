@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11478,
+    "itemCount": 11479,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -159784,34 +159784,50 @@
     {
       "body": "迷",
       "kanji": "迷",
-      "root": "superstiĉ",
-      "prefixes": [
-        "supersticx"
-      ],
-      "insertText": "supersticx",
-      "detail": "superstiĉ → 迷 (basic, F=2, 基本形)",
-      "documentation": "語根: superstiĉ\n入力: supersticx\n最終形: 迷\n漢字: 迷\n識別子: なし\n型: basic\nF(汎用性): 2\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:5225",
-      "priority": 0,
-      "frequency": 2,
-      "base": true,
-      "type": "basic",
-      "sourceLine": 5225
-    },
-    {
-      "body": "迷ᶻ",
-      "kanji": "迷",
       "root": "zelot",
       "prefixes": [
         "zelot"
       ],
       "insertText": "zelot",
-      "detail": "zelot → 迷ᶻ (pejvo, F=2)",
-      "documentation": "語根: zelot\n入力: zelot\n最終形: 迷ᶻ\n漢字: 迷\n識別子: z\n型: pejvo\nF(汎用性): 2\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:5226",
+      "detail": "zelot → 迷 (pejvo, F=2, 基本形)",
+      "documentation": "語根: zelot\n入力: zelot\n最終形: 迷\n漢字: 迷\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5226",
       "priority": 0,
       "frequency": 2,
-      "base": false,
+      "base": true,
       "type": "pejvo",
       "sourceLine": 5226
+    },
+    {
+      "body": "迷ᶻ",
+      "kanji": "迷ᶻ",
+      "root": "zelot",
+      "prefixes": [
+        "zelot"
+      ],
+      "insertText": "zelot",
+      "detail": "zelot → 迷ᶻ (旧表記・逆変換専用)",
+      "documentation": "旧表記 迷ᶻ を zelot に復元するための互換キー。現在の漢字割り当ては迷。",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 5226
+    },
+    {
+      "body": "迷信",
+      "kanji": "迷信",
+      "root": "superstiĉ",
+      "prefixes": [
+        "supersticx"
+      ],
+      "insertText": "supersticx",
+      "detail": "superstiĉ → 迷信 (basic, F=2, 基本形)",
+      "documentation": "語根: superstiĉ\n入力: supersticx\n最終形: 迷信\n漢字: 迷信\n識別子: なし\n型: basic\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:5225",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 5225
     },
     {
       "body": "迷宫",
