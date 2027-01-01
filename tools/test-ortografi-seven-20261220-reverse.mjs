@@ -1,3 +1,4 @@
+import {currentOwner} from './current-readings.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {buildReverseItems} from './generate-reverse-index.mjs';
@@ -14,7 +15,7 @@ for (const [root, {current}] of Object.entries(manifest.changes)) {
   assert.deepEqual(inverse(current), [root]);
 }
 for (const [key, root] of Object.entries({...manifest.safe_reverse_aliases, ...manifest.previous_aliases})) {
-  assert.deepEqual(inverse(key), [root]);
+  assert.deepEqual(inverse(key), [currentOwner(key, root)]);
   const custom = buildReverseItems([item(root, 'custom')]);
   assert.deepEqual(custom.map(row => row.body), ['custom']);
   assert.throws(() => buildReverseItems([item(root, manifest.changes[root].current), item('another', key)]), /conflicts/);
@@ -31,14 +32,18 @@ for (const [root, body] of Object.entries(manifest.retained)) {
   }
 }
 for (const body of Object.keys({...manifest.safe_reverse_aliases, ...manifest.previous_aliases})) {
-  assert.ok(!forward.some(x => x.body === body));
+  if (body === '虫ᴵᴷ') {
+    assert.deepEqual(forward.filter(x => x.body === body).map(x => x.sourceRoot), ['iksod']);
+  } else {
+    assert.ok(!forward.some(x => x.body === body));
+  }
 }
 assert.deepEqual(inverse('无ᴬn气o生ᴮᴵ'), ['anaerobi']);
 assert.deepEqual(inverse('血管瘤'), ['angiom']);
 assert.deepEqual(inverse('脉ᴬᴺ瘤'), ['angiom']);
 assert.deepEqual(inverse('粒瘤'), ['granulom']);
 assert.deepEqual(inverse('粒ᴳᴺ瘤'), ['granulom']);
-assert.deepEqual(inverse('虫ᴵᴷ'), ['ikneu^mon']);
+assert.deepEqual(inverse('虫ᴵᴷ'), [currentOwner('虫ᴵᴷ', 'ikneu^mon')]);
 assert.deepEqual(inverse('蜂ᴵ'), ['ikneu^mon']);
 assert.deepEqual(inverse('拼'), ['parget']);
 assert.deepEqual(inverse('拼ᴾ'), ['parget']);
