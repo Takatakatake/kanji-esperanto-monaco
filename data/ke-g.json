@@ -1484,15 +1484,15 @@
     },
     {
       "prefix": "generator",
-      "body": "发电ᴳ",
-      "kanji": "发电",
-      "detail": "generator → 发电ᴳ (pejvo, F=11)",
-      "documentation": "語根: generator\n入力: generator\n最終形: 发电ᴳ\n漢字: 发电\n識別子: g\n型: pejvo\nF(汎用性): 11\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:6189",
+      "body": "生ᴳᴿ具ᴬ",
+      "kanji": "生ᴳᴿ具ᴬ",
+      "detail": "generator → 生ᴳᴿ具ᴬ (pejvo, F=11, 基本形)",
+      "documentation": "語根: generator\n入力: generator\n最終形: 生ᴳᴿ具ᴬ\n漢字: 生ᴳᴿ具ᴬ\n識別子: なし\n型: pejvo\nF(汎用性): 11\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6189",
       "priority": 0,
       "sourceRoot": "generator",
       "type": "pejvo",
       "frequency": 11,
-      "base": false,
+      "base": true,
       "sourceLine": 6189
     },
     {
