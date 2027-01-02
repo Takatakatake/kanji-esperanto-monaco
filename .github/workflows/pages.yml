@@ -237,6 +237,8 @@ jobs:
         run: node tools/test-inter3-20270102-reverse.mjs
       - name: Check profilakt, profilaktik, civiliz and generator
         run: node tools/test-prof4-20270102-reverse.mjs
+      - name: Check narval and apterig
+        run: node tools/test-wing2-20270103-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 
