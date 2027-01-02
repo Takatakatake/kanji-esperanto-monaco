@@ -2485,15 +2485,15 @@
     },
     {
       "prefix": "civiliz",
-      "body": "教ᶜ",
-      "kanji": "教",
-      "detail": "civiliz → 教ᶜ (basic, F=0)",
-      "documentation": "語根: civiliz\n入力: civiliz\n最終形: 教ᶜ\n漢字: 教\n識別子: c\n型: basic\nF(汎用性): 0\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1889",
+      "body": "民ᶜ化",
+      "kanji": "民ᶜ化",
+      "detail": "civiliz → 民ᶜ化 (basic, F=0, 基本形)",
+      "documentation": "語根: civiliz\n入力: civiliz\n最終形: 民ᶜ化\n漢字: 民ᶜ化\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:1889",
       "priority": 0,
       "sourceRoot": "civiliz",
       "type": "basic",
       "frequency": 0,
-      "base": false,
+      "base": true,
       "sourceLine": 1889
     },
     {

@@ -235,6 +235,8 @@ jobs:
         run: node tools/test-flower8-20270101-reverse.mjs
       - name: Check interpolation and philanthropy entries and former readings
         run: node tools/test-inter3-20270102-reverse.mjs
+      - name: Check profilakt, profilaktik, civiliz and generator
+        run: node tools/test-prof4-20270102-reverse.mjs
       - name: Verify version strings are consistent
         run: node tools/check-versions.mjs
 

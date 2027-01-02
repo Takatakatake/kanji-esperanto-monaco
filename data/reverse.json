@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceName": "all.json",
-    "itemCount": 11486,
+    "itemCount": 11489,
     "dictionaryItemCount": 10639
   },
   "items": [
@@ -26574,7 +26574,7 @@
       ],
       "insertText": "dinam",
       "detail": "dinam → 发电 (pejvo, F=7, 基本形)",
-      "documentation": "語根: dinam\n入力: dinam\n最終形: 发电\n漢字: 发电\n識別子: なし\n型: pejvo\nF(汎用性): 7\nグループ数: 2\n基本形: yes\n出典: _identifier_sidecar.tsv:6188",
+      "documentation": "語根: dinam\n入力: dinam\n最終形: 发电\n漢字: 发电\n識別子: なし\n型: pejvo\nF(汎用性): 7\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6188",
       "priority": 0,
       "frequency": 7,
       "base": true,
@@ -26583,17 +26583,17 @@
     },
     {
       "body": "发电ᴳ",
-      "kanji": "发电",
+      "kanji": "发电ᴳ",
       "root": "generator",
       "prefixes": [
         "generator"
       ],
       "insertText": "generator",
-      "detail": "generator → 发电ᴳ (pejvo, F=11)",
-      "documentation": "語根: generator\n入力: generator\n最終形: 发电ᴳ\n漢字: 发电\n識別子: g\n型: pejvo\nF(汎用性): 11\nグループ数: 2\n基本形: no\n出典: _identifier_sidecar.tsv:6189",
+      "detail": "generator → 发电ᴳ (旧表記・逆変換専用)",
+      "documentation": "旧表記 发电ᴳ を generator に復元するための互換キー。現在の漢字割り当ては生ᴳᴿ具ᴬ。",
       "priority": 0,
       "frequency": 11,
-      "base": false,
+      "base": true,
       "type": "pejvo",
       "sourceLine": 6189
     },
@@ -62494,7 +62494,7 @@
       ],
       "insertText": "instru",
       "detail": "instru → 教 (basic, F=40, 基本形)",
-      "documentation": "語根: instru\n入力: instru\n最終形: 教\n漢字: 教\n識別子: なし\n型: basic\nF(汎用性): 40\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:1887",
+      "documentation": "語根: instru\n入力: instru\n最終形: 教\n漢字: 教\n識別子: なし\n型: basic\nF(汎用性): 40\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:1887",
       "priority": 0,
       "frequency": 40,
       "base": true,
@@ -62503,17 +62503,17 @@
     },
     {
       "body": "教ᶜ",
-      "kanji": "教",
+      "kanji": "教ᶜ",
       "root": "civiliz",
       "prefixes": [
         "civiliz"
       ],
       "insertText": "civiliz",
-      "detail": "civiliz → 教ᶜ (basic, F=0)",
-      "documentation": "語根: civiliz\n入力: civiliz\n最終形: 教ᶜ\n漢字: 教\n識別子: c\n型: basic\nF(汎用性): 0\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1889",
+      "detail": "civiliz → 教ᶜ (旧表記・逆変換専用)",
+      "documentation": "旧表記 教ᶜ を civiliz に復元するための互換キー。現在の漢字割り当ては民ᶜ化。",
       "priority": 0,
       "frequency": 0,
-      "base": false,
+      "base": true,
       "type": "basic",
       "sourceLine": 1889
     },
@@ -62526,7 +62526,7 @@
       ],
       "insertText": "didaktik",
       "detail": "didaktik → 教ᴰ (pejvo, F=2)",
-      "documentation": "語根: didaktik\n入力: didaktik\n最終形: 教ᴰ\n漢字: 教\n識別子: d\n型: pejvo\nF(汎用性): 2\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1892",
+      "documentation": "語根: didaktik\n入力: didaktik\n最終形: 教ᴰ\n漢字: 教\n識別子: d\n型: pejvo\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1892",
       "priority": 0,
       "frequency": 2,
       "base": false,
@@ -62558,7 +62558,7 @@
       ],
       "insertText": "pedagog",
       "detail": "pedagog → 教ᴾ (pejvo, F=2)",
-      "documentation": "語根: pedagog\n入力: pedagog\n最終形: 教ᴾ\n漢字: 教\n識別子: p\n型: pejvo\nF(汎用性): 2\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:1890",
+      "documentation": "語根: pedagog\n入力: pedagog\n最終形: 教ᴾ\n漢字: 教\n識別子: p\n型: pejvo\nF(汎用性): 2\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:1890",
       "priority": 0,
       "frequency": 2,
       "base": false,
@@ -82198,6 +82198,22 @@
       "sourceLine": 1298
     },
     {
+      "body": "民ᶜ化",
+      "kanji": "民ᶜ化",
+      "root": "civiliz",
+      "prefixes": [
+        "civiliz"
+      ],
+      "insertText": "civiliz",
+      "detail": "civiliz → 民ᶜ化 (basic, F=0, 基本形)",
+      "documentation": "語根: civiliz\n入力: civiliz\n最終形: 民ᶜ化\n漢字: 民ᶜ化\n識別子: なし\n型: basic\nF(汎用性): 0\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:1889",
+      "priority": 0,
+      "frequency": 0,
+      "base": true,
+      "type": "basic",
+      "sourceLine": 1889
+    },
+    {
       "body": "民ᶜ化态ᴬ",
       "kanji": "民ᶜ化态ᴬ",
       "root": "civilizaci",
@@ -98836,6 +98852,22 @@
       "base": false,
       "type": "pejvo",
       "sourceLine": 908
+    },
+    {
+      "body": "生ᴳᴿ具ᴬ",
+      "kanji": "生ᴳᴿ具ᴬ",
+      "root": "generator",
+      "prefixes": [
+        "generator"
+      ],
+      "insertText": "generator",
+      "detail": "generator → 生ᴳᴿ具ᴬ (pejvo, F=11, 基本形)",
+      "documentation": "語根: generator\n入力: generator\n最終形: 生ᴳᴿ具ᴬ\n漢字: 生ᴳᴿ具ᴬ\n識別子: なし\n型: pejvo\nF(汎用性): 11\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:6189",
+      "priority": 0,
+      "frequency": 11,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 6189
     },
     {
       "body": "生ᴳ型",
@@ -167374,7 +167406,7 @@
       ],
       "insertText": "defend",
       "detail": "defend → 防 (basic, F=24, 基本形)",
-      "documentation": "語根: defend\n入力: defend\n最終形: 防\n漢字: 防\n識別子: なし\n型: basic\nF(汎用性): 24\nグループ数: 4\n基本形: yes\n出典: _identifier_sidecar.tsv:2954",
+      "documentation": "語根: defend\n入力: defend\n最終形: 防\n漢字: 防\n識別子: なし\n型: basic\nF(汎用性): 24\nグループ数: 3\n基本形: yes\n出典: _identifier_sidecar.tsv:2954",
       "priority": 0,
       "frequency": 24,
       "base": true,
@@ -167390,7 +167422,7 @@
       ],
       "insertText": "prevent",
       "detail": "prevent → 防ᴾ (pejvo, F=10)",
-      "documentation": "語根: prevent\n入力: prevent\n最終形: 防ᴾ\n漢字: 防\n識別子: p\n型: pejvo\nF(汎用性): 10\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:2955",
+      "documentation": "語根: prevent\n入力: prevent\n最終形: 防ᴾ\n漢字: 防\n識別子: p\n型: pejvo\nF(汎用性): 10\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:2955",
       "priority": 0,
       "frequency": 10,
       "base": false,
@@ -167400,29 +167432,45 @@
     {
       "body": "防ᴾᶠ",
       "kanji": "防",
-      "root": "profilaktik",
-      "prefixes": [
-        "profilaktik"
-      ],
-      "insertText": "profilaktik",
-      "detail": "profilaktik → 防ᴾᶠ (pejvo, F=2)",
-      "documentation": "語根: profilaktik\n入力: profilaktik\n最終形: 防ᴾᶠ\n漢字: 防\n識別子: pf\n型: pejvo\nF(汎用性): 2\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:2956",
-      "priority": 0,
-      "frequency": 2,
-      "base": false,
-      "type": "pejvo",
-      "sourceLine": 2956
-    },
-    {
-      "body": "防ᴾᴿ",
-      "kanji": "防",
       "root": "profilakt",
       "prefixes": [
         "profilakt"
       ],
       "insertText": "profilakt",
-      "detail": "profilakt → 防ᴾᴿ (piv, F=1)",
-      "documentation": "語根: profilakt\n入力: profilakt\n最終形: 防ᴾᴿ\n漢字: 防\n識別子: pr\n型: piv\nF(汎用性): 1\nグループ数: 4\n基本形: no\n出典: _identifier_sidecar.tsv:2957",
+      "detail": "profilakt → 防ᴾᶠ (piv, F=1)",
+      "documentation": "語根: profilakt\n入力: profilakt\n最終形: 防ᴾᶠ\n漢字: 防\n識別子: pf\n型: piv\nF(汎用性): 1\nグループ数: 3\n基本形: no\n出典: _identifier_sidecar.tsv:2957",
+      "priority": 0,
+      "frequency": 1,
+      "base": false,
+      "type": "piv",
+      "sourceLine": 2957
+    },
+    {
+      "body": "防ᴾᶠ学ᴵ",
+      "kanji": "防ᴾᶠ学ᴵ",
+      "root": "profilaktik",
+      "prefixes": [
+        "profilaktik"
+      ],
+      "insertText": "profilaktik",
+      "detail": "profilaktik → 防ᴾᶠ学ᴵ (pejvo, F=2, 基本形)",
+      "documentation": "語根: profilaktik\n入力: profilaktik\n最終形: 防ᴾᶠ学ᴵ\n漢字: 防ᴾᶠ学ᴵ\n識別子: なし\n型: pejvo\nF(汎用性): 2\nグループ数: 1\n基本形: yes\n出典: _identifier_sidecar.tsv:2956",
+      "priority": 0,
+      "frequency": 2,
+      "base": true,
+      "type": "pejvo",
+      "sourceLine": 2956
+    },
+    {
+      "body": "防ᴾᴿ",
+      "kanji": "防ᴾᴿ",
+      "root": "profilakt",
+      "prefixes": [
+        "profilakt"
+      ],
+      "insertText": "profilakt",
+      "detail": "profilakt → 防ᴾᴿ (旧表記・逆変換専用)",
+      "documentation": "旧表記 防ᴾᴿ を profilakt に復元するための互換キー。現在の漢字割り当ては防ᴾᶠ。",
       "priority": 0,
       "frequency": 1,
       "base": false,
